@@ -1,0 +1,9 @@
+{
+  "plugins": [
+    {
+      "name": "ringassist-mcp",
+      "source": "./plugins/ringassist-mcp",
+      "enabled": true
+    }
+  ]
+}

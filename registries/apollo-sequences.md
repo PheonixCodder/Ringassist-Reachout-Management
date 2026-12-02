@@ -1,0 +1,7 @@
+# Apollo Sequences Registry
+
+| Sequence Name | Sequence ID | Workspace / Sender | Steps | Pre-Cleanup Active | Risky Stopped (Dec 1, 2026) | Clean Verified Active | Status & Next Action |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Hotels Reachouts** | `6ac9acca1195280010a15452` | Widad Apollo (`widad@ring-assist.net`) | `6` auto-email (`30m`, `3d`, `4d`, `4d`, `5d`, `5d`) | `133` | **`49` stopped** (`18` catch-all + `31` Mimecast/Proofpoint synthesized) | **`84` active** (`49` BounceBan + `26` M365 `IfExistsResult==0` + `9` clean) | `ACTIVE` — Top up with strictly 6-Layer verified (`safe_to_send==True`) boutique/independent hotels to grow delivered denominator. |
+| **Restaurant** | `6a9397d6fcf12f001e786dda` | Widad Apollo (`widad@ring-assist.net`) | `6` auto-email (`30m`, `3d`, `4d`, `4d`, `5d`, `5d`) | `254` | **`49` stopped** (`40` catch-all + `8` gateway synthesized + `1` M365 nonexistent) | **`205` active** (`102` clean + `56` BounceBan + `47` M365 `IfExistsResult==0`) | `ACTIVE` — Clean verified queue sending; audit copy with `humanizer_and_bible_linter.py`. |
+| **Dental Clinics** | `6b02b2091046f80020844afa` | Ubaidullah Apollo (`ubaidullah@ring-assist.net`) | `5` auto-email (`30m`, `3d`, ...) | `677` | **`193` stopped** (`180` catch-all warn + `6` M365 `IfExistsResult==1` + `6` Gmail bounces + `1` dead MX) | **`484` active** (`322` clean + `103` M365 `IfExistsResult==0` + `59` M365-rescued catch-all) | `ACTIVE` — `484` clean verified clinics queued (`0%`–`<1.5%` projected marginal bounce rate). |

@@ -1,0 +1,6 @@
+{
+  "name": "ringassist-mcp",
+  "version": "1.0.0",
+  "description": "Repo-scoped Composio and Apollo MCP configuration for RingAssist (isolated from sportsvector).",
+  "mcpConfig": "./mcp_config.json"
+}

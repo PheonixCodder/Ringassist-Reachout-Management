@@ -1,0 +1,3917 @@
+{
+  "contacts": [
+    {
+      "first_name": "Dr. Peter",
+      "last_name": "Nguyen",
+      "email": "info@aspireonedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Aspire One Dental - Dentist Kew",
+      "phone": "+61 3 9347 3003",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Becky",
+      "last_name": "Chen",
+      "email": "info@ballaratfamilydental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Ballarat Family Dental",
+      "phone": "+61 3 5337 6659",
+      "present_raw_address": "Ballarat, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Parshad",
+      "last_name": "Sankey",
+      "email": "hello@adelaidedentalspa.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Adelaide Dental Spa - Dentist Adelaide",
+      "phone": "+61 8 8341 1393",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Shareif",
+      "last_name": "Elhoufy",
+      "email": "bartonreception@a1dental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "A1 Dental Barton",
+      "phone": "+61 2 6273 8885",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mona",
+      "last_name": "Patel",
+      "email": "info@aspleyelitedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Aspley Elite Dental Care - Dentist Aspley",
+      "phone": "+61 7 3161 9623",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Payal",
+      "last_name": "Gupta",
+      "email": "info@24x7dentalsuite.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "24x7 Dental Suite",
+      "phone": "+61 2 8809 2221",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Neha",
+      "last_name": "Raman",
+      "email": "info@balyangdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Balyang Dental",
+      "phone": "+61 3 5270 3034",
+      "present_raw_address": "Geelong, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. David",
+      "last_name": "Goubrial After",
+      "email": "reception@ballaratwtic.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Ballarat Wisdom Tooth and Implant Centre",
+      "phone": "+61 3 4318 6318",
+      "present_raw_address": "Ballarat, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Nishant",
+      "last_name": "Vaishnav",
+      "email": "info@ashtonavenuedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Ashton Avenue Dental Claremont",
+      "phone": "+61 8 6728 3800",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Amit",
+      "last_name": "Arora",
+      "email": "info@affinitydentistry.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Affinity Dentistry - Dentist Deakin",
+      "phone": "+61 2 6210 2200",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Kevin",
+      "last_name": "Yeow",
+      "email": "info@avadentdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Avadent Dental Centre",
+      "phone": "+61 8 9356 3077",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ekke",
+      "last_name": "Siegfried Martini",
+      "email": "info@bakeryhilldental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Bakery Hill Dental",
+      "phone": "+61 3 5332 3043",
+      "present_raw_address": "Ballarat, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Thuvarakan",
+      "last_name": "Mohanathas",
+      "email": "info@bendigodental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Bendigo Dental Group",
+      "phone": "+61 3 5442 2012",
+      "present_raw_address": "Bendigo, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Gary",
+      "last_name": "Lazer",
+      "email": "hello@bondifamilydentist.com",
+      "title": "Principal Dentist",
+      "organization_name": "Bondi Family Dentist",
+      "phone": "+61 2 9369 5647",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Simon",
+      "last_name": "Franks",
+      "email": "reception@bitedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Bite Dental Studios",
+      "phone": "+61 7 3221 5399",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Hanjin",
+      "last_name": "Suk",
+      "email": "reception@berserkerdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Berserker Dental",
+      "phone": "+61 7 4927 3062",
+      "present_raw_address": "Rockhampton, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Anthony",
+      "last_name": "Hua",
+      "email": "info@burleighdentalstudio.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Burleigh Dental Studio",
+      "phone": "+61 7 5576 6208",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mathuri",
+      "last_name": "Ranjan",
+      "email": "info@boxhilldental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Box Hill Dental",
+      "phone": "+61 3 9890 7364",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sam",
+      "last_name": "Reddy",
+      "email": "info@bluebirddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Bluebird Dental",
+      "phone": "+61 3 9370 9988",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Lena",
+      "last_name": "Regier",
+      "email": "info@betterdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Better Dental",
+      "phone": "+61 8 8296 3111",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Arezoo",
+      "last_name": "Amini",
+      "email": "info@bictondental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Bicton Dental",
+      "phone": "+61 8 9339 8008",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jasprit",
+      "last_name": "Singh",
+      "email": "info@capitalsmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Capital Smiles Orthodontist Canberra",
+      "phone": "+61 2 6111 2946",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Poli",
+      "last_name": "Gunaridis",
+      "email": "hello@camberwellroaddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Camberwell Road Dental",
+      "phone": "+61 3 9078 5545",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Aidan",
+      "last_name": "Curro",
+      "email": "reception@cairnsdentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Cairns Dental Care",
+      "phone": "+61 7 4435 3404",
+      "present_raw_address": "Cairns, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sanjeev",
+      "last_name": "Baniwal",
+      "email": "info@britedentalgroup.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Brite Dental Group - Browns Plains",
+      "phone": "+61 434 921 570",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Stephen",
+      "last_name": "Liew",
+      "email": "info@camberwelldentalgroup.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Camberwell Dental Group",
+      "phone": "+61 3 9882 4444",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Haya",
+      "last_name": "Siddique",
+      "email": "info@cairnsdentalboutique.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Cairns Dental Boutique",
+      "phone": "+61 7 4032 3236",
+      "present_raw_address": "Cairns, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Tom",
+      "last_name": "Stevenson",
+      "email": "enquiries@carltondentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Carlton Dental Care",
+      "phone": "+61 3 9380 5886",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Vinanti",
+      "last_name": "Chatrapati",
+      "email": "info@carinagardensdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Carina Gardens Dental",
+      "phone": "+61 7 3398 3918",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Asad",
+      "last_name": "Jamil",
+      "email": "admin@capalabadental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Capalaba Dental Surgery",
+      "phone": "+61 7 3823 2233",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sumanth",
+      "last_name": "Reddy Bagapalli",
+      "email": "info@cardiffdentistry.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Cardiff Dental",
+      "phone": "+61 2 4954 6888",
+      "present_raw_address": "Newcastle, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Colin",
+      "last_name": "Seaniger",
+      "email": "reception@chisholmdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Chisholm Dental Surgery",
+      "phone": "+61 2 6292 4175",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Adrian",
+      "last_name": "Lok",
+      "email": "smile@chasedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Chase Dental",
+      "phone": "+61 2 9411 3868",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Linh",
+      "last_name": "Truong",
+      "email": "admin@chelmerdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Chelmer Dental",
+      "phone": "+61 7 3379 1413",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Morisetty",
+      "last_name": "Areas",
+      "email": "admin@comfortdentalcentrebuderim.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Comfort Dental & Implant Centre",
+      "phone": "+61 7 5370 8865",
+      "present_raw_address": "Sunshine Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Aditya",
+      "last_name": "Shah",
+      "email": "info@civicgentledentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Civic Gentle Dental Care",
+      "phone": "+61 2 6247 0224",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Caroline",
+      "last_name": "Nguyen",
+      "email": "reception@choicedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Choice Dental Group",
+      "phone": "+61 3 9687 5779",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Whittle",
+      "last_name": "Why",
+      "email": "reception@cstorthodontics.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Corinna St Orthodontics",
+      "phone": "+61 2 6162 0010",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Andrea",
+      "last_name": "Bayer",
+      "email": "info@completedentalwynnum.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Complete Dental Lota - Bastow & Chye",
+      "phone": "+61 7 3396 4094",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Thien",
+      "last_name": "Pham",
+      "email": "reception@compassdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Compass Dental Care",
+      "phone": "+61 8 8995 9530",
+      "present_raw_address": "Darwin, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Shrey",
+      "last_name": "Shah",
+      "email": "info@cqdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "CQ Dental Studio",
+      "phone": "+61 7 4927 1980",
+      "present_raw_address": "Rockhampton, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Roscoe",
+      "last_name": "Morze Dentists",
+      "email": "info@cfdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Coast Family Dental Currimundi",
+      "phone": "+61 7 5437 9000",
+      "present_raw_address": "Sunshine Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ammu",
+      "last_name": "Ruby",
+      "email": "info@dentalatkeys.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dental at Keys",
+      "phone": "+61 3 8899 6331",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mona",
+      "last_name": "Sehgal",
+      "email": "sydney@dcadentalclinic.com",
+      "title": "Principal Dentist",
+      "organization_name": "DCA Dental Clinic Brisbane",
+      "phone": "+61 482 088 234",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Masoud",
+      "last_name": "Tabrizi Practitioner",
+      "email": "info@croydoncentraldental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Croydon Central Dental",
+      "phone": "+61 3 9116 6190",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jorden",
+      "last_name": "Desmond",
+      "email": "info@crownholisticdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Crown Holistic Dental",
+      "phone": "+61 8 9300 0808",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Andrew",
+      "last_name": "Cao",
+      "email": "enquiries@dentalessential.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dental Essential - Blacktown Main Branch",
+      "phone": "+61 2 9622 3536",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Suresh",
+      "last_name": "Rashid",
+      "email": "info@dentalcareatsouthport.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dental Care @ Southport",
+      "phone": "+61 7 5528 5044",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Asha",
+      "last_name": "Patil",
+      "email": "info@delicatedentistry.au",
+      "title": "Principal Dentist",
+      "organization_name": "Delicate Dentistry",
+      "phone": "+61 433 657 559",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Rob",
+      "last_name": "Smith",
+      "email": "info@dentalcompliance.org",
+      "title": "Principal Dentist",
+      "organization_name": "Dental Compliance",
+      "phone": "",
+      "present_raw_address": "Coffs Harbour, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Amy",
+      "last_name": "Shan",
+      "email": "admin@bestdentist.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dental Clinic @ World Tower",
+      "phone": "+61 2 9269 0514",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Thomas",
+      "last_name": "Mathai",
+      "email": "admin@dentalvitality.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dental Vitality",
+      "phone": "+61 2 6295 6983",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Veco",
+      "last_name": "Phung",
+      "email": "info@edgeworthfamilydental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Edgeworth Family Dental",
+      "phone": "+61 2 9476 6265",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Nikita",
+      "last_name": "Verma",
+      "email": "info@dentalnook.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dental Nook",
+      "phone": "+61 7 3124 0248",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. John",
+      "last_name": "Smerdon",
+      "email": "admin@dentalonbroadway.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dental On Broadway",
+      "phone": "+61 8 8295 2828",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Chris",
+      "last_name": "Huang",
+      "email": "info@dentalpearls.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dental Pearls",
+      "phone": "+61 7 3210 2144",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mohamed",
+      "last_name": "Elfar",
+      "email": "info@elfardental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Elfar Dental",
+      "phone": "+61 2 6251 9991",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sofia",
+      "last_name": "Gauna Mera",
+      "email": "reception@burswooddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dentists@Burswood",
+      "phone": "+61 8 9361 2796",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Khuong",
+      "last_name": "Pho",
+      "email": "info@dentalcareonpulteney.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dental Care On Pulteney",
+      "phone": "+61 8 7078 6153",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sahara",
+      "last_name": "Saeedi",
+      "email": "reception@empiredentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Empire Dental Care",
+      "phone": "+61 8 9438 2032",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Cindy",
+      "last_name": "Yong",
+      "email": "info@everwelldental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Everwell Dental",
+      "phone": "+61 8 9520 1002",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sevda",
+      "last_name": "Aslan",
+      "email": "smile@dentistsonenmore.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dentists on Enmore",
+      "phone": "+61 2 9550 6094",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sam",
+      "last_name": "Rosehill",
+      "email": "contact@ethical.dental",
+      "title": "Principal Dentist",
+      "organization_name": "Ethical Dental and Orthodontics",
+      "phone": "+61 2 6652 3185",
+      "present_raw_address": "Coffs Harbour, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Niraj",
+      "last_name": "Bhatt",
+      "email": "info@coatesdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Coates Dental Best Dentist Indooroopilly",
+      "phone": "+61 7 3378 3367",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Andy",
+      "last_name": "Hsiau",
+      "email": "info@dentallocal.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dental Local",
+      "phone": "+61 2 9586 4383",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Lincoln",
+      "last_name": "Loi",
+      "email": "info@finesmilesdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Fine Smiles Dental",
+      "phone": "+61 3 9689 4477",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Kris",
+      "last_name": "Mistry",
+      "email": "reception@freodental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Freo Dental",
+      "phone": "+61 8 9336 6588",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Vincent",
+      "last_name": "Huang",
+      "email": "info@focusondental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Focus On Dental",
+      "phone": "+61 3 9689 1014",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Andrew",
+      "last_name": "Zischke",
+      "email": "info@grangeroaddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Grange Road Dental",
+      "phone": "+61 7 3281 6666",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. John",
+      "last_name": "Tia",
+      "email": "hello@gemdentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Gem Dental Care",
+      "phone": "+61 3 8203 2247",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sarath",
+      "last_name": "Gamage",
+      "email": "info@glensmilesdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Glen Smiles Dental - Glen Waverley",
+      "phone": "+61 3 8838 2095",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. John",
+      "last_name": "Carrigy",
+      "email": "admin@foundationdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Foundation Dental Services",
+      "phone": "+61 7 3878 2519",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jeffery",
+      "last_name": "Sun",
+      "email": "reception@harrisondentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Harrison Dental Care",
+      "phone": "+61 2 6162 0067",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Leo",
+      "last_name": "Liu",
+      "email": "info@gumimplant.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Gum & Dental Implant Centre - Periodontics and Prosthodontics Care, Dental Specialists",
+      "phone": "+61 2 8376 2525",
+      "present_raw_address": "Wollongong, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Joseph",
+      "last_name": "Jho",
+      "email": "admin@floreydental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Florey Dental Care",
+      "phone": "+61 2 6258 2255",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mahima",
+      "last_name": "Krongold",
+      "email": "info@familydentalclinic.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Hawthorn Road Family Dental Clinic",
+      "phone": "+61 3 9533 0996",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Asipath",
+      "last_name": "Edirisooriya",
+      "email": "info@highstreetdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "High Street Dental Practice Bendigo",
+      "phone": "+61 3 5445 7413",
+      "present_raw_address": "Bendigo, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Cristiane",
+      "last_name": "Albuquerque Braga",
+      "email": "info@goldcoastsmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Gold Coast Smiles",
+      "phone": "+61 7 5576 6050",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Nomikos",
+      "last_name": "Rakkas",
+      "email": "info@goodlifedentalstudio.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Goodlife Dental Studio",
+      "phone": "+61 8 7979 3246",
+      "present_raw_address": "Darwin, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Bill",
+      "last_name": "Patten",
+      "email": "info@hogansroaddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Hogans Road Dental - Hoppers Crossing & Werribee",
+      "phone": "+61 3 9748 8433",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Clark",
+      "last_name": "Eom",
+      "email": "reception@hobartimplant.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Hobart Dental & Implant Centre",
+      "phone": "+61 3 6200 8800",
+      "present_raw_address": "Hobart, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Laurel",
+      "last_name": "Huang",
+      "email": "info@gungahlindentist.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Gungahlin Family Dental",
+      "phone": "+61 2 6262 0423",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. John",
+      "last_name": "Huang",
+      "email": "hello@joynerfamilydental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Joyner Family Dental",
+      "phone": "+61 7 4588 8888",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Naser",
+      "last_name": "Eshak",
+      "email": "info@innovativedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Innovative Dental",
+      "phone": "+61 3 9346 8333",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mark",
+      "last_name": "Nieh",
+      "email": "info@hornsbydentist.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Hornsby Dental",
+      "phone": "+61 2 8090 1100",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Paul",
+      "last_name": "Bell",
+      "email": "reception@kreativdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Kreativ Dental Albury",
+      "phone": "+61 2 6021 4171",
+      "present_raw_address": "Albury, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Girish",
+      "last_name": "Sasidharan",
+      "email": "info@islanddentalhobart.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Island Dental Hobart",
+      "phone": "+61 3 6231 2356",
+      "present_raw_address": "Hobart, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Deepali",
+      "last_name": "Mistry",
+      "email": "reception@lakelandsfamilydental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Lakelands Family Dental",
+      "phone": "+61 8 6371 8949",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sandra",
+      "last_name": "Ximena Arellano",
+      "email": "info@leichhardtstdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Leichhardt Street Dental",
+      "phone": "+61 7 3839 7279",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Geeta",
+      "last_name": "Rani",
+      "email": "info@lilysdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Lily's Dental",
+      "phone": "+61 2 8859 8366",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Warren",
+      "last_name": "Antonoff",
+      "email": "info@lifestylesmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Lifestyle Smiles",
+      "phone": "+61 3 9593 1811",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Rajalakshmi",
+      "last_name": "Alagirisamy",
+      "email": "smile@lillybrookdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Lillybrook Dental Surgery",
+      "phone": "+61 7 3886 2277",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Herc",
+      "last_name": "Constantinou",
+      "email": "info@liverpooldentalcentre.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Liverpool Dental Centre - Family And Emergency Dentist Liverpool",
+      "phone": "+61 2 9601 2113",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Kylie",
+      "last_name": "Cureton",
+      "email": "smile@lincolnroaddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Lincoln Road Dental",
+      "phone": "+61 3 9379 2060",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Linda",
+      "last_name": "Yoon",
+      "email": "hello@luminadental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Lumina Dental Clinic Sydney",
+      "phone": "+61 2 8668 4411",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ian",
+      "last_name": "Odendaal",
+      "email": "info@lakeviewdental.net.au",
+      "title": "Principal Dentist",
+      "organization_name": "Lake View Dental & Wellness",
+      "phone": "+61 7 5437 7888",
+      "present_raw_address": "Sunshine Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Raymond",
+      "last_name": "Chan",
+      "email": "admin@macquariestreetperio.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Macquarie Street Periodontists",
+      "phone": "+61 3 6223 5174",
+      "present_raw_address": "Hobart, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Simon",
+      "last_name": "Naylor",
+      "email": "info@mariondental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Marion Dental Clinic",
+      "phone": "+61 8 8277 6025",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Andrew",
+      "last_name": "Yong",
+      "email": "info@divinedentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Divine Dental Care",
+      "phone": "+61 3 9725 8040",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sally",
+      "last_name": "Bachelor",
+      "email": "info@maroondahdentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Maroondah Dental Care - Dentist Croydon",
+      "phone": "+61 3 9007 2532",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mariana",
+      "last_name": "Habil",
+      "email": "info@marydental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Mary Dental - Dentist Oakleigh South",
+      "phone": "+61 3 8518 6844",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Arpit",
+      "last_name": "Pathak",
+      "email": "coffs@magicsmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Magic Smiles Coffs Harbour",
+      "phone": "+61 2 6652 3242",
+      "present_raw_address": "Coffs Harbour, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Melinda",
+      "last_name": "Barva",
+      "email": "admin@mborthodontics.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "MB Orthodontics - Ascot Park",
+      "phone": "+61 8 8277 3776",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Edwina",
+      "last_name": "Toulmin",
+      "email": "reception@mcmahonspointhealth.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "McMahons Point Dental",
+      "phone": "+61 2 9460 1661",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Alex",
+      "last_name": "Lin",
+      "email": "info@mermaiddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Mermaid Waters Dental Surgery",
+      "phone": "+61 7 5572 9300",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Goran",
+      "last_name": "Prokic",
+      "email": "goldcoast@mgadental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "MGA Dental",
+      "phone": "+61 7 5539 9748",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Steven",
+      "last_name": "Brandson",
+      "email": "reception@exceldent.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Manly Dentist Exceldent",
+      "phone": "+61 2 9976 3922",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Chris",
+      "last_name": "Hart",
+      "email": "info@iheartsmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "iHeart Smiles at Tweed Dental",
+      "phone": "+61 7 5523 1666",
+      "present_raw_address": "Tweed Heads, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Katrina",
+      "last_name": "Zhao",
+      "email": "info@midasdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Midas Dental Erskineville",
+      "phone": "+61 2 9068 1388",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Leon",
+      "last_name": "Wang",
+      "email": "info@mapledentalcare.au",
+      "title": "Principal Dentist",
+      "organization_name": "Maple Dental Care",
+      "phone": "+61 7 3448 9279",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ashraf",
+      "last_name": "Obaid",
+      "email": "info@mhpdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "MHP Dental - Macquarie Park",
+      "phone": "+61 2 9887 2044",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Nicole",
+      "last_name": "Wright",
+      "email": "info@middleboroughdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Middleborough Dental Care",
+      "phone": "+61 3 9808 0207",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Joe",
+      "last_name": "Wang",
+      "email": "reception@maroubradentalclinic.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Maroubra Dental Clinic",
+      "phone": "+61 2 8789 2177",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Abhay",
+      "last_name": "Kohli",
+      "email": "info@mirandadentalcentre.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Miranda Dental Centre",
+      "phone": "+61 2 9525 9081",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Geoffrey",
+      "last_name": "Hill",
+      "email": "info@moggillroaddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Moggill Road Dental",
+      "phone": "+61 7 3217 7017",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Adel",
+      "last_name": "Zayed",
+      "email": "info@monashdentalgroup.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Monash Dental Group",
+      "phone": "+61 3 9544 8241",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Michael",
+      "last_name": "Nguyen",
+      "email": "info@mpsmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Moonee Ponds Smiles",
+      "phone": "+61 3 9689 1131",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jari",
+      "last_name": "Abbas",
+      "email": "smile@mountdruittdentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Mount Druitt Dental Care",
+      "phone": "+61 2 9055 1735",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Somayeh",
+      "last_name": "Namvar",
+      "email": "info@mtdruittsmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Mt. Druitt Smiles",
+      "phone": "+61 2 8616 9739",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Liesl",
+      "last_name": "Collins",
+      "email": "smile@mydentistblackwood.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "My Dentist Blackwood",
+      "phone": "+61 8 7200 2550",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Pooja",
+      "last_name": "Rai",
+      "email": "info@mpdentalalbury.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "MP Dental Albury",
+      "phone": "+61 2 6021 8011",
+      "present_raw_address": "Albury, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Galina",
+      "last_name": "Razbash",
+      "email": "info@nmdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "New Millennium Dental",
+      "phone": "+61 3 9557 0957",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sandra",
+      "last_name": "Pedram",
+      "email": "hello@nestdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Nest Dental St Leonards",
+      "phone": "+61 2 9436 1874",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Vanessa",
+      "last_name": "Yew",
+      "email": "info@mydentisthighton.com",
+      "title": "Principal Dentist",
+      "organization_name": "My Dentist Geelong (Highton)",
+      "phone": "+61 3 7036 1505",
+      "present_raw_address": "Geelong, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Brenda",
+      "last_name": "Loh",
+      "email": "info@myersdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Myers Street Dental Clinic",
+      "phone": "+61 3 5222 4599",
+      "present_raw_address": "Geelong, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Misagh",
+      "last_name": "Habibi",
+      "email": "info@newsmiledentalperth.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "NewSmile Dental Centre",
+      "phone": "+61 8 6380 5888",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Betty",
+      "last_name": "Zacharias",
+      "email": "info@northcarltondentalgroup.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "North Carlton Dental Group",
+      "phone": "+61 3 9381 1811",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Keerthi",
+      "last_name": "Naidu",
+      "email": "info@nusmilesdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "NuSmiles Dental",
+      "phone": "+61 7 3124 6228",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Pei",
+      "last_name": "Jia",
+      "email": "info@geelongdentalgroup.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Geelong Dental Group - Belmont",
+      "phone": "+61 3 5221 8452",
+      "present_raw_address": "Geelong, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Bharti",
+      "last_name": "Focus",
+      "email": "reception@mydentistcanberra.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "My Dentist Canberra",
+      "phone": "+61 2 6225 2855",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mark",
+      "last_name": "Morrin",
+      "email": "info@morrindental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Morrin Dental",
+      "phone": "+61 2 4929 3077",
+      "present_raw_address": "Newcastle, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Padma",
+      "last_name": "Yarlagadda",
+      "email": "admin@oconnordentalsurgery.com",
+      "title": "Principal Dentist",
+      "organization_name": "O'Connor Dental Surgery",
+      "phone": "+61 2 6162 1310",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jason",
+      "last_name": "Tung",
+      "email": "info@mydentalcarewestend.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "My Dental Care @ West End",
+      "phone": "+61 7 3846 2548",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. John",
+      "last_name": "Lim",
+      "email": "reception@oaktreedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Oak Tree Ballarat Dental",
+      "phone": "+61 3 5342 9633",
+      "present_raw_address": "Ballarat, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Joe",
+      "last_name": "Alphonse",
+      "email": "info@oatlandsdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Oatlands Dental",
+      "phone": "+61 2 9630 6333",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mei",
+      "last_name": "Lee",
+      "email": "reception@onedentalrossmoyne.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "One Dental (Rossmoyne)",
+      "phone": "+61 8 6244 1255",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sam",
+      "last_name": "Jones",
+      "email": "admin@ovaldental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Oval Dental",
+      "phone": "+61 8 8239 1711",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Amrinder",
+      "last_name": "Oberoi",
+      "email": "hello@paramountdentalsydney.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Paramount Dental Sydney",
+      "phone": "+61 2 9131 8078",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Nishit",
+      "last_name": "Soni",
+      "email": "contact@passionfamilydental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Passion Family Dental North Lakes",
+      "phone": "+61 7 3465 1199",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Anna",
+      "last_name": "Williams",
+      "email": "info@mermaidsmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Mermaid Smiles",
+      "phone": "+61 7 5629 7817",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sven",
+      "last_name": "Knoepel",
+      "email": "info@periodental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Perio Dental",
+      "phone": "+61 8 6260 1832",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ali",
+      "last_name": "Matin",
+      "email": "reception@perthprimedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Perth Prime Dental",
+      "phone": "+61 8 9325 4175",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Martin",
+      "last_name": "Leung",
+      "email": "practicemanager@ourmedicalannerley.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Our Medical Dental",
+      "phone": "+61 7 3155 6222",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jimmy",
+      "last_name": "Yang",
+      "email": "info@pinewooddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Pinewood Dental Group",
+      "phone": "+61 3 9802 6645",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Michael",
+      "last_name": "Cai",
+      "email": "info@pittstdentalcentre.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Pitt Street Dental Centre",
+      "phone": "+61 2 8000 1832",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Matthew",
+      "last_name": "Peyravi",
+      "email": "info@puredentistry.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Pure Dentistry",
+      "phone": "+61 7 3343 4869",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Richard",
+      "last_name": "Tsai",
+      "email": "contactus@qldental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "QL Dental",
+      "phone": "+61 7 3349 5899",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Dash",
+      "last_name": "Hosur",
+      "email": "info@riadental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Ria Family Dental",
+      "phone": "+61 451 359 356",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sharon",
+      "last_name": "Millist",
+      "email": "hello@renewdentallounge.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Renew Dental Lounge",
+      "phone": "+61 7 2141 7835",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. John",
+      "last_name": "Kendler",
+      "email": "info@richmondsmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Richmond Smiles Dental",
+      "phone": "+61 3 9428 6587",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Yee",
+      "last_name": "Han Chaung",
+      "email": "smile@ringwooddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Ringwood Dental",
+      "phone": "+61 3 9870 6030",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jason",
+      "last_name": "Brun",
+      "email": "info@shinebrightdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Shine Bright Dental",
+      "phone": "+61 2 9899 3816",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Daniel",
+      "last_name": "Cheung",
+      "email": "reception@rochedalecentraldentist.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Rochedale Central Dentist",
+      "phone": "+61 7 3414 3999",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Josh",
+      "last_name": "Dunn",
+      "email": "hello@shumackdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Shumack Dental & Implants",
+      "phone": "+61 2 6921 2333",
+      "present_raw_address": "Wagga Wagga, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Kevin",
+      "last_name": "Yeow",
+      "email": "info@shentondental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Shenton Park Family Dental",
+      "phone": "+61 8 9381 8700",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jena",
+      "last_name": "Ward",
+      "email": "info@skyedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Skye Dental Capalaba",
+      "phone": "+61 7 3823 1896",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ruby",
+      "last_name": "Song",
+      "email": "reception@norwooddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Norwood Dental & Implant Centre",
+      "phone": "+61 8 8331 0987",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Nikita",
+      "last_name": "Nepali",
+      "email": "admin@smileplanners.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Smile Planners",
+      "phone": "+61 8 6498 7020",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Halim",
+      "last_name": "Prayogo",
+      "email": "info@simplysmilesdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Simply Smiles Dental",
+      "phone": "+61 3 9826 2220",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Suresh",
+      "last_name": "Rashid-",
+      "email": "admin@smiledentistbrisbane.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Smile Dentist Brisbane",
+      "phone": "+61 1300 754 245",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jennifer",
+      "last_name": "Chan",
+      "email": "admin@simply-teeth.com",
+      "title": "Principal Dentist",
+      "organization_name": "Simply Teeth - Perth Dental Clinic",
+      "phone": "+61 8 6361 1565",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sanil",
+      "last_name": "Kalyan",
+      "email": "reception@smithstreetdental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Smith Street Dental Darwin",
+      "phone": "+61 8 8981 9149",
+      "present_raw_address": "Darwin, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Lyndon",
+      "last_name": "Abreu",
+      "email": "info@midlanddentalhub.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Midland Dental Hub - First Impressions Dental Midland",
+      "phone": "+61 8 6117 0616",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Alex",
+      "last_name": "Dellamalva",
+      "email": "norwood@smileco.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "SmileCo Dental",
+      "phone": "+61 8 8332 8292",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Tony",
+      "last_name": "Swadling",
+      "email": "info@southportdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Southport Dental",
+      "phone": "+61 7 5532 3680",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Immanuel",
+      "last_name": "Puvanendiran",
+      "email": "info@sdtoowoomba.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Southside Dental Toowoomba",
+      "phone": "+61 7 4635 1444",
+      "present_raw_address": "Toowoomba, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Angus",
+      "last_name": "Quinn",
+      "email": "admin@stluciadental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "St Lucia Dental",
+      "phone": "+61 7 3870 8811",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Anne",
+      "last_name": "Lee",
+      "email": "info@stirlingsmilesdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Stirling Smiles Dental",
+      "phone": "+61 8 9446 2682",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Arun",
+      "last_name": "Thangavel Treatments",
+      "email": "info@southerndental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Southern Dental Specialists & Implant Centre",
+      "phone": "+61 2 4216 5588",
+      "present_raw_address": "Wollongong, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Neha",
+      "last_name": "Gupta",
+      "email": "reception@newsmilesdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "New Smiles Dental",
+      "phone": "+61 3 4514 0960",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Lawrence",
+      "last_name": "Neville",
+      "email": "info@spadentalsydneycbd.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Spa Dental Parramatta",
+      "phone": "+61 2 9882 8998",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jamie",
+      "last_name": "Chua",
+      "email": "hello@stirlingstreetdental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Stirling Street Dental Clinic",
+      "phone": "+61 8 9227 7700",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Chris",
+      "last_name": "Sanzaro",
+      "email": "newstead@thedentalsurgery.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "The Dental Surgery, Newstead",
+      "phone": "+61 3 6331 1473",
+      "present_raw_address": "Launceston, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Bistra",
+      "last_name": "Trpkova",
+      "email": "info@surryhillsdentalcentre.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Surry Hills Dental Centre",
+      "phone": "+61 2 9319 7244",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jordan",
+      "last_name": "Hng",
+      "email": "info@prestonsupremedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Supreme Dental Preston",
+      "phone": "+61 3 9478 7708",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Louis",
+      "last_name": "George",
+      "email": "info@sunnydentalbuderim.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Sunny Dental Buderim",
+      "phone": "+61 7 5445 8400",
+      "present_raw_address": "Sunshine Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Billy",
+      "last_name": "Kim Check",
+      "email": "taringa@thedentalstandard.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "The Dental Standard - Taringa",
+      "phone": "+61 7 3186 8866",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Neil",
+      "last_name": "Lutton",
+      "email": "hello@thedentistry.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "The Dentistry Macquarie Street",
+      "phone": "+61 2 9232 6754",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Tanya",
+      "last_name": "Huynh",
+      "email": "info@liverpooldentist.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "The Liverpool Dentist",
+      "phone": "+61 2 9824 0303",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. John",
+      "last_name": "Lee",
+      "email": "reception@thewclinic.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "The W Clinic Sydney",
+      "phone": "+61 2 9744 8088",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Rohan",
+      "last_name": "Wijey",
+      "email": "partnerships@thethirtytwo.com",
+      "title": "Principal Dentist",
+      "organization_name": "The Thirty Two",
+      "phone": "+61 7 5647 6114",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Dimitrios",
+      "last_name": "Thanos Hussein",
+      "email": "info@thesmilespot.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "The Smile Spot",
+      "phone": "+61 2 9569 0199",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Vineel",
+      "last_name": "Singh",
+      "email": "reception@varsitysmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Varsity Smiles",
+      "phone": "+61 7 5535 8162",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Raghida",
+      "last_name": "Faddoul Education",
+      "email": "info@uniquedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Unique Dental Clinic",
+      "phone": "+61 2 9897 2705",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Alan",
+      "last_name": "Parr",
+      "email": "admin@waverleyroaddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Waverley Road Dental",
+      "phone": "+61 3 9807 9961",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ruchi",
+      "last_name": "Chandra",
+      "email": "smile@thetoothaffair.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "The Tooth Affair",
+      "phone": "+61 2 6023 2678",
+      "present_raw_address": "Albury, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Florian",
+      "last_name": "Mack",
+      "email": "hello@toowoombaspecialistdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Toowoomba Specialist Dental",
+      "phone": "+61 7 4639 4229",
+      "present_raw_address": "Toowoomba, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jasvinder",
+      "last_name": "Singh Narula",
+      "email": "reception.blackwood@toothzone.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Tooth Zone Dental Clinic - Dentist Blackwood",
+      "phone": "+61 8 8178 1190",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Andrew",
+      "last_name": "Liang",
+      "email": "info@whitfordsdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Whitfords Dental Centre",
+      "phone": "+61 8 6244 1730",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Gauri",
+      "last_name": "Rattani",
+      "email": "info@tooraksmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Toorak Smiles (previously Care Family Dental) - Dentist Toorak",
+      "phone": "+61 3 9826 3633",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Andrew",
+      "last_name": "Teakle",
+      "email": "contact@wickhamterracedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Wickham Terrace Dental",
+      "phone": "+61 7 3831 3031",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Peter",
+      "last_name": "Hung Tran",
+      "email": "reception@westperthdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "West Perth Cosmetic & Emergency Dental",
+      "phone": "+61 8 6156 7240",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Reem",
+      "last_name": "Al Shaiba",
+      "email": "info@aesthetica-bh.com",
+      "title": "Principal Dentist",
+      "organization_name": "Aesthetica Dental Center",
+      "phone": "+973 1729 1110",
+      "present_raw_address": "Riffa, Bahrain",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Amit",
+      "last_name": "Arora",
+      "email": "info@westondentistry.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Weston Dentistry",
+      "phone": "+61 2 6287 2889",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mansoor",
+      "last_name": "Alekri",
+      "email": "info@dentalhousebh.com",
+      "title": "Principal Dentist",
+      "organization_name": "Dental House دينتال هاوس",
+      "phone": "+973 1724 2666",
+      "present_raw_address": "Manama, Bahrain",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Latha",
+      "last_name": "Karuppiah",
+      "email": "reception@wodendentalcentre.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Woden Dental Centre",
+      "phone": "+61 2 6281 4955",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. You",
+      "last_name": "Ping Wang",
+      "email": "info@wypdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "WYP Dental Box Hill",
+      "phone": "+61 3 9897 4411",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Maysa",
+      "last_name": "Lahloub",
+      "email": "info@smilestudios.co",
+      "title": "Principal Dentist",
+      "organization_name": "Smile Studios Medical Center",
+      "phone": "+973 1741 0100",
+      "present_raw_address": "Manama, Bahrain",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Wei",
+      "last_name": "Ling Wong",
+      "email": "admin@yoursmiledental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Your Smile Dental",
+      "phone": "+61 8 7999 7750",
+      "present_raw_address": "Darwin, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ezzat",
+      "last_name": "Youssef",
+      "email": "heliopolis-branch@dccegypt.com",
+      "title": "Principal Dentist",
+      "organization_name": "Dental Care Center (D.C.C.) Maadi branch",
+      "phone": "+20 12 10079997",
+      "present_raw_address": "Cairo, Egypt",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Hussain",
+      "last_name": "Abdulmahdi Gerashi",
+      "email": "info@tbbahrain.com",
+      "title": "Principal Dentist",
+      "organization_name": "The Best dental center (AL Haddad Plaza)",
+      "phone": "+973 1729 1919",
+      "present_raw_address": "Manama, Bahrain",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Cameron",
+      "last_name": "Scott",
+      "email": "info@withudental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "With U Dental",
+      "phone": "+61 3 8820 1119",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mohammad",
+      "last_name": "Mashal",
+      "email": "admin@magictoothdental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Magic Tooth Dental Center مركز ماجيك لطب و زراعة الأسنان",
+      "phone": "+962 7 9660 0883",
+      "present_raw_address": "Amman, Jordan",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Abi",
+      "last_name": "Nathan",
+      "email": "clinic@westoncreekdentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Weston Creek Dental Care- Best Dentist Canberra",
+      "phone": "+61 2 6288 3734",
+      "present_raw_address": "Canberra, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Cherif",
+      "last_name": "Massoud",
+      "email": "hello@basma.com",
+      "title": "Principal Dentist",
+      "organization_name": "BASMA.com",
+      "phone": "+961 81 144 653",
+      "present_raw_address": "Beirut, Lebanon",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Emily",
+      "last_name": "Carter",
+      "email": "info@apex-clinic.net",
+      "title": "Principal Dentist",
+      "organization_name": "Apex Dental Center",
+      "phone": "+965 2202 0212",
+      "present_raw_address": "Kuwait City, Kuwait",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Reem",
+      "last_name": "Hamidaddin",
+      "email": "info@crowndentalkw.com",
+      "title": "Principal Dentist",
+      "organization_name": "كراون دنتل Crown Dental Center",
+      "phone": "+965 2225 0005",
+      "present_raw_address": "Kuwait City, Kuwait",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Abdellah",
+      "last_name": "Bennani",
+      "email": "contact@maroc-implants.com",
+      "title": "Principal Dentist",
+      "organization_name": "Bennani Dental Clinic",
+      "phone": "+212 5 22 94 04 04",
+      "present_raw_address": "Casablanca, Morocco",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Naoual",
+      "last_name": "Lahbabi Votre",
+      "email": "contact@centredentairenaouallahbabi.ma",
+      "title": "Principal Dentist",
+      "organization_name": "Centre Dentaire Naoual Lahbabi",
+      "phone": "+212 6 53 53 50 48",
+      "present_raw_address": "Rabat, Morocco",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mouna",
+      "last_name": "Rahmoune",
+      "email": "contact@cabinetdentairemounarahmoune.ma",
+      "title": "Principal Dentist",
+      "organization_name": "Cabinet Dentaire Docteur Mouna RAHMOUNE",
+      "phone": "+212 5 37 68 34 50",
+      "present_raw_address": "Rabat, Morocco",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Salah",
+      "last_name": "Eddine",
+      "email": "contact@sweetsmiledentaire.com",
+      "title": "Principal Dentist",
+      "organization_name": "Centre Dentaire: Sweet Smile",
+      "phone": "+212 6 39 81 08 94",
+      "present_raw_address": "Rabat, Morocco",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Peter",
+      "last_name": "Dongas",
+      "email": "reception@wisdomteethclinic.com",
+      "title": "Principal Dentist",
+      "organization_name": "Wisdom Teeth Clinic",
+      "phone": "+61 8 8297 7465",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Lahlou",
+      "last_name": "Mohamed Ziad",
+      "email": "contact@centredentairetheview.ma",
+      "title": "Principal Dentist",
+      "organization_name": "Centre Dentaire The View - Dr. LAHLOU Mohamed Ziad",
+      "phone": "+212 6 67 60 77 76",
+      "present_raw_address": "Rabat, Morocco",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ali",
+      "last_name": "Bouguern",
+      "email": "contact@centredentairerabatsmilecenter.ma",
+      "title": "Principal Dentist",
+      "organization_name": "CENTRE DENTAIRE RABAT - SMILE CENTER",
+      "phone": "+212 5 37 28 24 17",
+      "present_raw_address": "Rabat, Morocco",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Abdullah",
+      "last_name": "Naser",
+      "email": "info@dazzledental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Dazzle Dental Center",
+      "phone": "+965 2228 0889",
+      "present_raw_address": "Salmiya, Kuwait",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Aya",
+      "last_name": "Malki Acceuil",
+      "email": "contact@drayamalki.com",
+      "title": "Principal Dentist",
+      "organization_name": "Dr Aya Malki - Dentiste Rabat Agdal",
+      "phone": "+212 5 37 77 68 58",
+      "present_raw_address": "Rabat, Morocco",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Alawi",
+      "last_name": "Sayed Amin",
+      "email": "info@alawidental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Dr. Talal Al Alawi Dental Center",
+      "phone": "+973 1710 7107",
+      "present_raw_address": "Manama, Bahrain",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Thamer",
+      "last_name": "Theeb",
+      "email": "info@drthamer.com",
+      "title": "Principal Dentist",
+      "organization_name": "Dr. Thamer Theeb",
+      "phone": "+962 7 9573 9774",
+      "present_raw_address": "Amman, Jordan",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Othmane",
+      "last_name": "Mghazli",
+      "email": "contact@drsolutionclinic.com",
+      "title": "Principal Dentist",
+      "organization_name": "Dr Solution Clinic",
+      "phone": "+212 6 63 88 55 05",
+      "present_raw_address": "Marrakech, Morocco",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Walid",
+      "last_name": "Zalaket",
+      "email": "info@drzalaket.com",
+      "title": "Principal Dentist",
+      "organization_name": "Smile Center Clinics",
+      "phone": "+961 1 746 288",
+      "present_raw_address": "Beirut, Lebanon",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Lisa",
+      "last_name": "Norton",
+      "email": "contact@medentalclinic.ma",
+      "title": "Principal Dentist",
+      "organization_name": "ME DENTAL CLINIC - Dr MOHAMMED EDDAIF",
+      "phone": "+212 6 63 09 54 71",
+      "present_raw_address": "Casablanca, Morocco",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Amr",
+      "last_name": "Azim",
+      "email": "info@maadidental.com",
+      "title": "Principal Dentist",
+      "organization_name": "\"Maadi Dental Center\" Prof.Dr. Amr A Azim",
+      "phone": "+20 12 28888950",
+      "present_raw_address": "Cairo, Egypt",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Abdul",
+      "last_name": "Aziz",
+      "email": "info@communitydental.om",
+      "title": "Principal Dentist",
+      "organization_name": "Community Dental Center",
+      "phone": "+968 22 833370",
+      "present_raw_address": "Muscat, Oman",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jangala",
+      "last_name": "Hari Awards",
+      "email": "info@falcondental.om",
+      "title": "Principal Dentist",
+      "organization_name": "Falcon Dental Center Azaiba",
+      "phone": "+968 7111 6755",
+      "present_raw_address": "Muscat, Oman",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Omar",
+      "last_name": "Boukharfien",
+      "email": "contact@uniqora.ma",
+      "title": "Principal Dentist",
+      "organization_name": "Uniqora Clinique Dentaire",
+      "phone": "+212 6 37 51 51 21",
+      "present_raw_address": "Tangier, Morocco",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sata",
+      "last_name": "Hanifi",
+      "email": "manager@easdc.com",
+      "title": "Principal Dentist",
+      "organization_name": "Euro Arabian Specialist Dental Center",
+      "phone": "+968 9925 8100",
+      "present_raw_address": "Muscat, Oman",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Riyad",
+      "last_name": "Kmail",
+      "email": "admin@aldanadentalcenter.com",
+      "title": "Principal Dentist",
+      "organization_name": "Al Dana Dental Center Al Sadd",
+      "phone": "+974 4434 0154",
+      "present_raw_address": "Doha, Qatar",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ahmed",
+      "last_name": "Shaalan",
+      "email": "info@zaindentalcenter.com",
+      "title": "Principal Dentist",
+      "organization_name": "Zain Dental Center مركز زين للأسنان",
+      "phone": "+974 5026 1261",
+      "present_raw_address": "Al Rayyan, Qatar",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ibrahim",
+      "last_name": "Masoud",
+      "email": "info@jedmed.net",
+      "title": "Principal Dentist",
+      "organization_name": "JedMed Health Center",
+      "phone": "+966 12 616 1999",
+      "present_raw_address": "Jeddah, Saudi Arabia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Waleed",
+      "last_name": "Hafiz",
+      "email": "info@tamdental.sa",
+      "title": "Principal Dentist",
+      "organization_name": "Tam Dental",
+      "phone": "+966 9200 33363",
+      "present_raw_address": "Jeddah, Saudi Arabia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Hassan",
+      "last_name": "Al-",
+      "email": "info@drhassanmedical.com",
+      "title": "Principal Dentist",
+      "organization_name": "Dr.Hassan Al Abdulla Dental Center مجمع الدكتور حسن العبدالله للاسنان",
+      "phone": "+974 4451 6691",
+      "present_raw_address": "Doha, Qatar",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ilya",
+      "last_name": "Kilimnichenko",
+      "email": "info@aesthet.ae",
+      "title": "Principal Dentist",
+      "organization_name": "Aesthete Dental Clinic - Dubai",
+      "phone": "+971 55 720 5927",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ursula",
+      "last_name": "Mansson",
+      "email": "doctors@aimpolyclinic.com",
+      "title": "Principal Dentist",
+      "organization_name": "Al Ain International Medical Polyclinic (AIMP)",
+      "phone": "+971 3 751 1660",
+      "present_raw_address": "Al Ain, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Samih",
+      "last_name": "Albahri Defined",
+      "email": "infoad@albahridental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Al Bahri Dental & Orthodontic Center, Al-Ain",
+      "phone": "+971 3 764 3273",
+      "present_raw_address": "Al Ain, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Israa",
+      "last_name": "Mahadi Abdelhadi",
+      "email": "info@alnoordental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Al Noor Medical Center مركز النور الطبي",
+      "phone": "+971 7 228 8451",
+      "present_raw_address": "Ras Al Khaimah, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Abdulhadi",
+      "last_name": "Siddiq Orthodontic",
+      "email": "clinic@siddiqdental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Siddiq Dental at Nu Yu MediSpa",
+      "phone": "+974 6655 4144",
+      "present_raw_address": "Doha, Qatar",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ola",
+      "last_name": "Majed",
+      "email": "info@damascare.ae",
+      "title": "Principal Dentist",
+      "organization_name": "Damas Care Dental Center",
+      "phone": "+971 3 782 3000",
+      "present_raw_address": "Al Ain, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Liliia",
+      "last_name": "Zhernova",
+      "email": "info@dentaldate.ae",
+      "title": "Principal Dentist",
+      "organization_name": "DentalDate Dental Clinic",
+      "phone": "+971 56 717 7223",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Afaq",
+      "last_name": "Samantha Madigan",
+      "email": "info@crescentclinics.ae",
+      "title": "Principal Dentist",
+      "organization_name": "Crescent Clinics",
+      "phone": "+971 55 890 6033",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Feroz",
+      "last_name": "Gafoor",
+      "email": "info@admpc.ae",
+      "title": "Principal Dentist",
+      "organization_name": "Al Dana Medical Poly Clinic",
+      "phone": "+971 52 878 9786",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sushma",
+      "last_name": "Chief",
+      "email": "info@lotusdentalclinic.net",
+      "title": "Principal Dentist",
+      "organization_name": "Lotus Dental Clinic in Al Nahda Dubai",
+      "phone": "+971 4 397 1667",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sherun",
+      "last_name": "Kandian Chemblon",
+      "email": "mail@midacclinic.ae",
+      "title": "Principal Dentist",
+      "organization_name": "MIDAC DENTAL CENTER",
+      "phone": "+971 6 569 9411",
+      "present_raw_address": "Sharjah, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Rashida",
+      "last_name": "Juzar Ali",
+      "email": "info@ledente.com",
+      "title": "Principal Dentist",
+      "organization_name": "Le Denté Dental Clinic - Cosmetic, Dental Implant, Invisalign, Smile Design Dubai",
+      "phone": "+971 56 828 3332",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Zahra",
+      "last_name": "Aljazaeri",
+      "email": "info@julphardental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Julphar Implant & Cosmetic Dental Center - Julphar Tower Branch",
+      "phone": "+971 7 227 1999",
+      "present_raw_address": "Ras Al Khaimah, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Meghna",
+      "last_name": "Bangera",
+      "email": "info@nationalmed.ae",
+      "title": "Principal Dentist",
+      "organization_name": "National Medical Center – GP",
+      "phone": "+971 55 554 4606",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mohammed",
+      "last_name": "Alherani",
+      "email": "info@oval-clinic.com",
+      "title": "Principal Dentist",
+      "organization_name": "Oval Dental Clinic",
+      "phone": "+971 4 340 0900",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. John",
+      "last_name": "Ranjin Bera",
+      "email": "frontoffice@nrmdc.ae",
+      "title": "Principal Dentist",
+      "organization_name": "New Royal Medical and Dental Center L.L.C",
+      "phone": "+971 7 221 2050",
+      "present_raw_address": "Ras Al Khaimah, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Hasan",
+      "last_name": "Odeh",
+      "email": "admin@geminimc.com",
+      "title": "Principal Dentist",
+      "organization_name": "Gemini Medical Center",
+      "phone": "+971 4 225 2000",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Auday",
+      "last_name": "Adnan Al",
+      "email": "info@gorgeoussdc.com",
+      "title": "Principal Dentist",
+      "organization_name": "Gorgeous Smile Dental Center",
+      "phone": "+971 4 456 1946",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Keerthan",
+      "last_name": "Shashidhar",
+      "email": "info@qasralreemclinic.com",
+      "title": "Principal Dentist",
+      "organization_name": "Qasr Al Reem Dental & Medical Centre",
+      "phone": "+971 6 767 2263",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Vrata",
+      "last_name": "Shetty",
+      "email": "info@rexmedicalcentre.com",
+      "title": "Principal Dentist",
+      "organization_name": "Rex Medical Centre I Dental Clinic in Sheikh Zayed Road, Dubai",
+      "phone": "+971 4 321 1811",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Abdullah",
+      "last_name": "Mezel",
+      "email": "info@revivedental.ae",
+      "title": "Principal Dentist",
+      "organization_name": "Revive Dental Clinic",
+      "phone": "+971 4 276 4269",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sana",
+      "last_name": "Nabeel",
+      "email": "care@elementsmedicalcenter.com",
+      "title": "Principal Dentist",
+      "organization_name": "Elements Medical Center",
+      "phone": "+971 6 577 5909",
+      "present_raw_address": "Sharjah, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Rashmi",
+      "last_name": "Jaiswal",
+      "email": "info@sejovi.com",
+      "title": "Principal Dentist",
+      "organization_name": "Sejovi Dental & Implant Center, JLT",
+      "phone": "+971 50 281 6170",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Suhel",
+      "last_name": "Dabawala",
+      "email": "info@kidsdentistuae.com",
+      "title": "Principal Dentist",
+      "organization_name": "The Kids Dentist",
+      "phone": "+971 54 556 7296",
+      "present_raw_address": "Abu Dhabi, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mohammed",
+      "last_name": "Qattawi",
+      "email": "info@ydmc.ae",
+      "title": "Principal Dentist",
+      "organization_name": "Your Dental and Medical Center - يور دينتال اند ميديكال سنتر خليفة أ",
+      "phone": "+971 2 585 5999",
+      "present_raw_address": "Abu Dhabi, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Chantal",
+      "last_name": "Nanaa",
+      "email": "info@thedentalboutique.ae",
+      "title": "Principal Dentist",
+      "organization_name": "The Dental Boutique",
+      "phone": "+971 4 399 6630",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sajeev",
+      "last_name": "Valsalan English",
+      "email": "info@dentalcentrealain.com",
+      "title": "Principal Dentist",
+      "organization_name": "University Dental Centre Al Ain (Dr Sajeev)",
+      "phone": "+971 3 764 3787",
+      "present_raw_address": "Al Ain, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Roshanak",
+      "last_name": "Amrein",
+      "email": "reception@adelaidecosmeticdentistry.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Adelaide Cosmetic Dentistry",
+      "phone": "+61 8 8271 9771",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Oi",
+      "last_name": "Kit Berly",
+      "email": "contact@adelaidedentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Adelaide DentalCare",
+      "phone": "+61 8 8212 5976",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Joon",
+      "last_name": "Kwon",
+      "email": "hello@akoyadentistry.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Akoya Dentistry",
+      "phone": "+61 8 8251 1889",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Jeremy",
+      "last_name": "Schocroft",
+      "email": "info@alfredtondental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Alfredton Dental Ballarat",
+      "phone": "+61 3 5334 2500",
+      "present_raw_address": "Ballarat, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sara",
+      "last_name": "Chiam",
+      "email": "info@alphadentalgroup.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Alpha Dental",
+      "phone": "+61 8 9313 1182",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Swathi",
+      "last_name": "Dasari",
+      "email": "info@atwellsmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Atwell Smiles Dental",
+      "phone": "+61 8 6192 3249",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Emily",
+      "last_name": "Lui",
+      "email": "info@ballaratdentalgroup.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Ballarat Dental Group",
+      "phone": "+61 3 5331 2755",
+      "present_raw_address": "Ballarat, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Nick",
+      "last_name": "Heide",
+      "email": "info@brightondentalcaresa.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Brighton Dental Care",
+      "phone": "+61 8 8377 5941",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Thomas",
+      "last_name": "Gao",
+      "email": "reception@brisbanelaserdentist.com",
+      "title": "Principal Dentist",
+      "organization_name": "Brisbane General & Laser Dentist",
+      "phone": "+61 7 3397 1216",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Tony",
+      "last_name": "Strangio",
+      "email": "info@candlewooddentalcentre.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Candlewood Dental Joondalup",
+      "phone": "+61 8 9404 9520",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Tina",
+      "last_name": "Principal Dentist",
+      "email": "admin@cityfamilydentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "City Family Dental Care",
+      "phone": "+61 3 9654 4455",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Peter",
+      "last_name": "Loveday",
+      "email": "hello@claritydentalfourways.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Clarity Dental Fourways",
+      "phone": "+61 7 4957 5757",
+      "present_raw_address": "Mackay, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Yvonne",
+      "last_name": "King",
+      "email": "info@cldc.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Cosmetic and Laser Dentistry Centre - Dentist Caulfield",
+      "phone": "+61 3 9500 2084",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Richard",
+      "last_name": "Olive",
+      "email": "info@cpdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "CP Dental - South Brisbane",
+      "phone": "+61 7 3050 3030",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Christine",
+      "last_name": "Brzezniak",
+      "email": "info@crdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Cross Road Dental - Dentist Plympton",
+      "phone": "+61 8 8004 5137",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Lingaiah",
+      "last_name": "Dronavalli",
+      "email": "info@dakabindental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Dakabin Dental",
+      "phone": "+61 7 3888 7752",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Alannah",
+      "last_name": "Freer",
+      "email": "info@dent8.net.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dent8 Dental",
+      "phone": "+61 7 3871 3035",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Anthony",
+      "last_name": "Lazarou",
+      "email": "info@dentallodge.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dental Lodge",
+      "phone": "+61 2 9524 1388",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Angelo",
+      "last_name": "Vrodos",
+      "email": "smile@dentistryonunley.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Dentistry on Unley",
+      "phone": "+61 8 8272 9087",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Baani",
+      "last_name": "Singh",
+      "email": "reception@eastgeelongdentalpractice.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "East Geelong Dental Practice",
+      "phone": "+61 3 5229 3945",
+      "present_raw_address": "Geelong, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sam",
+      "last_name": "Seyedzadeh",
+      "email": "info@exceptionaldental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Exceptional Dental",
+      "phone": "+61 7 5504 7002",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Matthew",
+      "last_name": "Bodo",
+      "email": "info@firstbite.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "FirstBite Dental Essendon",
+      "phone": "+61 3 9379 1893",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Roxanne",
+      "last_name": "Irani",
+      "email": "appointments@gentleandcaringdentistry.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Gentle and Caring Dentistry Maroubra, Sydney",
+      "phone": "+61 2 9349 6668",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Brandon",
+      "last_name": "Hoe",
+      "email": "adelaide@gentledentistryadelaide.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Gentle Dentistry Adelaide",
+      "phone": "+61 8 8223 5908",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Peter",
+      "last_name": "Laird",
+      "email": "info@glenferriedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Glenferrie Dental",
+      "phone": "+61 3 9818 1930",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Bob",
+      "last_name": "Wills",
+      "email": "admin@gracevilledentalsurgery.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Graceville Dental Surgery",
+      "phone": "+61 7 3379 1328",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sonia",
+      "last_name": "Deveshvar",
+      "email": "admin@hashtagdentist.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Hashtag Dentist",
+      "phone": "+61 432 277 707",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Leonard",
+      "last_name": "Tan",
+      "email": "contact@highroaddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "High Road Dental and Implant Centre Willetton",
+      "phone": "+61 8 9457 9496",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Vas",
+      "last_name": "Srinivasan",
+      "email": "info@invisibleorthodontics.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Invisible Orthodontics",
+      "phone": "+61 7 5437 8080",
+      "present_raw_address": "Sunshine Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Peter",
+      "last_name": "Nguyen",
+      "email": "enquiries@jettyroaddentalclinic.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Jetty Road Dental Clinic",
+      "phone": "+61 8 8295 2607",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sudhesh",
+      "last_name": "Sukhnundan",
+      "email": "info@kitchenerstreetdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Kitchener Street Dental",
+      "phone": "+61 7 4638 5111",
+      "present_raw_address": "Toowoomba, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Shelton",
+      "last_name": "Jeyaratnam",
+      "email": "enquiry@landaledental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Landale Dental Box Hill",
+      "phone": "+61 3 9899 0148",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ailin",
+      "last_name": "Teo",
+      "email": "info@lovelydentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Lovely Dental Care",
+      "phone": "+61 3 5298 1020",
+      "present_raw_address": "Geelong, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Leith",
+      "last_name": "Jacobs",
+      "email": "admin@manlycorsodental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Manly Corso Dental",
+      "phone": "+61 2 9977 4909",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Simrat",
+      "last_name": "Hayer",
+      "email": "reception@marketplacedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Marketplace Dental Centre",
+      "phone": "+61 2 6971 8764",
+      "present_raw_address": "Wagga Wagga, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Luke",
+      "last_name": "Vale",
+      "email": "info@martinvaledentistry.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Martin Vale Dentistry",
+      "phone": "+61 3 5443 5006",
+      "present_raw_address": "Bendigo, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. John",
+      "last_name": "Swain",
+      "email": "reception@merseydental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Mersey Dental Pty Ltd",
+      "phone": "+61 3 6424 3400",
+      "present_raw_address": "Devonport, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Rekha",
+      "last_name": "Halasagi",
+      "email": "dentist@midwaydentalclinic.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Midway Dental Clinic Ryde",
+      "phone": "+61 2 9878 4363",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Kris",
+      "last_name": "Thyer",
+      "email": "reception@mymidlanddentist.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "My Midland Dentist",
+      "phone": "+61 8 6244 1799",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Anna",
+      "last_name": "Sahafi",
+      "email": "reception@nordicdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Nordic Dental",
+      "phone": "+61 2 9199 9644",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Johannes",
+      "last_name": "Yap",
+      "email": "info@odindental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Odin House Dental Surgery",
+      "phone": "+61 8 9468 7153",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Andrew",
+      "last_name": "Chan",
+      "email": "info@opulentdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Opulent Dental",
+      "phone": "+61 8 6244 1733",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Siva",
+      "last_name": "Vasudavan",
+      "email": "info@smilewithconfidence.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Orthodontics on St Quentin",
+      "phone": "+61 8 9384 6855",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Andrew",
+      "last_name": "Waymouth",
+      "email": "info@potterdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Potter Dental",
+      "phone": "+61 3 5338 8412",
+      "present_raw_address": "Ballarat, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Natalia",
+      "last_name": "Berrios",
+      "email": "care@reneusmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Reneu Smiles",
+      "phone": "+61 3 8000 4005",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Nicole",
+      "last_name": "Floyd",
+      "email": "reception@riversidedentalspa.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Riverside Dental Spa",
+      "phone": "+61 2 4323 4323",
+      "present_raw_address": "Central Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Allan",
+      "last_name": "Ossip",
+      "email": "info@shiningdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Shining Dental Castle Hill",
+      "phone": "+61 2 9899 9596",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Rupesh",
+      "last_name": "Phirangi",
+      "email": "info@smilesydney.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Smile Sydney",
+      "phone": "+61 2 9955 3244",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Lisa",
+      "last_name": "Guo",
+      "email": "reception@smilewithme.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Smile With Me",
+      "phone": "+61 3 5441 1023",
+      "present_raw_address": "Bendigo, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Rita",
+      "last_name": "Lai",
+      "email": "hi@souldental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Soul Dental",
+      "phone": "+61 7 5556 4777",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Kshipra",
+      "last_name": "Deodhar",
+      "email": "info@southfremantledental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "South Fremantle Family Dental",
+      "phone": "+61 8 9335 7643",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Nazila",
+      "last_name": "Nosratieh",
+      "email": "info@stleonardsdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "St Leonards Green Dental",
+      "phone": "+61 2 9438 4352",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Nick",
+      "last_name": "Agiannidis",
+      "email": "admin@stmarysdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "St Marys Dental Care",
+      "phone": "+61 8 8276 1152",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Laura",
+      "last_name": "Why Choose",
+      "email": "info@straightsmilecentre.com",
+      "title": "Principal Dentist",
+      "organization_name": "Straight Smile Centre - Glenelg",
+      "phone": "+61 8 8364 4311",
+      "present_raw_address": "Adelaide, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Zeba",
+      "last_name": "Sayed",
+      "email": "info@sydneydentalhub.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Sydney Dental Hub",
+      "phone": "+61 2 9482 4286",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Zachary",
+      "last_name": "Taylor",
+      "email": "concierge@teethonferry.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Teeth on Ferry",
+      "phone": "+61 7 5528 4000",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Patrick",
+      "last_name": "Martin",
+      "email": "info@thedentalboutique.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "The Dental Boutique",
+      "phone": "+61 7 5591 2262",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ish",
+      "last_name": "Goonewardene",
+      "email": "dentist@totalcaredentistry.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Totalcare Dental and Dermal - Dentist Bondi Junction",
+      "phone": "+61 2 9387 3637",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Axel",
+      "last_name": "Greve",
+      "email": "indooroopilly@totallysmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Totally Smiles Indooroopilly",
+      "phone": "+61 7 3878 9799",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sue",
+      "last_name": "Huang",
+      "email": "info@udental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Udental",
+      "phone": "+61 2 9699 9522",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ahmed",
+      "last_name": "Emad",
+      "email": "info@ahmedemadclinics.com",
+      "title": "Principal Dentist",
+      "organization_name": "Dr. Ahmed Emad Dental Clinics ( AM Clinics )",
+      "phone": "+20 12 85717987",
+      "present_raw_address": "Cairo, Egypt",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Kapil",
+      "last_name": "Girdhar",
+      "email": "info@amwaajdental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Amwaaj Dental Center",
+      "phone": "+965 6660 8700",
+      "present_raw_address": "Salmiya, Kuwait",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ahmed",
+      "last_name": "Alkhaldi",
+      "email": "info@snclinics.com",
+      "title": "Principal Dentist",
+      "organization_name": "SN Clinics - Mazaya Clinic V",
+      "phone": "+965 1808 111",
+      "present_raw_address": "Farwaniya, Kuwait",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Martin",
+      "last_name": "Thomas",
+      "email": "info@drmartindentalclinic.com",
+      "title": "Principal Dentist",
+      "organization_name": "DR MARTIN DENTAL CLINIC",
+      "phone": "+974 4444 4330",
+      "present_raw_address": "Doha, Qatar",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Vinothini",
+      "last_name": "Mangalaraj",
+      "email": "info@shineandsmile.ae",
+      "title": "Principal Dentist",
+      "organization_name": "Shine & Smile Dental Clinic",
+      "phone": "+971 4 224 2100",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sagar",
+      "last_name": "Sikka",
+      "email": "info@sikkadentalclinic.com",
+      "title": "Principal Dentist",
+      "organization_name": "Sikka Dental Clinic",
+      "phone": "+971 50 222 9153",
+      "present_raw_address": "Dubai, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mowaffak",
+      "last_name": "Ajaj",
+      "email": "info@synergydental.ae",
+      "title": "Principal Dentist",
+      "organization_name": "Synergy Dental Center - Al Bateen Abu Dhabi",
+      "phone": "+971 800 7900",
+      "present_raw_address": "Abu Dhabi, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Salem",
+      "last_name": "Nasour Tannous",
+      "email": "info@amc-uae.ae",
+      "title": "Principal Dentist",
+      "organization_name": "مركز الأندلس الطبي Al Andalus Medical Center",
+      "phone": "+971 3 755 4422",
+      "present_raw_address": "Al Ain, UAE",
+      "append_label_names": [
+        "Dental Clinics - Tier 1B Handshake Verified"
+      ]
+    }
+  ],
+  "run_dedupe": true
+}

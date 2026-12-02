@@ -1,0 +1,29 @@
+{
+  "hooks": {
+    "BeforeTool": [
+      {
+        "matcher": "^run_shell_command$",
+        "hooks": [
+          {
+            "name": "impeccable-session",
+            "type": "command",
+            "command": "python -c \"import os,subprocess; p=os.path.join(os.environ.get('GEMINI_PROJECT_DIR','.'),'.gemini','skills','impeccable','scripts','impeccable.cmd'); subprocess.call([p,'hook']) if os.name=='nt' and os.path.isfile(p) else None\"",
+            "timeout": 5000
+          }
+        ]
+      }
+    ],
+    "AfterAgent": [
+      {
+        "hooks": [
+          {
+            "name": "impeccable-completion",
+            "type": "command",
+            "command": "python -c \"import os,subprocess; p=os.path.join(os.environ.get('GEMINI_PROJECT_DIR','.'),'.gemini','skills','impeccable','scripts','impeccable.cmd'); subprocess.call([p,'hook']) if os.name=='nt' and os.path.isfile(p) else None\"",
+            "timeout": 30000
+          }
+        ]
+      }
+    ]
+  }
+}

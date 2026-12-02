@@ -1,0 +1,52 @@
+# Unified Docker Compose Stack for RingAssist Outreach & Verification Services
+# Location: services/docker-compose.yml
+#
+# Ports:
+#   - 8080: Google Maps Lead Scraping Engine (gosom/google-maps-scraper, Web/API mode)
+#   - 7000: OpenSERP Multi-Engine Search API (karust/openserp)
+#   - 8081: Reacher Rust SMTP & Mailbox Verifier (reacherhq/backend)
+#
+# Quick Start Commands (run from repository root):
+#   1. Bootstrap service repos: python pipelines/composio_sync/workspace_manager.py --bootstrap
+#   2. Core Scraping & SERP:    docker compose -f services/docker-compose.yml up -d google-maps-scraper openserp
+#   3. Full Stack w/ Verifiers: docker compose -f services/docker-compose.yml --profile verifiers up -d
+
+services:
+  google-maps-scraper:
+    image: gosom/google-maps-scraper:latest
+    container_name: ringassist-gmaps-scraper
+    shm_size: "1gb"
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - gmaps_data:/gmapsdata
+      - gmaps_cache:/opt
+    command: ["-web", "-data-folder", "/gmapsdata", "-c", "5", "-pages-per-browser", "3"]
+    restart: unless-stopped
+
+  openserp:
+    build:
+      context: ./openserp
+      dockerfile: Dockerfile
+    container_name: ringassist-openserp
+    ports:
+      - "127.0.0.1:7000:7000"
+    command: ["serve", "-a", "0.0.0.0", "-p", "7000"]
+    restart: unless-stopped
+
+  reacher:
+    image: reacherhq/backend:latest
+    container_name: ringassist-reacher
+    profiles: ["verifiers", "all"]
+    ports:
+      - "127.0.0.1:8081:8080"
+    environment:
+      - RCH__HTTP_HOST=0.0.0.0
+      - RCH__HTTP_PORT=8080
+      - RCH__HELLO_NAME=ring-assist.net
+      - RCH__FROM_EMAIL=verify@ring-assist.net
+    restart: unless-stopped
+
+volumes:
+  gmaps_data:
+  gmaps_cache:

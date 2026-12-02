@@ -1,0 +1,6 @@
+# Mailboxes Registry — Connected Sender Accounts
+
+| Email Address | Owner | Apollo Account / ID | Composio Gmail ID (Alias) | Assigned Sequences & Campaigns | Warmup / Health Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `widad@ring-assist.net` | Widad Kamran | Native `apollo` MCP · Mailbox ID: `6a9394946545a1001850bc02` (`user_id: 6a9394956545a1001850bd54`) | `gmail_mysis-limber` (`widad-ringassist`) + Docs `googledocs_larigo-mother` | `Hotels Reachouts` (`55/day`), `Restaurant` (`55/day`), & Direct AI Data Buyers Outreach | Cleaned `98` risky catch-all/gateway contacts on Dec 1, 2026 (`84` Hotels + `205` Restaurant clean active). **Action Note:** Disable TrulyInbox synthetic warmup on live cold mailbox per `email-marketing-bible` Heatwave rule. |
+| `ubaidullah@ring-assist.net` | Ubaidullah Ismail | Composio `apollo` (`apollo_kitter-avives` / `ubaidullah_ringassist` · `user_id: 6adb6010cb19a100145a4fba`) | `gmail_burgoo-stull` (`ubaidullah_gmail`) | `Dental Clinics` (`6b02b2091046f80020844afa`) | Cleaned `193` risky catch-all, dead-MX, M365-nonexistent & Gmail-bounced contacts on Dec 1, 2026 (`484` clean active remaining). **Action Note:** Disable TrulyInbox synthetic warmup on live cold mailbox. |

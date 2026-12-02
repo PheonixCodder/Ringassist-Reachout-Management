@@ -1,0 +1,1776 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>RingAssist — AI Data Buyers Executive Dossier &amp; 8-Company One-Pagers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <style>
+    /* ==========================================================================
+       DESIGN.md — IBM Carbon × Sanity Architectural Dossier System
+       Self-Contained Native CSS (No CDN Dependency)
+       Fonts: IBM Plex Sans (300/400/500/600) + IBM Plex Mono (400/500)
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    :root {
+      --canvas: #ffffff;
+      --surface-1: #f4f4f4;
+      --surface-2: #e0e0e0;
+      --ink: #161616;
+      --ink-muted: #525252;
+      --ink-subtle: #6f6f6f;
+      --hairline: #e0e0e0;
+      --hairline-strong: #161616;
+      --primary: #0f62fe;
+      --primary-hover: #0050e6;
+      --primary-press: #002d9c;
+      --on-primary: #ffffff;
+
+      --status-green-fg: #198038;
+      --status-green-bg: #defbe6;
+      --status-amber-fg: #8e6a00;
+      --status-amber-bg: #fcf4d6;
+      --status-red-fg: #da1e28;
+      --status-red-bg: #fff1f1;
+      --status-blue-fg: #0043ce;
+      --status-blue-bg: #edf5ff;
+
+      color-scheme: light dark;
+      accent-color: var(--primary);
+      scrollbar-color: var(--ink-subtle) var(--surface-1);
+      scrollbar-width: thin;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --canvas: #0b0b0b;
+        --surface-1: #161616;
+        --surface-2: #262626;
+        --ink: #f4f4f4;
+        --ink-muted: #b9b9b9;
+        --ink-subtle: #8c8c8c;
+        --hairline: #262626;
+        --hairline-strong: #f4f4f4;
+        --primary: #4589ff;
+        --primary-hover: #0f62fe;
+        --primary-press: #0043ce;
+        --on-primary: #ffffff;
+
+        --status-green-fg: #42be65;
+        --status-green-bg: #072b12;
+        --status-amber-fg: #f1c21b;
+        --status-amber-bg: #2b2100;
+        --status-red-fg: #ff8389;
+        --status-red-bg: #320709;
+        --status-blue-fg: #78a9ff;
+        --status-blue-bg: #051b3b;
+      }
+    }
+
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --canvas: #0b0b0b;
+      --surface-1: #161616;
+      --surface-2: #262626;
+      --ink: #f4f4f4;
+      --ink-muted: #b9b9b9;
+      --ink-subtle: #8c8c8c;
+      --hairline: #262626;
+      --hairline-strong: #f4f4f4;
+      --primary: #4589ff;
+      --primary-hover: #0f62fe;
+      --primary-press: #0043ce;
+      --on-primary: #ffffff;
+
+      --status-green-fg: #42be65;
+      --status-green-bg: #072b12;
+      --status-amber-fg: #f1c21b;
+      --status-amber-bg: #2b2100;
+      --status-red-fg: #ff8389;
+      --status-red-bg: #320709;
+      --status-blue-fg: #78a9ff;
+      --status-blue-bg: #051b3b;
+    }
+
+    ::selection {
+      background-color: var(--primary);
+      color: var(--on-primary);
+    }
+
+    body {
+      font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      letter-spacing: 0.16px;
+      background-color: var(--canvas);
+      color: var(--ink);
+      margin: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container-shell {
+      max-width: 1440px;
+      margin-inline: auto;
+      padding-inline: 32px;
+    }
+
+    @media (max-width: 640px) {
+      .container-shell {
+        padding-inline: 20px;
+      }
+    }
+
+    .font-mono-code {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 13px;
+      line-height: 1.5;
+      letter-spacing: 0px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Typography Hierarchy from DESIGN.md (Strict >= 1.25x steps) */
+    h1.display-title {
+      font-family: "IBM Plex Sans", system-ui, sans-serif;
+      font-size: 42px;
+      font-weight: 300;
+      line-height: 1.16;
+      letter-spacing: -0.4px;
+      color: var(--ink);
+      text-wrap: balance;
+      margin: 0 0 16px 0;
+    }
+
+    h2.section-headline {
+      font-family: "IBM Plex Sans", system-ui, sans-serif;
+      font-size: 32px;
+      font-weight: 400;
+      line-height: 1.22;
+      letter-spacing: -0.2px;
+      color: var(--ink);
+      text-wrap: balance;
+      margin: 0 0 16px 0;
+    }
+
+    h3.subhead-title {
+      font-family: "IBM Plex Sans", system-ui, sans-serif;
+      font-size: 22px;
+      font-weight: 500;
+      line-height: 1.30;
+      letter-spacing: 0px;
+      color: var(--ink);
+      text-wrap: balance;
+      margin: 0 0 12px 0;
+    }
+
+    p.prose-measure {
+      max-width: 70ch;
+      text-wrap: pretty;
+      color: var(--ink-muted);
+      font-size: 16px;
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    /* Top Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background-color: var(--canvas);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .header-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-block: 20px;
+    }
+
+    .brand-cluster {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand-monogram {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--ink);
+      color: var(--canvas);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 8px;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Carbon Buttons (0px radius per DESIGN.md) */
+    .btn-carbon-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--primary);
+      color: var(--on-primary);
+      font-family: "IBM Plex Sans", system-ui, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.29;
+      letter-spacing: 0.16px;
+      padding: 12px 20px;
+      border-radius: 0px;
+      border: 1px solid var(--primary);
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 150ms cubic-bezier(0.2, 0, 0.38, 0.9);
+    }
+    .btn-carbon-primary:hover {
+      background-color: var(--primary-hover);
+    }
+    .btn-carbon-primary:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 2px;
+    }
+
+    .btn-carbon-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--surface-1);
+      color: var(--ink);
+      font-family: "IBM Plex Sans", system-ui, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.29;
+      letter-spacing: 0.16px;
+      padding: 10px 16px;
+      border-radius: 0px;
+      border: 1px solid var(--hairline);
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 150ms cubic-bezier(0.2, 0, 0.38, 0.9), border-color 150ms ease;
+    }
+    .btn-carbon-secondary:hover {
+      background-color: var(--surface-2);
+      border-color: var(--ink-subtle);
+    }
+    .btn-carbon-secondary:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+
+    /* Status Tags (Generous 6px 12px padding so text is never cramped) */
+    .tag-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.4;
+      letter-spacing: 0.32px;
+      border-radius: 2px;
+      white-space: nowrap;
+    }
+    .tag-green {
+      background-color: var(--status-green-bg);
+      color: var(--status-green-fg);
+    }
+    .tag-amber {
+      background-color: var(--status-amber-bg);
+      color: var(--status-amber-fg);
+    }
+    .tag-red {
+      background-color: var(--status-red-bg);
+      color: var(--status-red-fg);
+    }
+    .tag-blue {
+      background-color: var(--status-blue-bg);
+      color: var(--status-blue-fg);
+    }
+    .tag-neutral {
+      background-color: var(--surface-1);
+      color: var(--ink);
+    }
+
+    /* Accessible Tablist */
+    .carbon-tablist {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: inline proximity;
+      border-top: 1px solid var(--hairline);
+      background-color: var(--canvas);
+      padding: 0;
+    }
+
+    .carbon-tab {
+      flex: none;
+      scroll-snap-align: start;
+      position: relative;
+      padding: 16px 20px;
+      font-family: "IBM Plex Sans", system-ui, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.29;
+      letter-spacing: 0.16px;
+      color: var(--ink-muted);
+      background: transparent;
+      border: none;
+      border-right: 1px solid var(--hairline);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 150ms ease, background-color 150ms ease;
+    }
+    .carbon-tab:hover {
+      color: var(--ink);
+      background-color: var(--surface-1);
+    }
+    .carbon-tab:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: -2px;
+    }
+    .carbon-tab[aria-selected="true"] {
+      color: var(--ink);
+      background-color: var(--surface-1);
+    }
+    .carbon-tab[aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      border-top: 3px solid var(--primary);
+    }
+
+    /* Main Content Spacing & Dividers */
+    .main-stage {
+      padding-block: 48px 80px;
+    }
+
+    .section-block {
+      padding-block: 48px;
+    }
+    .section-block:first-child {
+      padding-top: 0;
+    }
+
+    .section-rule {
+      border: 0;
+      border-top: 1px solid var(--hairline);
+      margin: 0;
+    }
+
+    /* Flat Architectural Grids (No wrapper border + zero-inset child collisions) */
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      margin-top: 32px;
+      padding: 24px;
+      background-color: var(--surface-1);
+    }
+
+    .kpi-cell {
+      padding: 8px 12px;
+    }
+
+    .kpi-value {
+      font-size: 32px;
+      font-weight: 400;
+      line-height: 1.2;
+      margin-top: 6px;
+      color: var(--ink);
+    }
+
+    .three-col-dossier {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 32px;
+    }
+
+    @media (max-width: 1024px) {
+      .three-col-dossier {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .dossier-column {
+      background-color: var(--surface-1);
+      padding: 32px;
+    }
+
+    .dossier-list {
+      margin: 20px 0 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .dossier-list-item {
+      padding-block: 14px;
+    }
+    .dossier-list-item + .dossier-list-item {
+      border-top: 1px solid var(--hairline);
+    }
+
+    /* Portal 2-Column Grid */
+    .portal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 32px;
+    }
+
+    @media (max-width: 900px) {
+      .portal-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .portal-panel {
+      background-color: var(--surface-1);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    /* Company One-Pager Layout */
+    .onepager-article {
+      padding-block: 48px;
+    }
+
+    .onepager-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 28px;
+    }
+
+    .onepager-meta-bar {
+      background-color: var(--surface-1);
+      padding: 20px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 14px;
+      margin-bottom: 32px;
+    }
+
+    .onepager-two-col {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      gap: 40px;
+    }
+
+    @media (max-width: 1024px) {
+      .onepager-two-col {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .email-quote-box {
+      background-color: var(--surface-1);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    .clean-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .clean-list li {
+      padding-block: 14px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .clean-list li + li {
+      border-top: 1px solid var(--hairline);
+    }
+
+    /* Responsive Data Table */
+    .table-region {
+      overflow-x: auto;
+      max-inline-size: 100%;
+      container-type: inline-size;
+      background-color: var(--canvas);
+      margin-top: 24px;
+      padding-bottom: 12px;
+    }
+
+    .carbon-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .carbon-table thead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+      background-color: var(--surface-1);
+      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline-strong);
+    }
+
+    .carbon-table th,
+    .carbon-table td {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--hairline);
+      vertical-align: top;
+    }
+
+    .carbon-table thead th {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.32px;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .carbon-table tbody th {
+      position: sticky;
+      inset-inline-start: 0;
+      z-index: 1;
+      background-color: var(--canvas);
+      font-weight: 600;
+      border-right: 1px solid var(--hairline);
+    }
+
+    .carbon-table tbody tr:hover td,
+    .carbon-table tbody tr:hover th {
+      background-color: var(--surface-1);
+    }
+
+    @container (width < 720px) {
+      .carbon-table,
+      .carbon-table thead,
+      .carbon-table tbody,
+      .carbon-table tr,
+      .carbon-table th,
+      .carbon-table td {
+        display: block;
+      }
+      .carbon-table thead {
+        display: none;
+      }
+      .carbon-table tr {
+        margin-bottom: 24px;
+        border-top: 2px solid var(--hairline-strong);
+      }
+      .carbon-table tbody th {
+        position: static;
+        background-color: var(--surface-1);
+        border-right: none;
+      }
+      .carbon-table td::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 12px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.32px;
+        color: var(--ink-muted);
+        margin-bottom: 4px;
+      }
+    }
+
+    .link-inline {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      font-weight: 500;
+    }
+    .link-inline:hover {
+      color: var(--primary-hover);
+    }
+
+    .site-footer {
+      background-color: var(--surface-1);
+      padding-block: 40px;
+      margin-top: 64px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      [role="tabpanel"][hidden] {
+        display: block !important;
+      }
+      .print-page-break {
+        page-break-before: always;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Architectural Header Bar -->
+  <header class="site-header">
+    <div class="container-shell">
+      <div class="header-top-row">
+        <div class="brand-cluster">
+          <div class="brand-monogram">RA</div>
+          <div>
+            <div style="font-weight: 600; font-size: 16px;">RingAssist — AI Data Licensing &amp; B2B Buyer Dossier</div>
+            <div class="font-mono-code" style="color: var(--ink-muted);">
+              Prepared for Widad Kamran &bull; 8 Responding Buyers &bull; 20 Inbound Messages &bull; Nov 14, 2026
+            </div>
+          </div>
+        </div>
+
+        <div class="header-actions no-print">
+          <a href="https://docs.google.com/spreadsheets/d/1EENsjaT5utXOFve55FN4_eNIa3vLGRIj2jrOzD9BH7U/edit?usp=sharing" target="_blank" rel="noopener" class="btn-carbon-secondary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18"/><path d="M3 9h18M9 21V9"/></svg>
+            <span>Master Sheet (65 Buyers)</span>
+          </a>
+          <a href="https://docs.google.com/document/d/1vDBn4Ohlo2i1htc8wOv9mZw_6lm0jAAfmpA9zMWLKrs/edit?usp=sharing" target="_blank" rel="noopener" class="btn-carbon-secondary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg>
+            <span>Live Replies Doc</span>
+          </a>
+          <button type="button" id="printAllBtn" class="btn-carbon-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            <span>Print All 8 One-Pagers</span>
+          </button>
+          <button type="button" id="themeToggleBtn" aria-label="Switch between light and dark color themes" class="btn-carbon-secondary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            <span id="themeToggleLabel">Dark Surface</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Multi-Page Architectural Tab Navigation -->
+      <div class="carbon-tablist no-print" role="tablist" focusgroup="tablist nomemory" aria-label="Dossier Views and Individual Company One-Pagers">
+        <button type="button" role="tab" id="tab-overview" aria-selected="true" focusgroupstart data-target="panel-overview" class="carbon-tab">
+          Executive Answers &amp; Matrix
+        </button>
+        <button type="button" role="tab" id="tab-portals" aria-selected="false" data-target="panel-portals" class="carbon-tab">
+          Portals, NDAs &amp; Regional Rules (8)
+        </button>
+        <button type="button" role="tab" id="tab-all-onepagers" aria-selected="false" data-target="panel-all-onepagers" class="carbon-tab">
+          All 8 One-Pagers (Full Dossier)
+        </button>
+        <button type="button" role="tab" id="tab-turing" aria-selected="false" data-target="panel-turing" class="carbon-tab">
+          Turing ($2.2B)
+        </button>
+        <button type="button" role="tab" id="tab-handshake" aria-selected="false" data-target="panel-handshake" class="carbon-tab">
+          Handshake AI ($1.15B ARR)
+        </button>
+        <button type="button" role="tab" id="tab-sourcex" aria-selected="false" data-target="panel-sourcex" class="carbon-tab">
+          SourceX ($4M Cap)
+        </button>
+        <button type="button" role="tab" id="tab-superannotate" aria-selected="false" data-target="panel-superannotate" class="carbon-tab">
+          SuperAnnotate (Nov 17 Call)
+        </button>
+        <button type="button" role="tab" id="tab-micro1" aria-selected="false" data-target="panel-micro1" class="carbon-tab">
+          micro1 ($4.0B)
+        </button>
+        <button type="button" role="tab" id="tab-pewter" aria-selected="false" data-target="panel-pewter" class="carbon-tab">
+          Pewter Data (US / Intl)
+        </button>
+        <button type="button" role="tab" id="tab-datarade" aria-selected="false" data-target="panel-datarade" class="carbon-tab">
+          Datarade (500+ Vendors)
+        </button>
+        <button type="button" role="tab" id="tab-polyshares" aria-selected="false" data-target="panel-polyshares" class="carbon-tab">
+          Polyshares (Film / Archive)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container-shell main-stage">
+
+    <!-- =================================================================== -->
+    <!-- PANEL 1: EXECUTIVE ANSWERS & MASTER MATRIX                          -->
+    <!-- =================================================================== -->
+    <div role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+
+      <!-- Hero Briefing Block -->
+      <section class="section-block">
+        <h1 class="display-title">AI Data Buyers Intelligence &amp; Deal Pipeline</h1>
+        <p class="prose-measure">
+          Out of 65 AI labs, foundries, and data aggregators contacted across our three master sheet tabs, 8 companies responded (12.3% cold reply rate, 20 inbound messages). Five companies replied a second time after Widad's November 11 follow-up, while three routed through self-serve provider portals or requested a full dataset catalog on November 13.
+        </p>
+
+        <div class="kpi-strip">
+          <div class="kpi-cell">
+            <div class="font-mono-code" style="color: var(--ink-muted);">RESPONDING BUYERS</div>
+            <div class="kpi-value tabular-nums">8 of 65</div>
+            <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">12.3% cold reply rate (20 emails)</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="font-mono-code" style="color: var(--ink-muted);">ASKED FOR GAMING</div>
+            <div class="kpi-value tabular-nums">3 Buyers</div>
+            <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">Turing (UE5), Handshake, SourceX</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="font-mono-code" style="color: var(--ink-muted);">NON-GAMING / CATALOG</div>
+            <div class="kpi-value tabular-nums">5 Buyers</div>
+            <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">Code PRs, Chat, EHR, Film, Full Catalog</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="font-mono-code" style="color: var(--ink-muted);">2ND EMAIL REPLIES</div>
+            <div class="kpi-value tabular-nums">5 of 8</div>
+            <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">3 via portals or Nov 13 1st reply</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="font-mono-code" style="color: var(--ink-muted);">REGIONAL SPLIT</div>
+            <div class="kpi-value tabular-nums">1 Hand-Off</div>
+            <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">Pewter US Partner &rarr; CEO Intl Desk</div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="section-rule" />
+
+      <!-- Three Core Answers Section -->
+      <section class="section-block">
+        <h2 class="section-headline">Direct Answers for Widad's Briefing</h2>
+        <p class="prose-measure">
+          Exact breakdown of gaming versus non-gaming dataset demand, regional jurisdiction stances regarding Pakistan and Eastern Europe, and first-reply versus second-reply progression.
+        </p>
+
+        <div class="three-col-dossier">
+          <!-- Column 1: Gaming vs Non-Gaming -->
+          <div class="dossier-column">
+            <h3 class="subhead-title">1. Gaming Data vs. Non-Gaming Demand</h3>
+            <p style="font-size: 14px; color: var(--ink-muted); margin: 0;">
+              Three companies explicitly prioritized <strong>Gaming / Game Engine Codebases</strong>, while five requested software PRs, conversational text, medical records, film archives, or a full multi-vertical catalog:
+            </p>
+            <ul class="dossier-list">
+              <li class="dossier-list-item">
+                <div style="font-weight: 600; font-size: 14px;">Turing (Project Lazarus) &mdash; Gaming (UE5 + Video)</div>
+                <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">Sheldon Quadros asked on Nov 11: <em>"Can you share the catalog for UE5 [Unreal Engine 5] codebases along with gameplay video?"</em></div>
+              </li>
+              <li class="dossier-list-item">
+                <div style="font-weight: 600; font-size: 14px;">Handshake AI &mdash; Gaming Studio Manifests</div>
+                <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">Emily Lubow looped in Jackson Meier on Nov 13: <em>"We'd be particularly interested in seeing manifests from the gaming companies you work with."</em></div>
+              </li>
+              <li class="dossier-list-item">
+                <div style="font-weight: 600; font-size: 14px;">SourceX &mdash; Unity Game Codebases &amp; Full SWE Histories</div>
+                <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">Founder Noah Loul stated: <em>"The Unity game codebases and the full software engineering histories (repos, commits, PRs, docs) are the most interesting to us."</em></div>
+              </li>
+              <li class="dossier-list-item">
+                <div style="font-weight: 600; font-size: 14px;">The Other 5 Buyers (Non-Gaming):</div>
+                <div style="font-size: 14px; color: var(--ink-muted); margin-top: 6px;">
+                  &bull; <strong>SuperAnnotate:</strong> Text conversational data + Source code with PR history (&gt;50,000 LOC).<br/>
+                  &bull; <strong>micro1:</strong> Full catalog across all licensing verticals before commercials call.<br/>
+                  &bull; <strong>Pewter Data:</strong> Software codebases and medical records.<br/>
+                  &bull; <strong>Datarade:</strong> Aggregator reseller rights across all B2B data categories.<br/>
+                  &bull; <strong>Polyshares:</strong> Movie/film producer video archives first.
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Regional Stance -->
+          <div class="dossier-column">
+            <h3 class="subhead-title">2. Regional &amp; Geographic Stances</h3>
+            <p style="font-size: 14px; color: var(--ink-muted); margin: 0;">
+              On Nov 11, Widad disclosed that our enterprise, medical, and legal data comes from <strong>developing markets (primarily Pakistan)</strong> and our gaming studios are in <strong>Eastern Europe</strong>:
+            </p>
+            <ul class="dossier-list">
+              <li class="dossier-list-item">
+                <div style="font-weight: 600; font-size: 14px;">Pewter Data &mdash; Partner Said US-Only, CEO Stepped In</div>
+                <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">
+                  In Email #1 (Nov 9), Managing Partner <strong>Troy Aitken</strong> asked: <em>"Where are most of the datasets from (US v international)?"</em> After Widad replied "Pakistan &amp; Eastern Europe", Troy replied on Nov 11 that he personally focuses only on US datasets. <strong>Two minutes later on the same thread</strong>, Pewter's <strong>CEO &amp; Co-Founder Lawrence Nwajei</strong> (<span class="font-mono-code">lawrence@pewterdata.com</span>) stepped in and sent his 30-minute Calendly to take our international/Pakistan datasets.
+                </div>
+              </li>
+              <li class="dossier-list-item">
+                <div style="font-weight: 600; font-size: 14px;">SourceX &mdash; Asked EU vs. Pakistan Split &amp; Approved</div>
+                <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">
+                  Noah Loul asked in Email #1 which jurisdiction our medical records come from and <em>"For legal, how much of it is European vs. Pakistan?"</em> while Jeanie Montebon noted their form asks for data origin and English percentage. After Widad's Nov 11 reply, Noah confirmed: <em>"Your setup as an aggregator works for us."</em>
+                </div>
+              </li>
+              <li class="dossier-list-item">
+                <div style="font-weight: 600; font-size: 14px;">Turing, Handshake AI, SuperAnnotate, micro1, Datarade, Polyshares</div>
+                <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">
+                  Zero geographic rejection. Codebases, UE5/Unity repositories, and English/multilingual workflows are evaluated globally on commit depth and clean chain-of-title.
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 3: 1st vs 2nd Reply & Portals -->
+          <div class="dossier-column">
+            <h3 class="subhead-title">3. First vs. Second Reply &amp; Portals</h3>
+            <p style="font-size: 14px; color: var(--ink-muted); margin: 0;">
+              Of the 8 companies that replied to our cold email, <strong>5 replied a second time</strong> after Widad's Nov 11 response, and <strong>3 did not send a second email</strong> because they routed through portals or just replied on Nov 13:
+            </p>
+            <ul class="dossier-list">
+              <li class="dossier-list-item">
+                <div style="font-weight: 600; font-size: 14px;">5 Replied a Second Time (Active Back-and-Forth):</div>
+                <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">
+                  <strong>Turing</strong> (Sheldon requested UE5 catalog Nov 11), <strong>Handshake AI</strong> (Emily looped in Jackson for gaming manifests Nov 13), <strong>SourceX</strong> (Noah requested 1&ndash;2 samples &amp; pricing Nov 11), <strong>SuperAnnotate</strong> (Leo rescheduled &amp; confirmed Google Meet for Tue Nov 17), and <strong>Pewter Data</strong> (Troy + CEO Lawrence both replied Nov 11).
+                </div>
+              </li>
+              <li class="dossier-list-item">
+                <div style="font-weight: 600; font-size: 14px;">3 With Only 1 Inbound Reply So Far:</div>
+                <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">
+                  &bull; <strong>micro1:</strong> Aanikh Kler sent his first reply yesterday (Nov 13) asking for our dataset catalog; awaiting our catalog email.<br/>
+                  &bull; <strong>Datarade:</strong> Richard Hoffmann gave us their provider portal (<span class="font-mono-code">providers.datarade.ai/apply</span>); Widad applied Nov 11.<br/>
+                  &bull; <strong>Polyshares:</strong> Ryan Lock gave us their signup portal (<span class="font-mono-code">polyshares.com/signup</span>); Widad signed up Nov 11.
+                </div>
+              </li>
+              <li class="dossier-list-item">
+                <div style="font-weight: 600; font-size: 14px;">Immediate Action Queue for Widad &amp; Team:</div>
+                <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">
+                  1. Send UE5 catalog + gameplay video to Turing.<br/>
+                  2. Send gaming studio manifests to Handshake AI.<br/>
+                  3. Submit form &amp; samples on SourceX (<span class="font-mono-code">sourcex.si/apply</span>).<br/>
+                  4. Send master dataset catalog to micro1.<br/>
+                  5. Book 30-min call on Pewter CEO Lawrence's Calendly.<br/>
+                  6. Attend SuperAnnotate call on Tue Nov 17 (9:00 PM PKT).
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <hr class="section-rule" />
+
+      <!-- Master Comparison Table -->
+      <section class="section-block">
+        <h2 id="matrix-table-title" class="section-headline">Master Comparison Matrix — All 8 Responding Companies</h2>
+        <p class="prose-measure">
+          Complete side-by-side breakdown of what each prospect asked for, regional rules, platform registration links, and direct navigation to each company's full one-pager.
+        </p>
+
+        <div tabindex="0" role="region" aria-labelledby="matrix-table-title" class="table-region">
+          <table class="carbon-table">
+            <thead>
+              <tr>
+                <th scope="col">Company &amp; Scale</th>
+                <th scope="col">Gaming Data?</th>
+                <th scope="col">Exact Dataset Request</th>
+                <th scope="col">Regional / Geo Stance</th>
+                <th scope="col">2nd Reply?</th>
+                <th scope="col">Submission / Portal / Next Action</th>
+                <th scope="col">Dossier</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">
+                  <div style="font-weight: 600; font-size: 16px;">Turing</div>
+                  <div style="font-size: 12px; color: var(--ink-muted); margin-top: 2px;">AI Foundry &bull; $2.2B Valuation</div>
+                  <div class="font-mono-code" style="font-size: 12px; margin-top: 4px;">sheldon.q@turing.com</div>
+                </th>
+                <td data-label="Gaming Data?">
+                  <span class="tag-pill tag-blue">YES &mdash; UE5 + Video</span>
+                </td>
+                <td data-label="Exact Dataset Request">
+                  <strong>Unreal Engine 5 (UE5) codebases + gameplay video</strong> (Sheldon Quadros, Project Lazarus) + samples, volume, sourcing &amp; consent (Jeffrey Weichsel, VP Corp Dev).
+                </td>
+                <td data-label="Regional / Geo Stance">
+                  <strong>Global Open:</strong> Eastern Europe gaming studios &amp; Pakistan repos accepted with clean IP rights.
+                </td>
+                <td data-label="2nd Reply?">
+                  <span class="tag-pill tag-green">Yes (Nov 11)</span>
+                </td>
+                <td data-label="Submission / Portal / Next Action">
+                  <div>Signed <a href="https://ironcladapp.com/public-launch/6ae5245ae48b7cf2fe2756fc" target="_blank" rel="noopener" class="link-inline">Ironclad MNDA</a> on Nov 11.</div>
+                  <div style="margin-top: 4px;"><strong>Next:</strong> Email UE5 catalog + gameplay video to Sheldon &amp; Jeff.</div>
+                </td>
+                <td data-label="Dossier">
+                  <button type="button" onclick="activateTab('tab-turing')" class="btn-carbon-secondary">One-Pager &rarr;</button>
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">
+                  <div style="font-weight: 600; font-size: 16px;">Handshake AI</div>
+                  <div style="font-size: 12px; color: var(--ink-muted); margin-top: 2px;">AI Foundry &bull; ~$1.15B Gross ARR</div>
+                  <div class="font-mono-code" style="font-size: 12px; margin-top: 4px;">ehaines@joinhandshake.com</div>
+                </th>
+                <td data-label="Gaming Data?">
+                  <span class="tag-pill tag-blue">YES &mdash; Gaming Manifests</span>
+                </td>
+                <td data-label="Exact Dataset Request">
+                  <strong>Manifests from the gaming companies</strong> we work with (Emily Lubow &amp; Jackson Meier, Nov 13), plus company profile overview (employee count, years in operation, OS, data volume).
+                </td>
+                <td data-label="Regional / Geo Stance">
+                  <strong>Global Open:</strong> Specifically interested in our Eastern European middle-market gaming studios after Nov 11 disclosure.
+                </td>
+                <td data-label="2nd Reply?">
+                  <span class="tag-pill tag-green">Yes (Nov 13)</span>
+                </td>
+                <td data-label="Submission / Portal / Next Action">
+                  <strong>Next:</strong> Email gaming studio manifests (engines, repo sizes, commit depth, assets) to Emily &amp; <span class="font-mono-code">jackson.meier@joinhandshake.com</span>.
+                </td>
+                <td data-label="Dossier">
+                  <button type="button" onclick="activateTab('tab-handshake')" class="btn-carbon-secondary">One-Pager &rarr;</button>
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">
+                  <div style="font-weight: 600; font-size: 16px;">SourceX</div>
+                  <div style="font-size: 12px; color: var(--ink-muted); margin-top: 2px;">Data Aggregator &bull; Up to $4M/deal</div>
+                  <div class="font-mono-code" style="font-size: 12px; margin-top: 4px;">noah@sourcex.si</div>
+                </th>
+                <td data-label="Gaming Data?">
+                  <span class="tag-pill tag-blue">YES &mdash; Unity + SWE History</span>
+                </td>
+                <td data-label="Exact Dataset Request">
+                  <strong>Unity game codebases + full SWE histories (repos, commits, PRs, docs)</strong> are #1 priority; also requested 1&ndash;2 small samples per modality, schema &amp; rough pricing.
+                </td>
+                <td data-label="Regional / Geo Stance">
+                  <strong>Asked Geo &amp; Approved:</strong> Asked medical jurisdiction, Legal EU vs. Pakistan split, &amp; % English. Confirmed: <em>"Your setup as an aggregator works for us."</em>
+                </td>
+                <td data-label="2nd Reply?">
+                  <span class="tag-pill tag-green">Yes (Nov 11)</span>
+                </td>
+                <td data-label="Submission / Portal / Next Action">
+                  <div>Portal: <a href="https://sourcex.si/apply" target="_blank" rel="noopener" class="link-inline">sourcex.si/apply</a></div>
+                  <div style="margin-top: 4px;"><strong>Next:</strong> Submit Unity/SWE estimates + 1&ndash;2 samples &amp; pricing.</div>
+                </td>
+                <td data-label="Dossier">
+                  <button type="button" onclick="activateTab('tab-sourcex')" class="btn-carbon-secondary">One-Pager &rarr;</button>
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">
+                  <div style="font-weight: 600; font-size: 16px;">SuperAnnotate</div>
+                  <div style="font-size: 12px; color: var(--ink-muted); margin-top: 2px;">Data Aggregator &bull; $50M+ Raised</div>
+                  <div class="font-mono-code" style="font-size: 12px; margin-top: 4px;">leo@superannotate.com</div>
+                </th>
+                <td data-label="Gaming Data?">
+                  <span class="tag-pill tag-neutral">No &mdash; Code PRs &amp; Chat</span>
+                </td>
+                <td data-label="Exact Dataset Request">
+                  <strong>1) Text-based conversational data</strong><br/>
+                  <strong>2) Source code with PR history (&gt;50,000 lines of code)</strong> (Leo Lind&eacute;n, Data Partnerships Lead).
+                </td>
+                <td data-label="Regional / Geo Stance">
+                  <strong>Global Open:</strong> Evaluated on repository size (&gt;50k LOC), PR review quality, and conversational text structure.
+                </td>
+                <td data-label="2nd Reply?">
+                  <span class="tag-pill tag-green">Yes (Nov 12&ndash;13)</span>
+                </td>
+                <td data-label="Submission / Portal / Next Action">
+                  <div>Booked: <a href="https://calendly.com/events/ecebd7ba-9fb0-4569-987a-817c2b87ab75/google_meet" target="_blank" rel="noopener" class="link-inline">Google Meet Link</a></div>
+                  <div style="margin-top: 4px;"><strong>Tue Nov 17, 9:00 PM PKT</strong> (11:00 AM EST) with Leo Lind&eacute;n.</div>
+                </td>
+                <td data-label="Dossier">
+                  <button type="button" onclick="activateTab('tab-superannotate')" class="btn-carbon-secondary">One-Pager &rarr;</button>
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">
+                  <div style="font-weight: 600; font-size: 16px;">micro1</div>
+                  <div style="font-size: 12px; color: var(--ink-muted); margin-top: 2px;">AI Foundry &bull; $4.0B Val ($1B Fund)</div>
+                  <div class="font-mono-code" style="font-size: 12px; margin-top: 4px;">aanikh@micro1.ai</div>
+                </th>
+                <td data-label="Gaming Data?">
+                  <span class="tag-pill tag-neutral">Full Multi-Vertical Catalog</span>
+                </td>
+                <td data-label="Exact Dataset Request">
+                  <strong>Catalog or detailed breakdown of all datasets available for licensing</strong> (codebases, enterprise workflows, medical, legal, gaming) to review internally before commercials call.
+                </td>
+                <td data-label="Regional / Geo Stance">
+                  <strong>Global Open:</strong> Deploying a $1B enterprise data licensing commitment across mid-sized companies globally.
+                </td>
+                <td data-label="2nd Reply?">
+                  <span class="tag-pill tag-amber">1st Reply Nov 13</span>
+                </td>
+                <td data-label="Submission / Portal / Next Action">
+                  <strong>Next:</strong> Email our master dataset catalog / breakdown to <span class="font-mono-code">aanikh@micro1.ai</span> so he can schedule the commercials call.
+                </td>
+                <td data-label="Dossier">
+                  <button type="button" onclick="activateTab('tab-micro1')" class="btn-carbon-secondary">One-Pager &rarr;</button>
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">
+                  <div style="font-weight: 600; font-size: 16px;">Pewter Data</div>
+                  <div style="font-size: 12px; color: var(--ink-muted); margin-top: 2px;">Data Brokerage &bull; St. Pete Beach, FL</div>
+                  <div class="font-mono-code" style="font-size: 12px; margin-top: 4px;">lawrence@pewterdata.com</div>
+                </th>
+                <td data-label="Gaming Data?">
+                  <span class="tag-pill tag-neutral">No &mdash; Codebases &amp; Medical</span>
+                </td>
+                <td data-label="Exact Dataset Request">
+                  <strong>Software Codebases and Medical Records</strong> + provenance and licensing structure (Troy Aitken &amp; CEO Lawrence Nwajei).
+                </td>
+                <td data-label="Regional / Geo Stance">
+                  <div><span class="tag-pill tag-red">Split US vs. Intl</span></div>
+                  <div style="margin-top: 6px;"><strong>Troy Aitken</strong> focuses only on US datasets; <strong>CEO Lawrence Nwajei</strong> stepped in 2 mins later to take our <strong>Pakistan/International</strong> datasets.</div>
+                </td>
+                <td data-label="2nd Reply?">
+                  <span class="tag-pill tag-green">Yes (2x Nov 11)</span>
+                </td>
+                <td data-label="Submission / Portal / Next Action">
+                  <div>Calendly: <a href="https://calendly.com/lawrence-pewterdata/30min" target="_blank" rel="noopener" class="link-inline">calendly.com/lawrence-pewterdata/30min</a></div>
+                  <div style="margin-top: 4px;"><strong>Next:</strong> Book 30-min call with CEO Lawrence Nwajei.</div>
+                </td>
+                <td data-label="Dossier">
+                  <button type="button" onclick="activateTab('tab-pewter')" class="btn-carbon-secondary">One-Pager &rarr;</button>
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">
+                  <div style="font-weight: 600; font-size: 16px;">Datarade (Monda)</div>
+                  <div style="font-size: 12px; color: var(--ink-muted); margin-top: 2px;">B2B Marketplace &bull; 500+ Providers</div>
+                  <div class="font-mono-code" style="font-size: 12px; margin-top: 4px;">richard@datarade.ai</div>
+                </th>
+                <td data-label="Gaming Data?">
+                  <span class="tag-pill tag-neutral">All Resellable Categories</span>
+                </td>
+                <td data-label="Exact Dataset Request">
+                  Asked whether RingAssist is a <strong>data aggregator with legal rights to resell datasets</strong> across our categories (Richard Hoffmann, Co-Founder &amp; CRO).
+                </td>
+                <td data-label="Regional / Geo Stance">
+                  <strong>Global Marketplace:</strong> Lists B2B and AI training datasets from 500+ global providers across all countries.
+                </td>
+                <td data-label="2nd Reply?">
+                  <span class="tag-pill tag-neutral">Portal Route</span>
+                </td>
+                <td data-label="Submission / Portal / Next Action">
+                  <div>Portal: <a href="https://providers.datarade.ai/apply" target="_blank" rel="noopener" class="link-inline">providers.datarade.ai/apply</a></div>
+                  <div style="margin-top: 4px;">Applied Nov 11; awaiting provider storefront activation.</div>
+                </td>
+                <td data-label="Dossier">
+                  <button type="button" onclick="activateTab('tab-datarade')" class="btn-carbon-secondary">One-Pager &rarr;</button>
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">
+                  <div style="font-weight: 600; font-size: 16px;">Polyshares</div>
+                  <div style="font-size: 12px; color: var(--ink-muted); margin-top: 2px;">Private AI Data Lab &bull; $100K&ndash;$2M/deal</div>
+                  <div class="font-mono-code" style="font-size: 12px; margin-top: 4px;">ryan@polyshares.com</div>
+                </th>
+                <td data-label="Gaming Data?">
+                  <span class="tag-pill tag-amber">Film / Video First</span>
+                </td>
+                <td data-label="Exact Dataset Request">
+                  Currently focused on <strong>movie producers / raw film production archives</strong> first before expanding into enterprise/code verticals (Ryan Lock, Founder).
+                </td>
+                <td data-label="Regional / Geo Stance">
+                  <strong>Vertical Gate (Not Geo):</strong> Starting with film producers globally before opening enterprise/software verticals.
+                </td>
+                <td data-label="2nd Reply?">
+                  <span class="tag-pill tag-neutral">Portal Route</span>
+                </td>
+                <td data-label="Submission / Portal / Next Action">
+                  <div>Portal: <a href="https://polyshares.com/signup" target="_blank" rel="noopener" class="link-inline">polyshares.com/signup</a></div>
+                  <div style="margin-top: 4px;">Signed up Nov 11; queued for enterprise expansion phase.</div>
+                </td>
+                <td data-label="Dossier">
+                  <button type="button" onclick="activateTab('tab-polyshares')" class="btn-carbon-secondary">One-Pager &rarr;</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- PANEL 2: PORTALS, NDAS & REGIONAL RULES                             -->
+    <!-- =================================================================== -->
+    <div role="tabpanel" id="panel-portals" aria-labelledby="tab-portals" hidden="until-found">
+      <section class="section-block">
+        <h2 class="section-headline">Platform Submissions, Registrations, NDAs &amp; Calendly Links</h2>
+        <p class="prose-measure">
+          Complete register of how each of the 8 responding companies onboards data suppliers: 4 use self-serve portals or Ironclad NDAs, 2 use Calendly scheduling, and 2 accept direct email manifests/catalogs.
+        </p>
+
+        <div class="portal-grid">
+          <div class="portal-panel">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px;">
+                <h3 class="subhead-title" style="margin:0;">1. Turing &mdash; Ironclad Mutual NDA</h3>
+                <span class="tag-pill tag-green">Signed Nov 11</span>
+              </div>
+              <p style="font-size: 14px; color: var(--ink-muted); margin: 0;">
+                VP of Corporate Development <strong>Jeffrey Weichsel</strong> required executing Turing's standard Mutual NDA via Ironclad prior to reviewing dataset samples. Widad executed the MNDA on Nov 11, which immediately prompted <strong>Sheldon Quadros</strong> (<span class="font-mono-code">sheldon.q@turing.com</span>) to request our <strong>Unreal Engine 5 (UE5) codebase catalog + gameplay video</strong>.
+              </p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px;">
+              <a href="https://ironcladapp.com/public-launch/6ae5245ae48b7cf2fe2756fc" target="_blank" rel="noopener" class="btn-carbon-secondary">Open Ironclad MNDA Link &nearr;</a>
+              <span class="font-mono-code" style="color: var(--ink-muted);">sheldon.q@turing.com &bull; jeff.weichsel@turing.com</span>
+            </div>
+          </div>
+
+          <div class="portal-panel">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px;">
+                <h3 class="subhead-title" style="margin:0;">2. SourceX &mdash; Supplier Application Portal</h3>
+                <span class="tag-pill tag-amber">Submit Samples</span>
+              </div>
+              <p style="font-size: 14px; color: var(--ink-muted); margin: 0;">
+                Both <strong>Jeanie Montebon</strong> (<span class="font-mono-code">jeanie@sourcex.si</span>) and Founder <strong>Noah Loul</strong> (<span class="font-mono-code">noah@sourcex.si</span>) directed us to submit dataset estimates (origin, % in English, modality breakdown) on their portal, alongside emailing 1&ndash;2 small samples per modality, schema, and rough pricing.
+              </p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px;">
+              <a href="https://sourcex.si/apply" target="_blank" rel="noopener" class="btn-carbon-primary">Submit on sourcex.si/apply &nearr;</a>
+              <span class="font-mono-code" style="color: var(--ink-muted);">noah@sourcex.si &bull; jeanie@sourcex.si</span>
+            </div>
+          </div>
+
+          <div class="portal-panel">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px;">
+                <h3 class="subhead-title" style="margin:0;">3. Datarade &mdash; Data Provider Portal</h3>
+                <span class="tag-pill tag-green">Applied Nov 11</span>
+              </div>
+              <p style="font-size: 14px; color: var(--ink-muted); margin: 0;">
+                Co-Founder &amp; CRO <strong>Richard Hoffmann</strong> (<span class="font-mono-code">richard@datarade.ai</span>) invited us to apply as a verified data aggregator on Datarade's provider portal once we confirmed legal reseller rights. Widad submitted the application on Nov 11.
+              </p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px;">
+              <a href="https://providers.datarade.ai/apply" target="_blank" rel="noopener" class="btn-carbon-secondary">Open providers.datarade.ai/apply &nearr;</a>
+              <span class="font-mono-code" style="color: var(--ink-muted);">richard@datarade.ai</span>
+            </div>
+          </div>
+
+          <div class="portal-panel">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px;">
+                <h3 class="subhead-title" style="margin:0;">4. Polyshares &mdash; Supplier Signup Portal</h3>
+                <span class="tag-pill tag-green">Signed Up Nov 11</span>
+              </div>
+              <p style="font-size: 14px; color: var(--ink-muted); margin: 0;">
+                Founder <strong>Ryan Lock</strong> (<span class="font-mono-code">ryan@polyshares.com</span>) invited us to register on the Polyshares platform so our details are on file as they expand beyond movie producers into enterprise and software verticals. Widad completed signup on Nov 11.
+              </p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px;">
+              <a href="https://polyshares.com/signup" target="_blank" rel="noopener" class="btn-carbon-secondary">Open polyshares.com/signup &nearr;</a>
+              <span class="font-mono-code" style="color: var(--ink-muted);">ryan@polyshares.com</span>
+            </div>
+          </div>
+
+          <div class="portal-panel">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px;">
+                <h3 class="subhead-title" style="margin:0;">5. SuperAnnotate &mdash; Calendly Google Meet</h3>
+                <span class="tag-pill tag-blue">Booked Tue Nov 17</span>
+              </div>
+              <p style="font-size: 14px; color: var(--ink-muted); margin: 0;">
+                Data Partnerships Lead <strong>Leo Lind&eacute;n</strong> (<span class="font-mono-code">leo@superannotate.com</span>) booked a 30-minute discovery call (rescheduled to <strong>Tuesday, Nov 17, 2026 at 9:00 PM PKT / 11:00 AM EST</strong>) to evaluate our conversational text data and &gt;50k LOC code repositories with PR history.
+              </p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px;">
+              <a href="https://calendly.com/events/ecebd7ba-9fb0-4569-987a-817c2b87ab75/google_meet" target="_blank" rel="noopener" class="btn-carbon-secondary">Open Google Meet Event &nearr;</a>
+              <span class="font-mono-code" style="color: var(--ink-muted);">leo@superannotate.com</span>
+            </div>
+          </div>
+
+          <div class="portal-panel">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px;">
+                <h3 class="subhead-title" style="margin:0;">6. Pewter Data &mdash; CEO Calendly Link</h3>
+                <span class="tag-pill tag-amber">Book 30-Min Call</span>
+              </div>
+              <p style="font-size: 14px; color: var(--ink-muted); margin: 0;">
+                After Managing Partner Troy Aitken noted he only covers US datasets, CEO &amp; Co-Founder <strong>Lawrence Nwajei</strong> (<span class="font-mono-code">lawrence@pewterdata.com</span>) jumped into the thread on Nov 11 and sent his 30-minute Calendly link to discuss our Pakistan &amp; Eastern Europe software codebases and medical records.
+              </p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px;">
+              <a href="https://calendly.com/lawrence-pewterdata/30min" target="_blank" rel="noopener" class="btn-carbon-primary">Book CEO Lawrence Calendly &nearr;</a>
+              <span class="font-mono-code" style="color: var(--ink-muted);">lawrence@pewterdata.com</span>
+            </div>
+          </div>
+
+          <div class="portal-panel">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px;">
+                <h3 class="subhead-title" style="margin:0;">7. Handshake AI &mdash; Direct Email Manifests</h3>
+                <span class="tag-pill tag-amber">Send Manifests</span>
+              </div>
+              <p style="font-size: 14px; color: var(--ink-muted); margin: 0;">
+                No web portal required. <strong>Emily (Haines) Lubow</strong> (<span class="font-mono-code">ehaines@joinhandshake.com</span>) looped in <strong>Jackson Meier</strong> (<span class="font-mono-code">jackson.meier@joinhandshake.com</span>) on Nov 13 requesting that we email over manifests from the gaming companies we work with.
+              </p>
+            </div>
+            <div class="font-mono-code" style="color: var(--ink-muted);">
+              To: ehaines@joinhandshake.com, jackson.meier@joinhandshake.com
+            </div>
+          </div>
+
+          <div class="portal-panel">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px;">
+                <h3 class="subhead-title" style="margin:0;">8. micro1 &mdash; Direct Email Dataset Catalog</h3>
+                <span class="tag-pill tag-amber">Send Catalog</span>
+              </div>
+              <p style="font-size: 14px; color: var(--ink-muted); margin: 0;">
+                No web portal required. Director of Data Partnerships <strong>Aanikh Kler</strong> (<span class="font-mono-code">aanikh@micro1.ai</span>) replied on Nov 13 requesting a catalog or detailed breakdown of datasets available for licensing for internal team review prior to a commercials call.
+              </p>
+            </div>
+            <div class="font-mono-code" style="color: var(--ink-muted);">
+              To: aanikh@micro1.ai
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- PANEL 3: ALL 8 ONE-PAGERS (FULL SEQUENTIAL DOSSIER)                 -->
+    <!-- =================================================================== -->
+    <div role="tabpanel" id="panel-all-onepagers" aria-labelledby="tab-all-onepagers" hidden="until-found">
+      <section class="section-block">
+        <h2 class="section-headline">Complete Executive One-Pagers — All 8 Responding Companies</h2>
+        <p class="prose-measure">
+          Each dossier below covers the company's business model, valuation/funding scale, leadership, AI lab partnerships and enterprise customers, verbatim email timeline, regional stance, and exact next deliverables required from RingAssist.
+        </p>
+        <div id="all-onepagers-container"></div>
+      </section>
+    </div>
+
+    <!-- Individual Company One-Pager Tab Panels -->
+    <div role="tabpanel" id="panel-turing" aria-labelledby="tab-turing" hidden="until-found"></div>
+    <div role="tabpanel" id="panel-handshake" aria-labelledby="tab-handshake" hidden="until-found"></div>
+    <div role="tabpanel" id="panel-sourcex" aria-labelledby="tab-sourcex" hidden="until-found"></div>
+    <div role="tabpanel" id="panel-superannotate" aria-labelledby="tab-superannotate" hidden="until-found"></div>
+    <div role="tabpanel" id="panel-micro1" aria-labelledby="tab-micro1" hidden="until-found"></div>
+    <div role="tabpanel" id="panel-pewter" aria-labelledby="tab-pewter" hidden="until-found"></div>
+    <div role="tabpanel" id="panel-datarade" aria-labelledby="tab-datarade" hidden="until-found"></div>
+    <div role="tabpanel" id="panel-polyshares" aria-labelledby="tab-polyshares" hidden="until-found"></div>
+
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container-shell footer-inner">
+      <div>RingAssist AI Data Licensing Division &bull; Executive Briefing Dossier for Widad Kamran</div>
+      <div class="font-mono-code">Design System: Carbon &times; Sanity (DESIGN.md)</div>
+    </div>
+  </footer>
+
+  <script>
+    const COMPANIES = [
+      {
+        id: "turing",
+        name: "Turing (Project Lazarus)",
+        website: "https://www.turing.com",
+        category: "AI Foundry / Frontier Model Trainer",
+        hq: "Palo Alto, California, USA",
+        valuation: "$2.2 Billion Valuation ($111M Series E led by Khazanah • ~$300M+ ARR)",
+        leadership: "Jonathan Siddharth (CEO & Co-Founder), Vijay Krishnan (CTO & Co-Founder)",
+        contacts: [
+          { name: "Jeffrey Weichsel", role: "VP, Corporate Development", email: "jeff.weichsel@turing.com" },
+          { name: "Sheldon Quadros", role: "Project Lazarus / Data Partnerships", email: "sheldon.q@turing.com" }
+        ],
+        gamingStatus: "YES — Requested Unreal Engine 5 (UE5) Codebase Catalog + Gameplay Video",
+        gamingTagClass: "tag-blue",
+        regionStance: "Global Open — Eastern European gaming studios and developing-market codebases accepted with clean IP licensing rights.",
+        whatTheyDo: "Founded in 2018 by Stanford AI alumni Jonathan Siddharth and Vijay Krishnan, Turing operates one of the world's largest frontier AI training foundries, tapping a vetted network of 3M+ developers across 100+ countries. Through its specialized 'Project Lazarus' initiative (turing.com/project-lazarus), Turing acquires and licenses private production software repositories, Unreal Engine 5 game codebases, pull requests, commit histories, CI/CD logs, and Jira/Slack/Confluence engineering decision trails to train frontier coding and world-simulation models. Data-holding companies earn $10,000 to $1,000,000+ (or ongoing revenue-share) while retaining 100% IP ownership.",
+        partnerships: [
+          "OpenAI — Core SWE-bench, RLHF, and multi-repository code reasoning partner",
+          "Anthropic — Claude coding, debugging, and complex repository evaluation partner",
+          "Google DeepMind / Gemini — Multimodal and software engineering post-training partner",
+          "Meta & Microsoft — Frontier LLM post-training and enterprise AI deployment partner",
+          "NVIDIA — Strategic enterprise AI and accelerated computing ecosystem partner",
+          "Institutional Backers — Khazanah Nasional, WestBridge Capital, Lightspeed Venture Partners, Founders Fund, Foundation Capital"
+        ],
+        whatTheyAsked: [
+          {
+            meta: "Email #1 • Nov 9, 2026 • From: Jeffrey Weichsel (VP, Corporate Development)",
+            body: "Hi Widad, Happy to sign an NDA and learn more about the datasets you have available, including samples, volumes, sourcing, consent, etc. You can execute our standard MNDA here: https://ironcladapp.com/public-launch/6ae5245ae48b7cf2fe2756fc. Look forward to talking soon. Best, Jeff"
+          },
+          {
+            meta: "Email #2 • Nov 11, 2026 • From: Sheldon Quadros (after Widad signed MNDA & shared geo/modality overview)",
+            body: "Hey Widad, Thanks for getting back. Can you share the catalog for UE5 codebases along with gameplay video?"
+          }
+        ],
+        whatTheyNeedNext: [
+          "Send our structured Unreal Engine 5 (UE5) codebase catalog (repository count, total lines of C++/Blueprint code, commit/PR depth, 3D asset breakdown) together with synchronized gameplay video captures to sheldon.q@turing.com and jeff.weichsel@turing.com.",
+          "Include chain-of-title and commercial AI training rights confirmation for our partner Eastern European game studios."
+        ],
+        actionUrl: "https://ironcladapp.com/public-launch/6ae5245ae48b7cf2fe2756fc",
+        actionLabel: "View Executed Ironclad MNDA"
+      },
+      {
+        id: "handshake",
+        name: "Handshake AI",
+        website: "https://joinhandshake.com",
+        category: "AI Foundry / Frontier Human Intelligence & Dataset Network",
+        hq: "San Francisco, California, USA",
+        valuation: "$3.5B+ Valuation (~$1.15B Gross ARR; ~$950M–$1B AI Data Run-Rate)",
+        leadership: "Garrett Lord (CEO & Co-Founder), Ben Christensen & Scott Ringwelski (Co-Founders)",
+        contacts: [
+          { name: "Emily (Haines) Lubow", role: "Data Partnerships", email: "ehaines@joinhandshake.com" },
+          { name: "Jackson Meier", role: "AI Data Acquisitions", email: "jackson.meier@joinhandshake.com" }
+        ],
+        gamingStatus: "YES — Explicitly Requested Manifests from Partner Gaming Companies",
+        gamingTagClass: "tag-blue",
+        regionStance: "Global Open — Expressed direct interest in our Eastern European gaming studios immediately after our Nov 11 geographic disclosure.",
+        whatTheyDo: "Built on top of the #1 US university career network (18M+ students and alumni, 900+ universities, and 100% of Fortune 500 employers), Handshake launched 'Handshake AI' and the Handshake AI Fellowship (Project MOVE) in 2025. Within twelve months, Handshake AI scaled to nearly $1 Billion in annualized gross revenue, joining Scale AI, Mercor, and Surge AI as one of the 'Big Four' frontier data foundries. Beyond its 500,000+ PhD and domain-specialist contributors, Handshake AI licenses proprietary enterprise and gaming multi-modal datasets for code generation, 3D environment simulation, and agentic workflows.",
+        partnerships: [
+          "OpenAI & Anthropic — Primary frontier AI lab customers (6 to 8 frontier labs drive ~$950M+ in annual training demand)",
+          "Fortune 500 Network — 100% of Fortune 500 enterprises and 1,500+ higher-education institutions",
+          "Institutional Backers — Kleiner Perkins, Spark Capital, Lightspeed Venture Partners, Coatue, EQT, GGV Capital, Chan Zuckerberg Initiative"
+        ],
+        whatTheyAsked: [
+          {
+            meta: "Email #1 • Nov 4, 2026 • From: Emily (Haines) Lubow (ehaines@joinhandshake.com)",
+            body: "Hi Widad, Thanks for reaching out! Do you have a sample overview of the companies you work with? Would love to understand the types of businesses, employee count, years in operation, industry, and OS / volume of data you have access to. Best, Emily"
+          },
+          {
+            meta: "Email #2 • Nov 13, 2026 • From: Emily Lubow looping in Jackson Meier (jackson.meier@joinhandshake.com)",
+            body: "Hi Widad, Looping in my colleague @Jackson Meier here! We'd be particularly interested in seeing manifests from the gaming companies you work with — please send across whatever detail you have there and we can take a look! Best, Emily"
+          }
+        ],
+        whatTheyNeedNext: [
+          "Compile and email a comprehensive Gaming Company Manifest to ehaines@joinhandshake.com and jackson.meier@joinhandshake.com detailing each studio's engine (Unity / Unreal Engine 5), employee count, years in operation, target OS/platforms, repository size (LOC), commit/PR history, and 3D/gameplay asset volume."
+        ],
+        actionUrl: "mailto:ehaines@joinhandshake.com,jackson.meier@joinhandshake.com",
+        actionLabel: "Email Gaming Manifests to Emily & Jackson"
+      },
+      {
+        id: "sourcex",
+        name: "SourceX",
+        website: "https://sourcex.si",
+        category: "Data Aggregator / Enterprise AI Data Licensing Broker",
+        hq: "Los Angeles, California, USA",
+        valuation: "Private Data Brokerage (Payouts up to $4,000,000 per dataset • Uncapped Aggregator Rev-Share)",
+        leadership: "Noah Loul (Founder & Managing Director), Jeanie Montebon (Data Partnerships)",
+        contacts: [
+          { name: "Noah Loul", role: "Founder", email: "noah@sourcex.si" },
+          { name: "Jeanie Montebon", role: "Data Partnerships", email: "jeanie@sourcex.si" }
+        ],
+        gamingStatus: "YES — Unity Game Codebases & Full SWE Histories Ranked #1 Priority",
+        gamingTagClass: "tag-blue",
+        regionStance: "Asked Jurisdiction Split & Approved — Asked medical jurisdiction, Legal European vs. Pakistan split, and % English; confirmed on Nov 11 that 'Your setup as an aggregator works for us.'",
+        whatTheyDo: "SourceX is a Los Angeles-based enterprise AI data licensing broker acting as a single counterparty between mid-market data holders (and channel aggregators like RingAssist) and frontier AI labs. SourceX specializes in licensing complete software engineering development histories (Git repositories, commits, pull requests, architecture docs), Unity game codebases, de-identified medical imaging and patient records, legal archives, and call center recordings. SourceX structures legal compliance and pays up to $4M per dataset while offering uncapped revenue share to channel aggregators.",
+        partnerships: [
+          "Frontier US & European AI Labs — Direct placement of full Git/SWE commit histories and Unity 3D repositories for coding agents and world models",
+          "Healthcare & Legal AI Developers — Places de-identified clinical imaging/EHR and multi-jurisdiction legal datasets",
+          "Channel Aggregator Network — Co-licensing revenue-share model with regional data aggregators"
+        ],
+        whatTheyAsked: [
+          {
+            meta: "Email #1A • Nov 9, 2026 • From: Jeanie Montebon (jeanie@sourcex.si)",
+            body: "Hi Widad, Thanks for reaching out. Could you submit an estimate of the datasets you have available through our application form here: https://sourcex.si/apply? It asks for a rough breakdown of the data, where it's from, and what percentage is in English. Once we have that, we can review and follow up on next steps."
+          },
+          {
+            meta: "Email #1B • Nov 9, 2026 • From: Noah Loul (Founder — 5 Specific Questions)",
+            body: "Hi Widad, Thanks for the note. The Unity game codebases and the full software engineering histories (repos, commits, PRs, docs) are the most interesting to us. Complete development histories are what our buyers are asking for. A few quick questions: 1. Are you brokering on behalf of these companies, or do you already hold the licensing rights? 2. For the Unity projects — how many distinct repos, rough size/LOC per project, and do they include assets + commit history? 3. For the SWE companies — what tech stacks, how many repos, and what's the commit/PR depth? 4. For the medical imaging and patient records, what consent and de-identification is already in place, and which jurisdiction is the data from? 5. For legal, how much of it is European vs. Pakistan?"
+          },
+          {
+            meta: "Email #2 • Nov 11, 2026 • From: Noah Loul (after Widad answered all 5 questions & disclosed Pakistan/Eastern Europe sourcing)",
+            body: "Hi Widad, Thanks for the detailed breakdown. Your setup as an aggregator works for us. To move this forward, please share: • An overview of the available modalities (audio, video, text, image, sensor, etc.) • 1–2 small samples per modality + a brief description of the metadata/schema • Confirmation of provenance and licensing rights for commercial AI training • Rough pricing expectations (per hour, per GB, per unit, or flat license). You can also submit directly at https://sourcex.si/apply and we'll get this in front of our buyer team right away."
+          }
+        ],
+        whatTheyNeedNext: [
+          "Submit our dataset estimates (origin, % English, volume breakdown) on the SourceX Supplier Portal at https://sourcex.si/apply.",
+          "Email Noah Loul (noah@sourcex.si) 1–2 small samples per modality (prioritizing Unity game repos and full SWE commit/PR histories) + metadata schema + provenance confirmation + rough pricing."
+        ],
+        actionUrl: "https://sourcex.si/apply",
+        actionLabel: "Submit on sourcex.si/apply"
+      },
+      {
+        id: "superannotate",
+        name: "SuperAnnotate",
+        website: "https://www.superannotate.com",
+        category: "Data Aggregator & Enterprise AI Data Curation Platform",
+        hq: "San Francisco, California, USA",
+        valuation: "$50M+ Raised ($36M Series B co-led by Socium Ventures, NVIDIA & Databricks Ventures)",
+        leadership: "Tigran Petrosyan (CEO & Co-Founder), Vahan Petrosyan (CTO & Co-Founder)",
+        contacts: [
+          { name: "Leo Lindén", role: "Data Partnerships Lead", email: "leo@superannotate.com" }
+        ],
+        gamingStatus: "NO — Requested Text Conversational Data + Source Code with PR History (>50k LOC)",
+        gamingTagClass: "tag-neutral",
+        regionStance: "Global Open — Evaluates repositories strictly on code complexity (>50,000 lines of code), PR history depth, and conversational log quality.",
+        whatTheyDo: "Founded by brothers Tigran and Vahan Petrosyan, SuperAnnotate is an enterprise AI data infrastructure, annotation, RLHF, and multimodal dataset curation platform. Alongside its software platform used by Fortune 500 AI teams, SuperAnnotate operates a global dataset licensing and managed services division that acquires production source code repositories (>50k LOC with Pull Request history) and multi-turn conversational text datasets for LLM post-training and agent evaluation.",
+        partnerships: [
+          "NVIDIA — Strategic investor (via NVentures) and deep technical integration partner",
+          "Databricks — Strategic investor (via Databricks Ventures); named Databricks ISV Customer Impact Partner of the Year",
+          "Enterprise Customers — Databricks, NVIDIA, ServiceNow, Canva, Motorola Solutions, Warner Bros. Discovery",
+          "Institutional Backers — Socium Ventures (Cox Enterprises), Dell Technologies Capital, Point Nine Capital"
+        ],
+        whatTheyAsked: [
+          {
+            meta: "Email #1 • Nov 10, 2026 • From: Leo Lindén (Data Partnerships Lead)",
+            body: "Hey Widad, Thanks for reaching out. We are always looking for new data partners. Right now we are particularly interested in: 1) Text-based conversational data 2) Source code with PR history (>50,000 lines of code). If you have datasets matching these, feel free to book a time on my calendar here to discuss further."
+          },
+          {
+            meta: "Email #2 • Nov 12–13, 2026 • From: Leo Lindén (Rescheduling after dental emergency)",
+            body: "Hi Widad, So sorry for the last-minute notice, I had an unexpected dental emergency and need to reschedule our call. Please grab a new slot on my Calendly whenever works for you! [Rescheduled & confirmed for Tuesday, Nov 17, 2026 at 11:00 AM EST / 9:00 PM PKT]"
+          }
+        ],
+        whatTheyNeedNext: [
+          "Attend the confirmed Google Meet discovery call with Leo Lindén on Tuesday, Nov 17, 2026 at 9:00 PM PKT (11:00 AM EST).",
+          "Bring a structured inventory of: (1) our software repositories exceeding 50,000 lines of code with complete Pull Request (PR) and code-review histories, and (2) our text-based multi-turn conversational datasets."
+        ],
+        actionUrl: "https://calendly.com/events/ecebd7ba-9fb0-4569-987a-817c2b87ab75/google_meet",
+        actionLabel: "Open Confirmed Google Meet (Tue Nov 17)"
+      },
+      {
+        id: "micro1",
+        name: "micro1",
+        website: "https://www.micro1.ai",
+        category: "AI Foundry / Frontier Human Data & RL Environments Lab",
+        hq: "Los Angeles / Silicon Valley, California, USA",
+        valuation: "$4.0 Billion Valuation ($100M+ Series B • $1 Billion Enterprise Data Commitment)",
+        leadership: "Ali Ansari (Founder & CEO), Aanikh Kler (Director of Data Partnerships)",
+        contacts: [
+          { name: "Aanikh Kler", role: "Director of Data Partnerships", email: "aanikh@micro1.ai" }
+        ],
+        gamingStatus: "FULL CATALOG — Requested Complete Breakdown Across All Licensing Verticals",
+        gamingTagClass: "tag-neutral",
+        regionStance: "Global Open — Actively deploying a $1 Billion commitment to license operational, code, and domain workflow data from mid-sized enterprises globally.",
+        whatTheyDo: "Founded by Ali Ansari, micro1 has scaled from $7M ARR to over $200M+ ARR and a $4.0 Billion valuation as one of the fastest-growing frontier AI data foundries competing with Scale AI and Mercor. Using its AI recruiter 'Zara' to vet thousands of PhDs, software engineers, and medical/legal specialists weekly, micro1 builds complex Reinforcement Learning verification environments ('verifiers') and announced a $1 Billion initiative to pay mid-sized businesses for de-identified internal operational records, software repositories, and domain workflows.",
+        partnerships: [
+          "Microsoft — Strategic partner and corporate investor in micro1's Series B",
+          "OpenAI, Anthropic & Amazon — Core frontier AI lab customers for RL environments and human preference data",
+          "1X Technologies & Robotics Labs — Physical AI, humanoid robotics teleoperation, and spatial training data",
+          "Institutional Backers — 01A (Dick Costolo & Adam Bain), Antler Elevate, Citi, Hercules Capital ($40M facility)"
+        ],
+        whatTheyAsked: [
+          {
+            meta: "Email #1 • Nov 13, 2026 • From: Aanikh Kler (Director of Data Partnerships)",
+            body: "Hi Widad, Thanks for reaching out. Could you share a catalog or a more detailed breakdown of the datasets you currently have available for licensing? I'd like to review internally with our team first, and then we can set up a call to discuss commercials. Best, Aanikh"
+          }
+        ],
+        whatTheyNeedNext: [
+          "Email our complete Master Dataset Catalog (covering SWE repositories, UE5/Unity game codebases, medical imaging/EHR, legal case files, and enterprise/call-center workflows with volume metrics and sample schemas) directly to aanikh@micro1.ai so he can complete internal team review and schedule the commercials call."
+        ],
+        actionUrl: "mailto:aanikh@micro1.ai",
+        actionLabel: "Email Master Catalog to Aanikh Kler"
+      },
+      {
+        id: "pewter",
+        name: "Pewter Data",
+        website: "https://www.pewterdata.com",
+        category: "Data Aggregator / Boutique AI Data Valuation & Brokerage",
+        hq: "St. Pete Beach, Florida, USA",
+        valuation: "Private Boutique Brokerage (Founded by M&A, Healthcare & Legal Veterans)",
+        leadership: "Lawrence Nwajei (CEO & Co-Founder), Troy Aitken (Managing Partner & Co-Founder), Nick Konstantinidis (Co-Founder)",
+        contacts: [
+          { name: "Lawrence Nwajei", role: "CEO & Co-Founder (International Desk)", email: "lawrence@pewterdata.com" },
+          { name: "Troy Aitken", role: "Managing Partner (US Desk)", email: "troy@pewterdata.com" }
+        ],
+        gamingStatus: "NO — Requested Software Codebases & Medical Records",
+        gamingTagClass: "tag-neutral",
+        regionStance: "SPLIT STANCE — Partner Troy Aitken handles US-only datasets, but CEO Lawrence Nwajei stepped in 2 minutes later on the same thread to take our Pakistan & Eastern Europe datasets.",
+        whatTheyDo: "Pewter Data is a Florida-based AI data brokerage and advisory firm that helps middle-market companies and healthcare/software organizations appraise, structure, anonymize, and license their proprietary internal records (software codebases, EHR/medical records, financial/operational logs) to AI model builders. Pewter focuses heavily on chain-of-title provenance, HIPAA/GDPR de-identification, and bilateral licensing agreements.",
+        partnerships: [
+          "US Healthcare AI & Clinical LLM Builders — Direct brokerage relationships for de-identified medical imaging and patient records",
+          "Code Generation AI Labs — Places private enterprise software repositories and engineering logs",
+          "International Aggregator Desk — Led directly by CEO Lawrence Nwajei for non-US datasets"
+        ],
+        whatTheyAsked: [
+          {
+            meta: "Email #1 • Nov 9, 2026 • From: Troy Aitken (Managing Partner)",
+            body: "Hi Widad, Thanks for reaching out. A few questions: 1. Where are most of the datasets from (US v international)? 2. We'd be most interested in the software codebases and medical records — can you share more detail on the provenance and how the licensing is structured? Thanks, Troy"
+          },
+          {
+            meta: "Email #2A • Nov 11, 2026 • From: Troy Aitken (after Widad disclosed Pakistan & Eastern Europe origin)",
+            body: "Hi Widad, Thanks for clarifying. I personally focus only on US-based datasets, so this falls outside my scope."
+          },
+          {
+            meta: "Email #2B • Nov 11, 2026 (2 minutes later) • From: Lawrence Nwajei (CEO & Co-Founder)",
+            body: "Hi Widad, Jumping in here — I handle our international data partnerships and would be glad to discuss your software codebases and medical datasets. Feel free to grab a time on my calendar here: https://calendly.com/lawrence-pewterdata/30min. Best, Lawrence"
+          }
+        ],
+        whatTheyNeedNext: [
+          "Book a 30-minute discovery call directly on CEO Lawrence Nwajei's Calendly at https://calendly.com/lawrence-pewterdata/30min.",
+          "Prepare our provenance, patient de-identification, and aggregator licensing structure for our Pakistan medical datasets and software repositories."
+        ],
+        actionUrl: "https://calendly.com/lawrence-pewterdata/30min",
+        actionLabel: "Book Call on CEO Lawrence's Calendly"
+      },
+      {
+        id: "datarade",
+        name: "Datarade (powered by Monda)",
+        website: "https://datarade.ai",
+        category: "Global B2B Data Marketplace & Data Commerce Platform",
+        hq: "Berlin, Germany & Boston, Massachusetts, USA",
+        valuation: "Backed by Techstars & High-Tech Gründerfonds (HTGF) • 500+ Data Providers • 50,000+ Corporate Buyers",
+        leadership: "Richard Hoffmann (Co-Founder & Chief Revenue Officer), Thani Shamsi (Co-Founder & CEO), Florian Rösler (Co-Founder)",
+        contacts: [
+          { name: "Richard Hoffmann", role: "Co-Founder & CRO", email: "richard@datarade.ai" }
+        ],
+        gamingStatus: "MARKETPLACE — All Resellable B2B & AI Training Dataset Categories",
+        gamingTagClass: "tag-neutral",
+        regionStance: "Global Marketplace — Welcomes datasets from all geographies (including Pakistan & Eastern Europe) provided the aggregator holds legal reseller rights.",
+        whatTheyDo: "Founded in 2018 in Berlin by Richard Hoffmann, Thani Shamsi, and Florian Rösler (operating alongside their B2B data monetization SaaS spin-out, Monda Labs GmbH), Datarade is the world's largest independent B2B data marketplace. It connects 500+ vetted data providers and aggregators with tens of thousands of enterprise AI procurement teams, hedge funds, and corporate buyers across 2,000+ data categories. Through Monda, data aggregators publish their dataset catalogs once and syndicate them across major cloud marketplaces.",
+        partnerships: [
+          "Google Cloud Marketplace / BigQuery Analytics Hub — Official data commerce syndication partner",
+          "Snowflake Marketplace & Databricks Marketplace — Integrated multi-cloud data storefront syndication via Monda",
+          "SAP Datasphere & Alation — Enterprise data catalog and governance integrations",
+          "Institutional Backers — Techstars Metro Accelerator & High-Tech Gründerfonds (HTGF)"
+        ],
+        whatTheyAsked: [
+          {
+            meta: "Email #1 • Nov 9, 2026 • From: Richard Hoffmann (Co-Founder & CRO)",
+            body: "Hi Widad, Thanks for reaching out! Quick question: are you a data aggregator with the legal rights to resell these datasets? If so, you can apply to list your datasets as a provider on Datarade here: https://providers.datarade.ai/apply. Best, Richard"
+          }
+        ],
+        whatTheyNeedNext: [
+          "Widad already submitted the provider application at https://providers.datarade.ai/apply on Nov 11 and confirmed RingAssist's legal aggregator reseller rights.",
+          "Next: Monitor for the Datarade/Monda onboarding approval email and publish individual product listings for our SWE Codebases, UE5/Unity Gaming, Medical Imaging/EHR, Legal Archives, and Call Center Audio datasets."
+        ],
+        actionUrl: "https://providers.datarade.ai/apply",
+        actionLabel: "Open Datarade Provider Portal (Applied)"
+      },
+      {
+        id: "polyshares",
+        name: "Polyshares",
+        website: "https://polyshares.com",
+        category: "Private AI Data Lab & Multimodal Archive Counterparty",
+        hq: "United States",
+        valuation: "Private AI Licensing Counterparty (Archive Payouts: $100,000 to $2,000,000+ per deal)",
+        leadership: "Ryan Lock (Founder)",
+        contacts: [
+          { name: "Ryan Lock", role: "Founder", email: "ryan@polyshares.com" }
+        ],
+        gamingStatus: "FILM / VIDEO FIRST — Starting with Movie Producers Before Enterprise Verticals",
+        gamingTagClass: "tag-amber",
+        regionStance: "Global Open (Vertical-Gated) — No geographic restriction, but currently onboarding film/video producers first before expanding into software/enterprise verticals.",
+        whatTheyDo: "Founded by Ryan Lock, Polyshares is a private AI data lab that partners with media production houses and established companies to convert historical digital archives (raw cinema/video footage, audio stems, Slack/email histories, codebases, and internal documentation) into clean, PII-scrubbed, rights-cleared AI training datasets. Polyshares utilizes third-party anonymization partners to scrub personal data before licensing packages to frontier AI labs, delivering $100K to $2M+ payouts to data owners.",
+        partnerships: [
+          "Frontier Video & World-Model AI Labs (Sora / Runway / Luma / Veo class) — Primary buyers of raw cinema/film production archives",
+          "Third-Party PII Scrubbing & Compliance Partners — Automated enterprise data anonymization pipelines"
+        ],
+        whatTheyAsked: [
+          {
+            meta: "Email #1 • Nov 9, 2026 • From: Ryan Lock (Founder)",
+            body: "Hey Widad, Appreciate you reaching out. Right now we are starting with movie producers first before expanding into the verticals you mentioned. You can sign up at https://polyshares.com/signup so we have your details on file as we expand, and if you happen to know any film/video producers with large footage libraries, definitely let me know! Best, Ryan"
+          }
+        ],
+        whatTheyNeedNext: [
+          "Widad already completed registration at https://polyshares.com/signup on Nov 11.",
+          "Immediate Opportunity: If RingAssist can source raw video/film footage libraries from Pakistani or Eastern European media production houses, commercial studios, or broadcasters, we can pitch those to Ryan Lock right now while waiting for Polyshares to open its enterprise/code verticals."
+        ],
+        actionUrl: "https://polyshares.com/signup",
+        actionLabel: "Open Polyshares Signup Portal (Registered)"
+      }
+    ];
+
+    function renderOnePagerSection(company, isSequential = false) {
+      const contactsHtml = company.contacts.map(c => `
+        <span style="display: inline-flex; align-items: center; gap: 8px; margin-right: 20px;">
+          <strong>${c.name}</strong>
+          <span style="color: var(--ink-muted);">(${c.role})</span>
+          <a href="mailto:${c.email}" class="font-mono-code link-inline">${c.email}</a>
+        </span>
+      `).join("");
+
+      const partnershipsHtml = company.partnerships.map(p => `
+        <li>
+          <span class="font-mono-code" style="color: var(--primary);">&rarr;</span>
+          <span>${p}</span>
+        </li>
+      `).join("");
+
+      const emailsHtml = company.whatTheyAsked.map(e => `
+        <div class="email-quote-box">
+          <div class="font-mono-code" style="color: var(--ink-muted); margin-bottom: 8px;">${e.meta}</div>
+          <blockquote style="font-size: 14px; font-style: italic; margin: 0; color: var(--ink);">"${e.body}"</blockquote>
+        </div>
+      `).join("");
+
+      const nextStepsHtml = company.whatTheyNeedNext.map((n, idx) => `
+        <li>
+          <span class="tag-pill tag-blue">STEP ${idx + 1}</span>
+          <span style="font-weight: 500;">${n}</span>
+        </li>
+      `).join("");
+
+      return `
+        ${isSequential ? '<hr class="section-rule print-page-break" />' : ''}
+        <article class="onepager-article">
+          <!-- Dossier Header -->
+          <div class="onepager-header">
+            <div>
+              <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 12px;">
+                <span class="tag-pill ${company.gamingTagClass}">${company.gamingStatus}</span>
+                <span class="tag-pill tag-neutral">${company.category}</span>
+              </div>
+              <h2 class="section-headline" style="margin-bottom: 8px;">
+                ${company.name}
+              </h2>
+              <div style="font-size: 14px; color: var(--ink-muted);">
+                <strong>HQ:</strong> ${company.hq} &nbsp;&bull;&nbsp;
+                <strong>Scale / Valuation:</strong> <span class="tabular-nums">${company.valuation}</span> &nbsp;&bull;&nbsp;
+                <a href="${company.website}" target="_blank" rel="noopener" class="font-mono-code link-inline">${company.website} &nearr;</a>
+              </div>
+              <div style="font-size: 14px; color: var(--ink-muted); margin-top: 4px;">
+                <strong>Executive Leadership:</strong> ${company.leadership}
+              </div>
+            </div>
+            <div>
+              <a href="${company.actionUrl}" target="_blank" rel="noopener" class="btn-carbon-primary">
+                <span>${company.actionLabel} &nearr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contacts & Regional Policy Strip -->
+          <div class="onepager-meta-bar">
+            <div>
+              <span class="font-mono-code" style="color: var(--ink-muted); text-transform: uppercase; margin-right: 8px;">Contacts:</span>
+              ${contactsHtml}
+            </div>
+            <div>
+              <strong>Regional Policy:</strong> <span style="color: var(--ink-muted);">${company.regionStance}</span>
+            </div>
+          </div>
+
+          <!-- Architectural 2-Column Body Grid -->
+          <div class="onepager-two-col">
+            <div>
+              <h3 class="subhead-title">Complete Business Summary &amp; What They Do</h3>
+              <p class="prose-measure" style="margin-bottom: 36px;">
+                ${company.whatTheyDo}
+              </p>
+
+              <h3 class="subhead-title">What They Asked For (Verbatim Email Exchange)</h3>
+              <div>
+                ${emailsHtml}
+              </div>
+            </div>
+
+            <div>
+              <h3 class="subhead-title">AI Lab Partnerships, Customers &amp; Backers</h3>
+              <ul class="clean-list" style="margin-bottom: 36px;">
+                ${partnershipsHtml}
+              </ul>
+
+              <h3 class="subhead-title">What They Need From RingAssist Next</h3>
+              <ul class="clean-list">
+                ${nextStepsHtml}
+              </ul>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    // Populate Combined View & Individual Company Panels on Load
+    const allContainer = document.getElementById("all-onepagers-container");
+    allContainer.innerHTML = COMPANIES.map((c, idx) => renderOnePagerSection(c, idx > 0)).join("");
+
+    for (const company of COMPANIES) {
+      const panel = document.getElementById(`panel-${company.id}`);
+      if (panel) {
+        panel.innerHTML = renderOnePagerSection(company, false);
+      }
+    }
+
+    // Accessible Tablist Controller
+    const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+    const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+
+    function activateTab(tabId, focusTab = false) {
+      const selectedTab = document.getElementById(tabId);
+      if (!selectedTab) return;
+      const targetPanelId = selectedTab.getAttribute("data-target");
+
+      for (const tab of tabs) {
+        const isSelected = tab === selectedTab;
+        tab.setAttribute("aria-selected", isSelected ? "true" : "false");
+        tab.toggleAttribute("focusgroupstart", isSelected);
+      }
+
+      for (const panel of panels) {
+        if (panel.id === targetPanelId) {
+          panel.removeAttribute("hidden");
+          panel.setAttribute("tabindex", "0");
+        } else {
+          panel.setAttribute("hidden", "until-found");
+          panel.removeAttribute("tabindex");
+        }
+      }
+
+      selectedTab.scrollIntoView({ block: "nearest", inline: "nearest" });
+      if (focusTab) {
+        selectedTab.focus();
+      }
+    }
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener("click", () => activateTab(tab.id, false));
+      tab.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight") {
+          e.preventDefault();
+          activateTab(tabs[(idx + 1) % tabs.length].id, true);
+        } else if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          activateTab(tabs[(idx - 1 + tabs.length) % tabs.length].id, true);
+        } else if (e.key === "Home") {
+          e.preventDefault();
+          activateTab(tabs[0].id, true);
+        } else if (e.key === "End") {
+          e.preventDefault();
+          activateTab(tabs[tabs.length - 1].id, true);
+        }
+      });
+    });
+
+    panels.forEach(panel => {
+      panel.addEventListener("beforematch", () => {
+        const matchingTab = tabs.find(t => t.getAttribute("data-target") === panel.id);
+        if (matchingTab) activateTab(matchingTab.id, false);
+      });
+    });
+
+    document.getElementById("printAllBtn").addEventListener("click", () => {
+      activateTab("tab-all-onepagers", false);
+      setTimeout(() => window.print(), 100);
+    });
+
+    document.getElementById("themeToggleBtn").addEventListener("click", () => {
+      const root = document.documentElement;
+      const current = root.getAttribute("data-theme") || "light";
+      const next = current === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      document.getElementById("themeToggleLabel").textContent = next === "dark" ? "Light Surface" : "Dark Surface";
+    });
+  </script>
+</body>
+</html>

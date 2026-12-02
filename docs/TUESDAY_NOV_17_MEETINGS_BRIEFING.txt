@@ -1,0 +1,87 @@
+*RINGASSIST — TUESDAY, NOV 17, 2026 MEETINGS BRIEFING*
+============================================================
+
+You have *two 30-minute Google Meet calls tonight (Tuesday, November 17, 2026)*, spaced one hour apart:
+
+*1) Meeting #1: SuperAnnotate*
+• *Time:* 9:00 PM – 9:30 PM PKT (11:00 AM – 11:30 AM EST)
+• *Contact:* Leo Lindén — Director of Product & Operations - SME / Data Partnerships Lead (leo@superannotate.com)
+• *Google Meet Link:* https://calendly.com/events/ecebd7ba-9fb0-4569-987a-817c2b87ab75/google_meet
+
+*2) Meeting #2: Pewter Data*
+• *Time:* 10:30 PM – 11:00 PM PKT (12:30 PM – 1:00 PM EST)
+• *Contact:* Lawrence Nwajei — CEO & Managing Partner (lawrence@pewterdata.com)
+• *Google Meet Link:* https://meet.google.com/rjv-drnh-ouq?hs=224
+
+
+============================================================
+*MEETING #1: SUPERANNOTATE — LEO LINDÉN (9:00 PM – 9:30 PM PKT)*
+============================================================
+
+*1. Company & Contact Profile*
+• *Company:* SuperAnnotate (https://www.superannotate.com • San Francisco, CA)
+• *Scale & Backers:* Raised *$50M+* ($36M Series B co-led by *NVIDIA / NVentures*, *Databricks Ventures*, and Socium Ventures). Named Databricks ISV Partner of the Year; supplies enterprise AI training data, RLHF, and curated datasets to frontier labs and Fortune 500 AI teams (NVIDIA, Databricks, ServiceNow, Canva).
+• *Who You're Meeting:* *Leo Lindén* — Director of Product and Operations - SME / Data Partnerships Lead
+  - Email: leo@superannotate.com
+  - Phone: +1 929-327-4228
+  - LinkedIn: https://www.linkedin.com/in/leolinden/
+
+*2. How We Got Here (Conversation History)*
+• *Nov 9:* Widad sent the initial outreach pitching RingAssist's 5 verticals (Unity Game Dev 2.7M+ LOC, Software Engineering repos/PRs, Medical Imaging/Diagnostics, Healthcare Records, and Legal files from Pakistan & Europe).
+• *Nov 10:* Leo replied immediately and booked a call on Widad's Calendly for Thursday, Nov 12, noting SuperAnnotate is actively acquiring:
+  1) *Source code with Pull Request (PR) history (>50,000 lines of code per repo)*
+  2) *Text-based conversational data* (multi-turn customer support / SaaS chat logs & transcripts)
+• *Nov 12–13:* Widad requested a rain check to this week; Leo replied: "No problem at all. Scheduled a time for next Tuesday" (9:00 PM PKT).
+
+*3. Key Talking Points & What to Expect on the Call*
+• *Production Software Repositories (>50k LOC + PR History):*
+  - Highlight our full software engineering repositories that exceed *50,000 lines of code* and include complete Git commit histories, pull requests (PRs), code review comments, issue tracking, and technical documentation.
+  - Emphasize that these come from operating software houses building English-language production software for Western clients, so the code is high-quality, multi-contributor, and *100% absent from public GitHub training sets*.
+• *Multi-Turn Conversational & Call/Support Data:*
+  - Walk through our conversational datasets (customer support chat logs, SaaS/enterprise support workflows, and RingAssist conversational voice/transcript capabilities).
+• *Gaming & Other Verticals (Bonus Upsell):*
+  - Briefly mention our *2.7M+ LOC Unity & Unreal Engine 5 game repositories* and *de-identified Medical / Legal archives* in case other SuperAnnotate enterprise pods are sourcing multimodal or domain-specific data.
+• *Questions Leo Will Likely Ask:*
+  - Tech stacks/languages of the >50k LOC repos (e.g., Python, TypeScript/JS, C#, C++, Java, Go).
+  - How many distinct repositories we can deliver and how deep the PR/commit histories are.
+  - Rights & Provenance: Confirm we sign direct commercial AI training licensing agreements with the originating companies.
+
+
+============================================================
+*MEETING #2: PEWTER DATA — LAWRENCE NWAJEI (10:30 PM – 11:00 PM PKT)*
+============================================================
+
+*1. Company & Contact Profile*
+• *Company:* Pewter Data (https://pewterdata.com • New York, NY & St. Pete Beach, FL)
+• *What They Do:* Boutique AI data brokerage & valuation firm that sources, structures, and licenses private corporate datasets (software codebases, Unity/game repos, medical imaging/EHR, and legal/enterprise archives) to US AI labs.
+• *Who You're Meeting:* *Lawrence (Chelunor) Nwajei* — CEO / Managing Partner
+  - Email: lawrence@pewterdata.com
+  - Phone: +1 929-828-2835 (New York)
+  - LinkedIn: https://www.linkedin.com/in/chelunornwajei/
+• *Other Key Partner on the Account:* *Troy Aitken* — Managing Partner (troy@pewterdata.com • St. Pete Beach, FL).
+
+*2. How We Got Here (Conversation History + Today's Breaking Update!)*
+• *Nov 3 & Nov 9:* Widad reached out to both Lawrence Nwajei and Troy Aitken.
+• *Nov 9:* Troy replied within 12 minutes saying: "This sounds like an interesting inventory, particularly the codebases and medical records. Where are most of the datasets from (US v international)?"
+• *Nov 11:*
+  - Widad replied to Troy explaining that RingAssist aggregates data from operating companies in Pakistan (and Europe for legal), with English-language software/game repos built for Western markets and de-identified medical imaging/records.
+  - Troy replied that he wasn't looking for international datasets at that moment, *and 2 hours later on Nov 11, Managing Partner Lawrence Nwajei replied on his thread*:
+    "Hi Widad, I'd be interested in having a conversation, let's chat! https://calendly.com/lawrence-pewterdata/30min"
+• *Nov 14 (Saturday):*
+  - Booked Tuesday 10:30 PM PKT on Lawrence's Calendly, and sent two emails:
+    1) To *Lawrence*: Confirming Tuesday's booked call to discuss our software codebases and medical datasets.
+    2) To *Troy*: Letting him know we can also source *UK datasets* for software codebases and medical records/imaging.
+• *🔥 TODAY (Nov 17 at 5:50 AM PKT): Troy Aitken Replied With a Brand-New Mandate!*
+  - Troy just emailed back:
+    "Ironically, I just received a mandate for gaming development including Unity codebases with over 5 contributors. Think you can help?"
+
+*3. Key Talking Points & What to Expect on the Call with Lawrence*
+• *Lead With Troy's Brand-New Unity Gaming Mandate (>5 Contributors):*
+  - Mention right at the start of the call with Lawrence: "Troy actually just emailed me a few hours ago saying Pewter Data just received a buyer mandate for *Unity game development codebases with over 5 contributors* — and that is right in our wheelhouse (we have 2.7M+ LOC across Unity game repos with full Git commit histories, PRs, 3D assets, and multi-contributor studio teams)."
+  - Ask Lawrence for the exact buyer specs on that Unity mandate (number of repos needed, minimum LOC per repo, genres, budget/timeline, and whether they want both our existing studio repos and UK-sourced studios).
+• *Software Engineering Codebases (International + UK Sourcing):*
+  - Walk Lawrence through our full SWE repositories (complete commit histories, PRs, developer comments, architecture docs) across both our existing Pakistan partner companies and our *UK dataset sourcing network*.
+• *Medical Imaging & Longitudinal Patient Records (International + UK Sourcing):*
+  - Cover our diagnostic imaging (X-rays, MRIs, CT scans, ultrasounds paired with radiologist/physician reports) and longitudinal patient records, emphasizing full HIPAA/GDPR-standard de-identification and clear hospital/clinic licensing chain-of-title.
+• *How RingAssist Works as an Aggregator Partner:*
+  - Explain that we act as Pewter Data's single supply partner — handling direct sourcing, legal AI training rights agreements, and de-identification with the originating studios/clinics/firms — and can source custom mandates (both international and UK) whenever Pewter gets a new buyer brief from an AI lab.

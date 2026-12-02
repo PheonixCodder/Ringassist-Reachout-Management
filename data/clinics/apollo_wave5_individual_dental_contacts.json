@@ -1,0 +1,149 @@
+{
+  "contacts": [
+    {
+      "first_name": "Dr. Rohan",
+      "last_name": "Manaloor",
+      "email": "rohan.manaloor@allieddental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Allied Dental",
+      "phone": "+61 8 6171 3732",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Grant",
+      "last_name": "Dean",
+      "email": "grant@centraldentalgroup.net.au",
+      "title": "Principal Dentist",
+      "organization_name": "Central Dental Group",
+      "phone": "+61 2 6024 5266",
+      "present_raw_address": "Albury, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Tristan",
+      "last_name": "Cuffe",
+      "email": "tristan.cuffe@coastaldentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Coastal Dental Care Robina Town",
+      "phone": "+61 7 5575 7388",
+      "present_raw_address": "Gold Coast, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Alex",
+      "last_name": "Ritchie",
+      "email": "alex@dentaloncambridge.com",
+      "title": "Principal Dentist",
+      "organization_name": "Dental On Cambridge",
+      "phone": "+61 7 3348 6661",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Chloe",
+      "last_name": "Gowland",
+      "email": "chloe@happysmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Happy Smiles Dental Care",
+      "phone": "+61 2 6766 2236",
+      "present_raw_address": "Tamworth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Rohan",
+      "last_name": "Sully",
+      "email": "rohan@hobartorthodontics.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Hobart Orthodontics",
+      "phone": "+61 3 6223 4488",
+      "present_raw_address": "Hobart, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Vicky",
+      "last_name": "Prokopiou",
+      "email": "vicky@identalsurgery.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "iDental Surgery",
+      "phone": "+61 2 9557 7775",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Chris",
+      "last_name": "Saladine",
+      "email": "chris.saladine@letooth.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "le tooth West End",
+      "phone": "+61 7 3117 9900",
+      "present_raw_address": "Brisbane, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Vireena",
+      "last_name": "Koshal",
+      "email": "vireena@perthdentalrooms.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Perth Dental Rooms",
+      "phone": "+61 8 9322 5340",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Sandeep",
+      "last_name": "Arora",
+      "email": "sandeep@signaturesmilestudio.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Signature Smile Studio",
+      "phone": "+61 3 9783 2747",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Karishma",
+      "last_name": "Wijeyesinghe",
+      "email": "karishma@smilecreative.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Smile Creative",
+      "phone": "+61 3 4320 0777",
+      "present_raw_address": "Ballarat, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Mariam",
+      "last_name": "Safi",
+      "email": "mariam@starwhitedental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Star White Dental",
+      "phone": "+61 2 8613 6444",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    }
+  ],
+  "run_dedupe": true
+}

@@ -1,0 +1,137 @@
+{
+  "contacts": [
+    {
+      "first_name": "Dr. Naz",
+      "last_name": "Sam",
+      "email": "naz@aandbdental.com",
+      "title": "Principal Dentist",
+      "organization_name": "Above & Beyond Dental",
+      "phone": "+61 8 6183 9989",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Michael",
+      "last_name": "Heasley",
+      "email": "michael@heasleydental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Heasley Dental",
+      "phone": "+61 7 4638 5188",
+      "present_raw_address": "Toowoomba, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Steven",
+      "last_name": "Humphery",
+      "email": "steven@herriesstreetdental.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Herries St Dental",
+      "phone": "+61 7 4638 8530",
+      "present_raw_address": "Toowoomba, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. David",
+      "last_name": "Barnard",
+      "email": "david@hillsendo.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Hills Endodontics",
+      "phone": "+61 2 9899 4433",
+      "present_raw_address": "Sydney, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Chai",
+      "last_name": "Lim",
+      "email": "chai@measureddentalcare.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "Measured Dental Care",
+      "phone": "+61 8 9389 1482",
+      "present_raw_address": "Perth, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Chng",
+      "last_name": "Principal Dentist",
+      "email": "drchng@stkildasmiles.com.au",
+      "title": "Principal Dentist",
+      "organization_name": "ST KILDA SMILES",
+      "phone": "+61 3 9534 2631",
+      "present_raw_address": "Melbourne, Australia",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Ahmed",
+      "last_name": "Atteya",
+      "email": "drahmed@eliteclinix.com",
+      "title": "Principal Dentist",
+      "organization_name": "Elite smile dental clinics ( new cairo)",
+      "phone": "+20 12 12766662",
+      "present_raw_address": "Cairo, Egypt",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Adeel",
+      "last_name": "Ali",
+      "email": "ali@londonimplantclinic.qa",
+      "title": "Principal Dentist",
+      "organization_name": "London Implant Clinic",
+      "phone": "+974 4140 9661",
+      "present_raw_address": "Lusail, Qatar",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Titty",
+      "last_name": "Mathew",
+      "email": "titty@alkhajamedicalcenter.ae",
+      "title": "Principal Dentist",
+      "organization_name": "Al Khaja Medical Center LLC (Medical & Dental Clinic)",
+      "phone": "+971 2 672 0048",
+      "present_raw_address": "Abu Dhabi, UAE",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Nuha",
+      "last_name": "Rayes",
+      "email": "n.rayes@bostondentaluae.com",
+      "title": "Principal Dentist",
+      "organization_name": "Boston Dental Center",
+      "phone": "+971 2 666 7070",
+      "present_raw_address": "Abu Dhabi, UAE",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    },
+    {
+      "first_name": "Dr. Waqar",
+      "last_name": "Ullah",
+      "email": "drwaqar@alsalamhealth.ae",
+      "title": "Principal Dentist",
+      "organization_name": "New Al Salam Centre for Orthodontics & Dental - L.L.C -S.P.C",
+      "phone": "+971 3 764 6510",
+      "present_raw_address": "Al Ain, UAE",
+      "append_label_names": [
+        "Dental Clinics - Individual Verified"
+      ]
+    }
+  ],
+  "run_dedupe": true
+}

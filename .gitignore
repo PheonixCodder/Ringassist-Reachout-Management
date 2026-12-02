@@ -1,0 +1,95 @@
+# =============================================================================
+# RingAssist 4-Tier Repository — Master .gitignore
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# 1. Python, Node & Runtime / Build Artifacts
+# -----------------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.npm/
+.pnpm-store/
+
+# -----------------------------------------------------------------------------
+# 2. Secrets, Credentials & Scoped MCP Configs (Never Commit Live Keys)
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+# Copy .agents/plugins/ringassist-mcp/mcp_config.example.json -> .mcp.json locally
+.mcp.json
+.agents/plugins/ringassist-mcp/mcp_config.json
+!.agents/plugins/ringassist-mcp/mcp_config.example.json
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+token.json
+
+# -----------------------------------------------------------------------------
+# 3. Agent, IDE & Editor Local State
+# -----------------------------------------------------------------------------
+.claude/settings.local.json
+*.local.json
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# -----------------------------------------------------------------------------
+# 4. OS Metadata, Temp Logs & Office Lock Files
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+~$*
+*.log
+*.tmp
+*.bak
+
+# -----------------------------------------------------------------------------
+# 5. Legacy Archive (Oversized .pptx decks are tracked via Git LFS)
+# -----------------------------------------------------------------------------
+_archive/
+
+# -----------------------------------------------------------------------------
+# 6. Raw Scrape Dumps, Pipeline Checkpoints & Local Caches (data/)
+#    Curated batches & verified datasets remain tracked.
+# -----------------------------------------------------------------------------
+data/cache/
+data/raw_maps/
+data/clinics/raw/
+data/hotels/raw/
+data/restaurants/raw/
+data/v3_pipeline/
+data/**/checkpoint*.json
+data/_*
+
+# -----------------------------------------------------------------------------
+# 7. Cloned Upstream Services (Tracked Independently; Keep Compose & README)
+# -----------------------------------------------------------------------------
+services/email-marketing-bible/
+services/humanizer/
+services/google-maps-scraper-kit/
+services/openserp/
+services/reacher/
+services/truemail/
+services/email-verifier/

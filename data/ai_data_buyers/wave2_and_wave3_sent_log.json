@@ -1,0 +1,1242 @@
+{
+  "partnerships@humannative.ai": {
+    "tab": "Data Aggregators 2",
+    "row": 2,
+    "company": "Human Native AI (AI Data Licensing Marketplace)",
+    "name": "James Smith",
+    "email": "partnerships@humannative.ai",
+    "messageId": "1a20cd32edbe8d56",
+    "threadId": "1a20cd32edbe8d56",
+    "timestamp": "2026-11-24T09:11:39Z"
+  },
+  "jack@humannative.ai": {
+    "tab": "Data Aggregators 2",
+    "row": 3,
+    "company": "Human Native AI (AI Data Licensing Marketplace)",
+    "name": "Jack Galvin",
+    "email": "jack@humannative.ai",
+    "messageId": "1a20cd33e0707d04",
+    "threadId": "1a20cd33e0707d04",
+    "timestamp": "2026-11-24T09:11:43Z"
+  },
+  "info@kitbash3d.com": {
+    "tab": "Data Aggregators 2",
+    "row": 4,
+    "company": "KitBash3D (3D World & Game Environment Aggregator)",
+    "name": "Maxx Burman",
+    "email": "info@kitbash3d.com",
+    "messageId": "1a20cd350accde09",
+    "threadId": "1a20cd350accde09",
+    "timestamp": "2026-11-24T09:11:47Z"
+  },
+  "banks@kitbash3d.com": {
+    "tab": "Data Aggregators 2",
+    "row": 5,
+    "company": "KitBash3D (3D World & Game Environment Aggregator)",
+    "name": "Banks Boutte",
+    "email": "banks@kitbash3d.com",
+    "messageId": "1a20cd35f6f89830",
+    "threadId": "1a20cd35f6f89830",
+    "timestamp": "2026-11-24T09:11:51Z"
+  },
+  "fabrice.tocco@dawex.com": {
+    "tab": "Data Aggregators 2",
+    "row": 6,
+    "company": "Dawex (Global AI Data Exchange)",
+    "name": "Fabrice Tocco",
+    "email": "fabrice.tocco@dawex.com",
+    "messageId": "1a20cd36ee7bf334",
+    "threadId": "1a20cd36ee7bf334",
+    "timestamp": "2026-11-24T09:11:55Z"
+  },
+  "laurent.lafaye@dawex.com": {
+    "tab": "Data Aggregators 2",
+    "row": 7,
+    "company": "Dawex (Global AI Data Exchange)",
+    "name": "Laurent Lafaye",
+    "email": "laurent.lafaye@dawex.com",
+    "messageId": "1a20cd37fe32d45a",
+    "threadId": "1a20cd37fe32d45a",
+    "timestamp": "2026-11-24T09:11:59Z"
+  },
+  "nick@narrative.io": {
+    "tab": "Data Aggregators 2",
+    "row": 8,
+    "company": "Narrative (Data Streaming & AI Licensing Marketplace)",
+    "name": "Nick Jordan",
+    "email": "nick@narrative.io",
+    "messageId": "1a20cd391b994a87",
+    "threadId": "1a20cd391b994a87",
+    "timestamp": "2026-11-24T09:12:03Z"
+  },
+  "rado@neudata.co": {
+    "tab": "Data Aggregators 2",
+    "row": 9,
+    "company": "Neudata (Alternative & AI Training Data Scout)",
+    "name": "Rado Lipu\u0161",
+    "email": "rado@neudata.co",
+    "messageId": "1a20cd3a1b2e5a37",
+    "threadId": "1a20cd3a1b2e5a37",
+    "timestamp": "2026-11-24T09:12:08Z"
+  },
+  "anna@vana.org": {
+    "tab": "Data Aggregators 2",
+    "row": 10,
+    "company": "Vana (User & Studio Owned AI Data Portability)",
+    "name": "Anna Kazlauskas",
+    "email": "anna@vana.org",
+    "messageId": "1a20cd3ae6b8ce4f",
+    "threadId": "1a20cd3ae6b8ce4f",
+    "timestamp": "2026-11-24T09:12:11Z"
+  },
+  "bruce@oceanprotocol.com": {
+    "tab": "Data Aggregators 2",
+    "row": 11,
+    "company": "Ocean Protocol (Enterprise AI Data Exchange)",
+    "name": "Bruce Pon",
+    "email": "bruce@oceanprotocol.com",
+    "messageId": "1a20cd3bcf6b8e56",
+    "threadId": "1a20cd3bcf6b8e56",
+    "timestamp": "2026-11-24T09:12:15Z"
+  },
+  "ryan@tempus.com": {
+    "tab": "Data Aggregators 2",
+    "row": 12,
+    "company": "Tempus AI (Multimodal Clinical & Imaging Data Aggregator)",
+    "name": "Ryan Fukushima",
+    "email": "ryan@tempus.com",
+    "messageId": "1a20cd3cc9c44e33",
+    "threadId": "1a20cd3cc9c44e33",
+    "timestamp": "2026-11-24T09:12:19Z"
+  },
+  "sujay@veranahealth.com": {
+    "tab": "Data Aggregators 2",
+    "row": 13,
+    "company": "Verana Health (Specialty Clinical Data Aggregator)",
+    "name": "Sujay Jadhav",
+    "email": "sujay@veranahealth.com",
+    "messageId": "1a20cd3ddd82ad7b",
+    "threadId": "1a20cd3ddd82ad7b",
+    "timestamp": "2026-11-24T09:12:23Z"
+  },
+  "lluis@vlex.com": {
+    "tab": "Data Aggregators 2",
+    "row": 14,
+    "company": "vLex (Global Legal Data Aggregator \u2014 Fastcase)",
+    "name": "Lluis Faus",
+    "email": "lluis@vlex.com",
+    "messageId": "1a20cd3ed6ce29e0",
+    "threadId": "1a20cd3ed6ce29e0",
+    "timestamp": "2026-11-24T09:12:27Z"
+  },
+  "partnerships@unity3d.com": {
+    "tab": "Data Aggregators 2",
+    "row": 15,
+    "company": "Unity Asset Store / Unity AI Data Partnerships",
+    "name": "Tim McDonough",
+    "email": "partnerships@unity3d.com",
+    "messageId": "1a20cd3fa4e7a825",
+    "threadId": "1a20cd3fa4e7a825",
+    "timestamp": "2026-11-24T09:12:31Z"
+  },
+  "henning@flippednormals.com": {
+    "tab": "Data Aggregators 2",
+    "row": 16,
+    "company": "FlippedNormals (3D Game Art & Character Marketplace)",
+    "name": "Henning Sanden",
+    "email": "henning@flippednormals.com",
+    "messageId": "1a20cd40a9c2a65e",
+    "threadId": "1a20cd40a9c2a65e",
+    "timestamp": "2026-11-24T09:12:35Z"
+  },
+  "morten@flippednormals.com": {
+    "tab": "Data Aggregators 2",
+    "row": 17,
+    "company": "FlippedNormals (3D Game Art & Character Marketplace)",
+    "name": "Morten Jaeger",
+    "email": "morten@flippednormals.com",
+    "messageId": "1a20cd41b7e2a459",
+    "threadId": "1a20cd41b7e2a459",
+    "timestamp": "2026-11-24T09:12:39Z"
+  },
+  "info@3dexport.com": {
+    "tab": "Data Aggregators 2",
+    "row": 18,
+    "company": "3DExport (3D Model & Game Asset Marketplace)",
+    "name": "Aliaksandr B",
+    "email": "info@3dexport.com",
+    "messageId": "1a20cd428ae994be",
+    "threadId": "1a20cd428ae994be",
+    "timestamp": "2026-11-24T09:12:42Z"
+  },
+  "tj@storyblocks.com": {
+    "tab": "Data Aggregators 2",
+    "row": 19,
+    "company": "Storyblocks (Video & Audio AI Training Dataset Licensing)",
+    "name": "TJ Leonard",
+    "email": "tj@storyblocks.com",
+    "messageId": "1a20cd436aab3b35",
+    "threadId": "1a20cd436aab3b35",
+    "timestamp": "2026-11-24T09:12:46Z"
+  },
+  "shawn@vecteezy.com": {
+    "tab": "Data Aggregators 2",
+    "row": 20,
+    "company": "Vecteezy (Visual & Video AI Dataset Licensing)",
+    "name": "Shawn Rubel",
+    "email": "shawn@vecteezy.com",
+    "messageId": "1a20cd447dc6a12f",
+    "threadId": "1a20cd447dc6a12f",
+    "timestamp": "2026-11-24T09:12:50Z"
+  },
+  "josh@unicourt.com": {
+    "tab": "Data Aggregators 2",
+    "row": 21,
+    "company": "UniCourt (Legal Docket & Case File Data Aggregator)",
+    "name": "Josh Blandy",
+    "email": "josh@unicourt.com",
+    "messageId": "1a20cd457891e6bf",
+    "threadId": "1a20cd457891e6bf",
+    "timestamp": "2026-11-24T09:12:54Z"
+  },
+  "info@evermotion.org": {
+    "tab": "Data Aggregators 2",
+    "row": 22,
+    "company": "Evermotion (Archmodels & 3D Virtual Worlds Catalog)",
+    "name": "Penelope S",
+    "email": "info@evermotion.org",
+    "messageId": "1a20cd46a764b39b",
+    "threadId": "1a20cd46a764b39b",
+    "timestamp": "2026-11-24T09:12:59Z"
+  },
+  "hello@chocofur.com": {
+    "tab": "Data Aggregators 2",
+    "row": 23,
+    "company": "Chocofur (3D Scene & Asset Catalog)",
+    "name": "Lech Sokolowski",
+    "email": "hello@chocofur.com",
+    "messageId": "1a20cd47af44c70b",
+    "threadId": "1a20cd47af44c70b",
+    "timestamp": "2026-11-24T09:13:04Z"
+  },
+  "andrew.price@poliigon.com": {
+    "tab": "Data Aggregators 2",
+    "row": 24,
+    "company": "Poliigon (3D Textures, Models & Brushes Aggregator)",
+    "name": "Andrew Price",
+    "email": "andrew.price@poliigon.com",
+    "messageId": "1a20cd48e6ffb990",
+    "threadId": "1a20cd48e6ffb990",
+    "timestamp": "2026-11-24T09:13:08Z"
+  },
+  "support@renderhub.com": {
+    "tab": "Data Aggregators 2",
+    "row": 25,
+    "company": "RenderHub (3D Models, Characters & Game Assets Marketplace)",
+    "name": "RenderHub Partnerships",
+    "email": "support@renderhub.com",
+    "messageId": "1a20cd4a103aa639",
+    "threadId": "1a20cd4a103aa639",
+    "timestamp": "2026-11-24T09:13:13Z"
+  },
+  "hello@dimensiva.com": {
+    "tab": "Data Aggregators 2",
+    "row": 26,
+    "company": "Dimensiva (3D Design & Architecture Model Aggregator)",
+    "name": "Nicola B",
+    "email": "hello@dimensiva.com",
+    "messageId": "1a20cd4b2dda6d52",
+    "threadId": "1a20cd4b2dda6d52",
+    "timestamp": "2026-11-24T09:13:18Z"
+  },
+  "support@wirestock.io": {
+    "tab": "Data Aggregators 2",
+    "row": 27,
+    "company": "Wirestock (AI Training Data Marketplace)",
+    "name": "Mikayel Khachatryan",
+    "email": "support@wirestock.io",
+    "messageId": "1a20cd4c56a30ca2",
+    "threadId": "1a20cd4c56a30ca2",
+    "timestamp": "2026-11-24T09:13:23Z"
+  },
+  "license@createdbyhumans.ai": {
+    "tab": "Data Aggregators 2",
+    "row": 28,
+    "company": "Created by Humans (AI Licensing Platform)",
+    "name": "Trip Adler",
+    "email": "license@createdbyhumans.ai",
+    "messageId": "1a20cd4d63363094",
+    "threadId": "1a20cd4d63363094",
+    "timestamp": "2026-11-24T09:13:27Z"
+  },
+  "support@versos.ai": {
+    "tab": "Data Aggregators 2",
+    "row": 29,
+    "company": "Versos AI (Video & Interactive Media Licensing)",
+    "name": "Chris Brown",
+    "email": "support@versos.ai",
+    "messageId": "1a20cd4e6abf0ad3",
+    "threadId": "1a20cd4e6abf0ad3",
+    "timestamp": "2026-11-24T09:13:31Z"
+  },
+  "inquiries@dekogon.com": {
+    "tab": "Data Aggregators 2",
+    "row": 30,
+    "company": "Dekogon Studios (3D Game Asset Aggregator)",
+    "name": "Clinton Crumpler",
+    "email": "inquiries@dekogon.com",
+    "messageId": "1a20cd4f778e788a",
+    "threadId": "1a20cd4f778e788a",
+    "timestamp": "2026-11-24T09:13:35Z"
+  },
+  "hello@nomad-data.com": {
+    "tab": "Data Aggregators 2",
+    "row": 31,
+    "company": "Nomad Data (Enterprise Data Buyer Matchmaking)",
+    "name": "Brad Schneider",
+    "email": "hello@nomad-data.com",
+    "messageId": "1a20cd508d7f155e",
+    "threadId": "1a20cd508d7f155e",
+    "timestamp": "2026-11-24T09:13:40Z"
+  },
+  "info@battlefin.com": {
+    "tab": "Data Aggregators 2",
+    "row": 32,
+    "company": "BattleFin (Ensemble Data Marketplace)",
+    "name": "Tim Harrington",
+    "email": "info@battlefin.com",
+    "messageId": "1a20cd516b304249",
+    "threadId": "1a20cd516b304249",
+    "timestamp": "2026-11-24T09:13:44Z"
+  },
+  "info@prorata.ai": {
+    "tab": "Data Aggregators 2",
+    "row": 33,
+    "company": "ProRata.ai (Licensed AI Training & Attribution Exchange)",
+    "name": "Bill Gross",
+    "email": "info@prorata.ai",
+    "messageId": "1a20cd526ef7f447",
+    "threadId": "1a20cd526ef7f447",
+    "timestamp": "2026-11-24T09:13:48Z"
+  },
+  "sales@opendatabay.com": {
+    "tab": "Data Aggregators 2",
+    "row": 34,
+    "company": "Opendatabay (AI Dataset Marketplace)",
+    "name": "vitali k",
+    "email": "sales@opendatabay.com",
+    "messageId": "1a20cd5397be79bc",
+    "threadId": "1a20cd5397be79bc",
+    "timestamp": "2026-11-24T09:13:52Z"
+  },
+  "partnerships@picnichealth.com": {
+    "tab": "Data Aggregators 2",
+    "row": 35,
+    "company": "PicnicHealth (Longitudinal Medical Record Aggregator)",
+    "name": "Noga Leviner",
+    "email": "partnerships@picnichealth.com",
+    "messageId": "1a20cd54632de4ab",
+    "threadId": "1a20cd54632de4ab",
+    "timestamp": "2026-11-24T09:13:56Z"
+  },
+  "info@xcures.com": {
+    "tab": "Data Aggregators 2",
+    "row": 36,
+    "company": "xCures (Real-World Clinical Data Aggregator)",
+    "name": "Mika Newton",
+    "email": "info@xcures.com",
+    "messageId": "1a20cd5552c6edcc",
+    "threadId": "1a20cd5552c6edcc",
+    "timestamp": "2026-11-24T09:13:59Z"
+  },
+  "support@poliigon.com": {
+    "tab": "Data Aggregators 2",
+    "row": 37,
+    "company": "Poliigon (3D Textures, Models & Brushes Aggregator)",
+    "name": "Poliigon Enterprise Team",
+    "email": "support@poliigon.com",
+    "messageId": "1a20cd563b085276",
+    "threadId": "1a20cd563b085276",
+    "timestamp": "2026-11-24T09:14:03Z"
+  },
+  "hello@storyblocks.com": {
+    "tab": "Data Aggregators 2",
+    "row": 38,
+    "company": "Storyblocks (Video & Audio AI Training Dataset Licensing)",
+    "name": "TJ Leonard",
+    "email": "hello@storyblocks.com",
+    "messageId": "1a20cd5737a3601a",
+    "threadId": "1a20cd5737a3601a",
+    "timestamp": "2026-11-24T09:14:07Z"
+  },
+  "sales@vecteezy.com": {
+    "tab": "Data Aggregators 2",
+    "row": 39,
+    "company": "Vecteezy (Visual & Video AI Dataset Licensing)",
+    "name": "Shawn Rubel",
+    "email": "sales@vecteezy.com",
+    "messageId": "1a20cd581fc48398",
+    "threadId": "1a20cd581fc48398",
+    "timestamp": "2026-11-24T09:14:11Z"
+  },
+  "data@unicourt.com": {
+    "tab": "Data Aggregators 2",
+    "row": 40,
+    "company": "UniCourt (Legal Docket & Case File Data Aggregator)",
+    "name": "UniCourt Partnerships",
+    "email": "data@unicourt.com",
+    "messageId": "1a20cd591dd7c0db",
+    "threadId": "1a20cd591dd7c0db",
+    "timestamp": "2026-11-24T09:14:14Z"
+  },
+  "info@neudata.co": {
+    "tab": "Data Aggregators 2",
+    "row": 41,
+    "company": "Neudata (Alternative & AI Training Data Scout)",
+    "name": "Neudata Research Team",
+    "email": "info@neudata.co",
+    "messageId": "1a20cd59e8196326",
+    "threadId": "1a20cd59e8196326",
+    "timestamp": "2026-11-24T09:14:18Z"
+  },
+  "hello@narrative.io": {
+    "tab": "Data Aggregators 2",
+    "row": 42,
+    "company": "Narrative (Data Streaming & AI Licensing Marketplace)",
+    "name": "Narrative Partnerships",
+    "email": "hello@narrative.io",
+    "messageId": "1a20cd5aeafcf497",
+    "threadId": "1a20cd5aeafcf497",
+    "timestamp": "2026-11-24T09:14:22Z"
+  },
+  "eric@tempus.com": {
+    "tab": "Data Aggregators 2",
+    "row": 43,
+    "company": "Tempus AI (Multimodal Clinical & Imaging Data Aggregator)",
+    "name": "Eric Lefkofsky",
+    "email": "eric@tempus.com",
+    "messageId": "1a20cd5bdd36fe08",
+    "threadId": "1a20cd5bdd36fe08",
+    "timestamp": "2026-11-24T09:14:26Z"
+  },
+  "ed@vlex.com": {
+    "tab": "Data Aggregators 2",
+    "row": 44,
+    "company": "vLex (Global Legal Data Aggregator \u2014 Fastcase)",
+    "name": "Ed Walters",
+    "email": "ed@vlex.com",
+    "messageId": "1a20cd5cd7a39d48",
+    "threadId": "1a20cd5cd7a39d48",
+    "timestamp": "2026-11-24T09:14:30Z"
+  },
+  "ethan@meshy.ai": {
+    "tab": "Data Aggregators 2",
+    "row": 45,
+    "company": "Meshy AI (3D Asset Ecosystem & Creator Licensing)",
+    "name": "Ethan Hu",
+    "email": "ethan@meshy.ai",
+    "messageId": "1a20cd5da2cf0157",
+    "threadId": "1a20cd5da2cf0157",
+    "timestamp": "2026-11-24T09:14:34Z"
+  },
+  "wudi@deemos.com": {
+    "tab": "Data Aggregators 2",
+    "row": 46,
+    "company": "Rodin / Deemos (Hyper3D Avatar & 3D Asset Ecosystem)",
+    "name": "Wu Di",
+    "email": "wudi@deemos.com",
+    "messageId": "1a20cd5ea0367a02",
+    "threadId": "1a20cd5ea0367a02",
+    "timestamp": "2026-11-24T09:14:38Z"
+  },
+  "hello@spline.design": {
+    "tab": "Data Aggregators 2",
+    "row": 47,
+    "company": "Spline Asset Library (3D Interactive Scene Marketplace)",
+    "name": "Spline Partnerships",
+    "email": "hello@spline.design",
+    "messageId": "1a20cd5fba80529d",
+    "threadId": "1a20cd5fba80529d",
+    "timestamp": "2026-11-24T09:14:42Z"
+  },
+  "oscar@epidemicsound.com": {
+    "tab": "Data Aggregators 2",
+    "row": 48,
+    "company": "Epidemic Sound (AI Audio & Game Soundtrack Data Licensing)",
+    "name": "Oscar H\u00f6glund",
+    "email": "oscar@epidemicsound.com",
+    "messageId": "1a20cd60b51baa13",
+    "threadId": "1a20cd60b51baa13",
+    "timestamp": "2026-11-24T09:14:46Z"
+  },
+  "hello@syapse.com": {
+    "tab": "Data Aggregators 2",
+    "row": 49,
+    "company": "Syapse (Precision Medicine & Clinical Data Aggregator)",
+    "name": "Ken Tarkoff",
+    "email": "hello@syapse.com",
+    "messageId": "1a20cd61c1cb1e46",
+    "threadId": "1a20cd61c1cb1e46",
+    "timestamp": "2026-11-24T09:14:50Z"
+  },
+  "info@lexmachina.com": {
+    "tab": "Data Aggregators 2",
+    "row": 50,
+    "company": "Lex Machina (Legal Litigation & Court Docket Aggregator)",
+    "name": "Karl Harris",
+    "email": "info@lexmachina.com",
+    "messageId": "1a20cd62bd83cb69",
+    "threadId": "1a20cd62bd83cb69",
+    "timestamp": "2026-11-24T09:14:54Z"
+  },
+  "gavin@pacerpro.com": {
+    "tab": "Data Aggregators 2",
+    "row": 51,
+    "company": "PacerPro (Federal Court Filing & Brief Aggregator)",
+    "name": "Gavin McGrane",
+    "email": "gavin@pacerpro.com",
+    "messageId": "1a20cd6392dacd37",
+    "threadId": "1a20cd6392dacd37",
+    "timestamp": "2026-11-24T09:14:58Z"
+  },
+  "partnerships@cotahealthcare.com": {
+    "tab": "Data Aggregators 2",
+    "row": 52,
+    "company": "Cota Healthcare (Real-World Clinical & Oncology Data Aggregator)",
+    "name": "Miruna Sasu",
+    "email": "partnerships@cotahealthcare.com",
+    "messageId": "1a20cd648a359216",
+    "threadId": "1a20cd648a359216",
+    "timestamp": "2026-11-24T09:15:03Z"
+  },
+  "jake@casetext.com": {
+    "tab": "Data Aggregators 2",
+    "row": 53,
+    "company": "Casetext / CoCounsel Legal Corpus Exchange",
+    "name": "Jake Heller",
+    "email": "jake@casetext.com",
+    "messageId": "1a20cd65c879d200",
+    "threadId": "1a20cd65c879d200",
+    "timestamp": "2026-11-24T09:15:07Z"
+  },
+  "hugo@cults3d.com": {
+    "tab": "Data Aggregators 2",
+    "row": 54,
+    "company": "Cults3D (3D Model & Creator Asset Marketplace)",
+    "name": "Hugo Fromont",
+    "email": "hugo@cults3d.com",
+    "messageId": "1a20cd6719939e7d",
+    "threadId": "1a20cd6719939e7d",
+    "timestamp": "2026-11-24T09:15:13Z"
+  },
+  "paul@physna.com": {
+    "tab": "Data Aggregators 2",
+    "row": 55,
+    "company": "Physna (3D Spatial & Geometric AI Data Platform)",
+    "name": "Paul Powers",
+    "email": "paul@physna.com",
+    "messageId": "1a20cd68311be611",
+    "threadId": "1a20cd68311be611",
+    "timestamp": "2026-11-24T09:15:17Z"
+  },
+  "charles@reallusion.com": {
+    "tab": "Data Aggregators 2",
+    "row": 56,
+    "company": "Reallusion (iClone & Character Creator 3D Motion Marketplace)",
+    "name": "Charles Chen",
+    "email": "charles@reallusion.com",
+    "messageId": "1a20cd69236d925b",
+    "threadId": "1a20cd69236d925b",
+    "timestamp": "2026-11-24T09:15:21Z"
+  },
+  "data@daz3d.com": {
+    "tab": "Data Aggregators 2",
+    "row": 57,
+    "company": "Daz 3D (3D Rigged Character, Environment & Morph Marketplace)",
+    "name": "Jessica Rizzuto",
+    "email": "data@daz3d.com",
+    "messageId": "1a20cd6a2eb4f08a",
+    "threadId": "1a20cd6a2eb4f08a",
+    "timestamp": "2026-11-24T09:15:25Z"
+  },
+  "peter@mapbox.com": {
+    "tab": "Data Aggregators 2",
+    "row": 58,
+    "company": "Mapbox (3D World Navigation & Spatial Environment Exchange)",
+    "name": "Peter Sirota",
+    "email": "peter@mapbox.com",
+    "messageId": "1a20cd6b01b73b26",
+    "threadId": "1a20cd6b01b73b26",
+    "timestamp": "2026-11-24T09:15:29Z"
+  },
+  "ziv@mdclone.com": {
+    "tab": "Data Aggregators 2",
+    "row": 59,
+    "company": "OpenNeuro / Flywheel Medical Research Exchange \u2014 Segmed Partner: MDClone",
+    "name": "Ziv Ofek",
+    "email": "ziv@mdclone.com",
+    "messageId": "1a20cd6c006291f8",
+    "threadId": "1a20cd6c006291f8",
+    "timestamp": "2026-11-24T09:15:33Z"
+  },
+  "jeff@huggingface.co": {
+    "tab": "Data Aggregators 2",
+    "row": 60,
+    "company": "Hugging Face (Enterprise AI Datasets & Hub Partnerships)",
+    "name": "Jeff Boudier",
+    "email": "jeff@huggingface.co",
+    "messageId": "1a20cd6d355e66ce",
+    "threadId": "1a20cd6d355e66ce",
+    "timestamp": "2026-11-24T09:15:37Z"
+  },
+  "info@datacite.org": {
+    "tab": "Data Aggregators 2",
+    "row": 61,
+    "company": "Papers with Code / Meta Dataset Index \u2014 Zenodo / DataCite",
+    "name": "info team",
+    "email": "info@datacite.org",
+    "messageId": "1a20cd6e27089b4a",
+    "threadId": "1a20cd6e27089b4a",
+    "timestamp": "2026-11-24T09:15:41Z"
+  },
+  "mark@figshare.com": {
+    "tab": "Data Aggregators 2",
+    "row": 62,
+    "company": "Figshare (Academic, Medical & 3D Research Data Exchange)",
+    "name": "Mark Hahnel",
+    "email": "mark@figshare.com",
+    "messageId": "1a20cd6f5c521bfb",
+    "threadId": "1a20cd6f5c521bfb",
+    "timestamp": "2026-11-24T09:15:46Z"
+  },
+  "support@dataverse.org": {
+    "tab": "Data Aggregators 2",
+    "row": 63,
+    "company": "Harvard Dataverse / IQSS Data Exchange",
+    "name": "support team",
+    "email": "support@dataverse.org",
+    "messageId": "1a20cd705a3ad193",
+    "threadId": "1a20cd705a3ad193",
+    "timestamp": "2026-11-24T09:15:50Z"
+  },
+  "eric@encord.com": {
+    "tab": "AI Foundries 2",
+    "row": 2,
+    "company": "Encord (Multimodal, 3D, Video & Medical AI Data Foundry)",
+    "name": "Eric Landau",
+    "email": "eric@encord.com",
+    "messageId": "1a20cd7123768f02",
+    "threadId": "1a20cd7123768f02",
+    "timestamp": "2026-11-24T09:15:54Z"
+  },
+  "ulrik@encord.com": {
+    "tab": "AI Foundries 2",
+    "row": 3,
+    "company": "Encord (Multimodal, 3D, Video & Medical AI Data Foundry)",
+    "name": "Ulrik Stig Hansen",
+    "email": "ulrik@encord.com",
+    "messageId": "1a20cd722bc08493",
+    "threadId": "1a20cd722bc08493",
+    "timestamp": "2026-11-24T09:15:58Z"
+  },
+  "info@dataloop.ai": {
+    "tab": "AI Foundries 2",
+    "row": 4,
+    "company": "Dataloop AI (Enterprise Multimodal, 3D & Code Foundry)",
+    "name": "Eran Shlomo",
+    "email": "info@dataloop.ai",
+    "messageId": "1a20cd73249e8fb5",
+    "threadId": "1a20cd73249e8fb5",
+    "timestamp": "2026-11-24T09:16:02Z"
+  },
+  "rowan@sapien.io": {
+    "tab": "AI Foundries 2",
+    "row": 5,
+    "company": "Sapien (3D, Spatial, Gaming & RLHF Data Foundry)",
+    "name": "Rowan Stone",
+    "email": "rowan@sapien.io",
+    "messageId": "1a20cd7436479e2a",
+    "threadId": "1a20cd7436479e2a",
+    "timestamp": "2026-11-24T09:16:06Z"
+  },
+  "trevor@sapien.io": {
+    "tab": "AI Foundries 2",
+    "row": 6,
+    "company": "Sapien (3D, Spatial, Gaming & RLHF Data Foundry)",
+    "name": "Trevor Koverko",
+    "email": "trevor@sapien.io",
+    "messageId": "1a20cd7528cf0901",
+    "threadId": "1a20cd7528cf0901",
+    "timestamp": "2026-11-24T09:16:10Z"
+  },
+  "ivan@datasaur.ai": {
+    "tab": "AI Foundries 2",
+    "row": 7,
+    "company": "Datasaur (LLM, Code, Legal & Medical Data Foundry)",
+    "name": "Ivan Lee",
+    "email": "ivan@datasaur.ai",
+    "messageId": "1a20cd763a5fff8b",
+    "threadId": "1a20cd763a5fff8b",
+    "timestamp": "2026-11-24T09:16:14Z"
+  },
+  "info@clarifai.com": {
+    "tab": "AI Foundries 2",
+    "row": 8,
+    "company": "Clarifai (Frontier Multimodal, Video & Code AI Foundry)",
+    "name": "Matthew Zeiler",
+    "email": "info@clarifai.com",
+    "messageId": "1a20cd773685e617",
+    "threadId": "1a20cd773685e617",
+    "timestamp": "2026-11-24T09:16:18Z"
+  },
+  "kevin@thehive.ai": {
+    "tab": "AI Foundries 2",
+    "row": 9,
+    "company": "The Hive (Hive AI \u2014 Foundation Model & Data Foundry)",
+    "name": "Kevin Guo",
+    "email": "kevin@thehive.ai",
+    "messageId": "1a20cd784cf911be",
+    "threadId": "1a20cd784cf911be",
+    "timestamp": "2026-11-24T09:16:23Z"
+  },
+  "dmitriy@thehive.ai": {
+    "tab": "AI Foundries 2",
+    "row": 10,
+    "company": "The Hive (Hive AI \u2014 Foundation Model & Data Foundry)",
+    "name": "Dmitriy Karpman",
+    "email": "dmitriy@thehive.ai",
+    "messageId": "1a20cd7948a39b07",
+    "threadId": "1a20cd7948a39b07",
+    "timestamp": "2026-11-24T09:16:27Z"
+  },
+  "erez@tasq.ai": {
+    "tab": "AI Foundries 2",
+    "row": 11,
+    "company": "Tasq.ai (AI Data Factory & Multimodal Foundry)",
+    "name": "Erez Moscovich",
+    "email": "erez@tasq.ai",
+    "messageId": "1a20cd7a56d6a734",
+    "threadId": "1a20cd7a56d6a734",
+    "timestamp": "2026-11-24T09:16:31Z"
+  },
+  "igor@lightly.ai": {
+    "tab": "AI Foundries 2",
+    "row": 12,
+    "company": "Lightly AI (Computer Vision, 3D & Video Data Curation Foundry)",
+    "name": "Igor Susmelj",
+    "email": "igor@lightly.ai",
+    "messageId": "1a20cd7b410babd6",
+    "threadId": "1a20cd7b410babd6",
+    "timestamp": "2026-11-24T09:16:35Z"
+  },
+  "brian@voxel51.com": {
+    "tab": "AI Foundries 2",
+    "row": 13,
+    "company": "Voxel51 (FiftyOne Visual, 3D & Video AI Data Foundry)",
+    "name": "Brian Moore",
+    "email": "brian@voxel51.com",
+    "messageId": "1a20cd7c55b1de30",
+    "threadId": "1a20cd7c55b1de30",
+    "timestamp": "2026-11-24T09:16:39Z"
+  },
+  "daniel@kognic.com": {
+    "tab": "AI Foundries 2",
+    "row": 14,
+    "company": "Kognic (3D Spatial & Simulation Data Foundry)",
+    "name": "Daniel Langkilde",
+    "email": "daniel@kognic.com",
+    "messageId": "1a20cd7d32a2bffc",
+    "threadId": "1a20cd7d32a2bffc",
+    "timestamp": "2026-11-24T09:16:43Z"
+  },
+  "hello@futurebeeai.com": {
+    "tab": "AI Foundries 2",
+    "row": 15,
+    "company": "FutureBeeAI (Off-the-Shelf AI Dataset Catalog & Foundry)",
+    "name": "Yash kumar",
+    "email": "hello@futurebeeai.com",
+    "messageId": "1a20cd7e336a220d",
+    "threadId": "1a20cd7e336a220d",
+    "timestamp": "2026-11-24T09:16:47Z"
+  },
+  "jeremy@andela.com": {
+    "tab": "AI Foundries 2",
+    "row": 16,
+    "company": "Andela (Global SWE & Code RLHF AI Foundry)",
+    "name": "Jeremy Johnson",
+    "email": "jeremy@andela.com",
+    "messageId": "1a20cd7f5976f877",
+    "threadId": "1a20cd7f5976f877",
+    "timestamp": "2026-11-24T09:16:51Z"
+  },
+  "carrol.chang@andela.com": {
+    "tab": "AI Foundries 2",
+    "row": 17,
+    "company": "Andela (Global SWE & Code RLHF AI Foundry)",
+    "name": "Carrol Chang",
+    "email": "carrol.chang@andela.com",
+    "messageId": "1a20cd804554cc37",
+    "threadId": "1a20cd804554cc37",
+    "timestamp": "2026-11-24T09:16:55Z"
+  },
+  "viktor.jarnheimer@proxify.io": {
+    "tab": "AI Foundries 2",
+    "row": 18,
+    "company": "Proxify (European SWE & AI Code Data Foundry)",
+    "name": "Viktor Jarnheimer",
+    "email": "viktor.jarnheimer@proxify.io",
+    "messageId": "1a20cd8158552186",
+    "threadId": "1a20cd8158552186",
+    "timestamp": "2026-11-24T09:17:00Z"
+  },
+  "michel.lopez@e2f.com": {
+    "tab": "AI Foundries 2",
+    "row": 19,
+    "company": "e2f (Acquired by TransPerfect \u2014 Multimodal AI Data Foundry)",
+    "name": "Michel Lopez",
+    "email": "michel.lopez@e2f.com",
+    "messageId": "1a20cd825c659861",
+    "threadId": "1a20cd825c659861",
+    "timestamp": "2026-11-24T09:17:04Z"
+  },
+  "mohammad@deepen.ai": {
+    "tab": "AI Foundries 2",
+    "row": 20,
+    "company": "Deepen AI (3D Spatial, LiDAR & Simulation Data Foundry)",
+    "name": "Mohammad Musa",
+    "email": "mohammad@deepen.ai",
+    "messageId": "1a20cd832eb79854",
+    "threadId": "1a20cd832eb79854",
+    "timestamp": "2026-11-24T09:17:07Z"
+  },
+  "hello@encord.com": {
+    "tab": "AI Foundries 2",
+    "row": 21,
+    "company": "Cord / Encord Medical & 3D Partners",
+    "name": "partnerships team",
+    "email": "hello@encord.com",
+    "messageId": "1a20cd842789ced8",
+    "threadId": "1a20cd842789ced8",
+    "timestamp": "2026-11-24T09:17:11Z"
+  },
+  "hello@mindy-support.com": {
+    "tab": "AI Foundries 2",
+    "row": 22,
+    "company": "Mindy Support (Global AI Data, 3D & Healthcare Foundry)",
+    "name": "Evgenia K",
+    "email": "hello@mindy-support.com",
+    "messageId": "1a20cd852800b4a3",
+    "threadId": "1a20cd852800b4a3",
+    "timestamp": "2026-11-24T09:17:15Z"
+  },
+  "contact@soulhq.ai": {
+    "tab": "AI Foundries 2",
+    "row": 23,
+    "company": "Soul AI (RLHF, Code & Domain AI Data Foundry)",
+    "name": "Dilip K",
+    "email": "contact@soulhq.ai",
+    "messageId": "1a20cd862974a177",
+    "threadId": "1a20cd862974a177",
+    "timestamp": "2026-11-24T09:17:19Z"
+  },
+  "shivam@redbrickai.com": {
+    "tab": "AI Foundries 2",
+    "row": 24,
+    "company": "RedBrick AI (Medical Imaging & Radiology AI Foundry)",
+    "name": "Shivam Sharma",
+    "email": "shivam@redbrickai.com",
+    "messageId": "1a20cd870785f45f",
+    "threadId": "1a20cd870785f45f",
+    "timestamp": "2026-11-24T09:17:23Z"
+  },
+  "arie@keymakr.com": {
+    "tab": "AI Foundries 2",
+    "row": 25,
+    "company": "Keymakr / Keylabs (3D, Video & Medical Vision AI Foundry)",
+    "name": "Arie M",
+    "email": "arie@keymakr.com",
+    "messageId": "1a20cd881b91bfbf",
+    "threadId": "1a20cd881b91bfbf",
+    "timestamp": "2026-11-24T09:17:27Z"
+  },
+  "sales@labelyourdata.com": {
+    "tab": "AI Foundries 2",
+    "row": 26,
+    "company": "LabelYourData (3D Point Cloud, Gaming & Medical AI Foundry)",
+    "name": "Denis K",
+    "email": "sales@labelyourdata.com",
+    "messageId": "1a20cd88e6d139a6",
+    "threadId": "1a20cd88e6d139a6",
+    "timestamp": "2026-11-24T09:17:31Z"
+  },
+  "adnan@folio3.com": {
+    "tab": "AI Foundries 2",
+    "row": 27,
+    "company": "Folio3 AI (Computer Vision, 3D & Medical Data Foundry)",
+    "name": "Adnan Lawai",
+    "email": "adnan@folio3.com",
+    "messageId": "1a20cd89e78049b0",
+    "threadId": "1a20cd89e78049b0",
+    "timestamp": "2026-11-24T09:17:35Z"
+  },
+  "freddie@ayadata.ai": {
+    "tab": "AI Foundries 2",
+    "row": 28,
+    "company": "Aya Data (Global Multimodal, Geospatial & Healthcare AI Foundry)",
+    "name": "Freddie M",
+    "email": "freddie@ayadata.ai",
+    "messageId": "1a20cd8ae89b933a",
+    "threadId": "1a20cd8ae89b933a",
+    "timestamp": "2026-11-24T09:17:39Z"
+  },
+  "serena@datacurve.ai": {
+    "tab": "AI Foundries 2",
+    "row": 29,
+    "company": "DataCurve (Frontier SWE & Coding RL Environment Foundry)",
+    "name": "Serena Ge",
+    "email": "serena@datacurve.ai",
+    "messageId": "1a20cd8bd6f35470",
+    "threadId": "1a20cd8bd6f35470",
+    "timestamp": "2026-11-24T09:17:42Z"
+  },
+  "charley@datacurve.ai": {
+    "tab": "AI Foundries 2",
+    "row": 30,
+    "company": "DataCurve (Frontier SWE & Coding RL Environment Foundry)",
+    "name": "Charley Lee",
+    "email": "charley@datacurve.ai",
+    "messageId": "1a20cd8cc6bbdbf5",
+    "threadId": "1a20cd8cc6bbdbf5",
+    "timestamp": "2026-11-24T09:17:47Z"
+  },
+  "greg@bespokelabs.ai": {
+    "tab": "AI Foundries 2",
+    "row": 31,
+    "company": "Bespokelabs.ai (Frontier Synthetic & Domain Curation Foundry)",
+    "name": "Greg Durrett",
+    "email": "greg@bespokelabs.ai",
+    "messageId": "1a20cd8dbbf18fbc",
+    "threadId": "1a20cd8dbbf18fbc",
+    "timestamp": "2026-11-24T09:17:50Z"
+  },
+  "alex@bespokelabs.ai": {
+    "tab": "AI Foundries 2",
+    "row": 32,
+    "company": "Bespokelabs.ai (Frontier Synthetic & Domain Curation Foundry)",
+    "name": "Alex Dimakis",
+    "email": "alex@bespokelabs.ai",
+    "messageId": "1a20cd8eafdd6edd",
+    "threadId": "1a20cd8eafdd6edd",
+    "timestamp": "2026-11-24T09:17:54Z"
+  },
+  "hey@deccan.ai": {
+    "tab": "AI Foundries 2",
+    "row": 33,
+    "company": "Deccan AI (Frontier RLHF, Code & Multimodal Foundry)",
+    "name": "Akshat G",
+    "email": "hey@deccan.ai",
+    "messageId": "1a20cd8f9f90d5b9",
+    "threadId": "1a20cd8f9f90d5b9",
+    "timestamp": "2026-11-24T09:17:58Z"
+  },
+  "hello@md.ai": {
+    "tab": "AI Foundries 2",
+    "row": 34,
+    "company": "MD.ai (Medical Imaging & Clinical AI Data Foundry)",
+    "name": "George Shih",
+    "email": "hello@md.ai",
+    "messageId": "1a20cd90746ee31c",
+    "threadId": "1a20cd90746ee31c",
+    "timestamp": "2026-11-24T09:18:01Z"
+  },
+  "hello@v7labs.com": {
+    "tab": "AI Foundries 2",
+    "row": 35,
+    "company": "V7 Labs (Multimodal, Video & Medical Imaging AI Foundry)",
+    "name": "Alberto Rizzoli",
+    "email": "hello@v7labs.com",
+    "messageId": "1a20cd9158e7ed8a",
+    "threadId": "1a20cd9158e7ed8a",
+    "timestamp": "2026-11-24T09:18:05Z"
+  },
+  "sales@pareto.ai": {
+    "tab": "AI Foundries 2",
+    "row": 36,
+    "company": "Pareto AI (Expert RLHF, Code & Multimodal Data Foundry)",
+    "name": "Phoebe Gates",
+    "email": "sales@pareto.ai",
+    "messageId": "1a20cd925e696e0a",
+    "threadId": "1a20cd925e696e0a",
+    "timestamp": "2026-11-24T09:18:09Z"
+  },
+  "support@super.ai": {
+    "tab": "AI Foundries 2",
+    "row": 37,
+    "company": "Super.ai (Multimodal & Document/Code AI Foundry)",
+    "name": "Brad Cordova",
+    "email": "support@super.ai",
+    "messageId": "1a20cd935746376b",
+    "threadId": "1a20cd935746376b",
+    "timestamp": "2026-11-24T09:18:13Z"
+  },
+  "hello@supervisely.com": {
+    "tab": "AI Foundries 2",
+    "row": 38,
+    "company": "Supervisely (3D Point Cloud, Video & Medical Vision Foundry)",
+    "name": "Deep Kamra",
+    "email": "hello@supervisely.com",
+    "messageId": "1a20cd9435eb2d70",
+    "threadId": "1a20cd9435eb2d70",
+    "timestamp": "2026-11-24T09:18:17Z"
+  },
+  "info@understand.ai": {
+    "tab": "AI Foundries 2",
+    "row": 39,
+    "company": "Understand.ai (3D Simulation & Spatial AI Foundry)",
+    "name": "Marc Mengler",
+    "email": "info@understand.ai",
+    "messageId": "1a20cd952f7e2aa0",
+    "threadId": "1a20cd952f7e2aa0",
+    "timestamp": "2026-11-24T09:18:21Z"
+  },
+  "outreach@lakshyadigital.com": {
+    "tab": "AI Foundries 2",
+    "row": 40,
+    "company": "Lakshya Digital (3D Game Art & Animation Foundry)",
+    "name": "Manvendra Shukul",
+    "email": "outreach@lakshyadigital.com",
+    "messageId": "1a20cd962736fbf7",
+    "threadId": "1a20cd962736fbf7",
+    "timestamp": "2026-11-24T09:18:25Z"
+  },
+  "info@smartone.ai": {
+    "tab": "AI Foundries 2",
+    "row": 41,
+    "company": "SmartOne AI (3D, Gaming & Video AI Data Foundry)",
+    "name": "Shahram S",
+    "email": "info@smartone.ai",
+    "messageId": "1a20cd9724608aa9",
+    "threadId": "1a20cd9724608aa9",
+    "timestamp": "2026-11-24T09:18:29Z"
+  },
+  "sales@digitaldividedata.com": {
+    "tab": "AI Foundries 2",
+    "row": 42,
+    "company": "Digital Divide Data (DDD \u2014 Enterprise AI Data Foundry)",
+    "name": "Jeremy Hockenstein",
+    "email": "sales@digitaldividedata.com",
+    "messageId": "1a20cd983fffeed4",
+    "threadId": "1a20cd983fffeed4",
+    "timestamp": "2026-11-24T09:18:33Z"
+  },
+  "support@lemon.io": {
+    "tab": "AI Foundries 2",
+    "row": 43,
+    "company": "Lemon.io (SWE & Code Dataset Foundry)",
+    "name": "Aleksandr Volodarsky",
+    "email": "support@lemon.io",
+    "messageId": "1a20cd993abc6d97",
+    "threadId": "1a20cd993abc6d97",
+    "timestamp": "2026-11-24T09:18:37Z"
+  },
+  "himanshu.jain@wns.com": {
+    "tab": "AI Foundries 2",
+    "row": 44,
+    "company": "WNS (AI Data & Analytics Foundry)",
+    "name": "Keshav Murugesh",
+    "email": "himanshu.jain@wns.com",
+    "messageId": "1a20cd9a3c9f2ee3",
+    "threadId": "1a20cd9a3c9f2ee3",
+    "timestamp": "2026-11-24T09:18:41Z"
+  },
+  "hello@segments.ai": {
+    "tab": "AI Foundries 2",
+    "row": 45,
+    "company": "Segments.ai (3D Point Cloud, Spatial & Multimodal Data Foundry)",
+    "name": "Bert De Brabandere",
+    "email": "hello@segments.ai",
+    "messageId": "1a20cd9b16504a3e",
+    "threadId": "1a20cd9b16504a3e",
+    "timestamp": "2026-11-24T09:18:45Z"
+  },
+  "sales@basic.ai": {
+    "tab": "AI Foundries 2",
+    "row": 46,
+    "company": "BasicAI (3D Point Cloud, Spatial & Gaming Data Foundry)",
+    "name": "trending team",
+    "email": "sales@basic.ai",
+    "messageId": "1a20cd9c10faccef",
+    "threadId": "1a20cd9c10faccef",
+    "timestamp": "2026-11-24T09:18:49Z"
+  },
+  "jason@voxel51.com": {
+    "tab": "AI Foundries 2",
+    "row": 47,
+    "company": "Voxel51 (FiftyOne Visual, 3D & Video AI Data Foundry)",
+    "name": "Jason Corso",
+    "email": "jason@voxel51.com",
+    "messageId": "1a20cd9cfb498dd4",
+    "threadId": "1a20cd9cfb498dd4",
+    "timestamp": "2026-11-24T09:18:53Z"
+  },
+  "contact@kognic.com": {
+    "tab": "AI Foundries 2",
+    "row": 48,
+    "company": "Kognic (3D Spatial & Simulation Data Foundry)",
+    "name": "Lars Carlsson",
+    "email": "contact@kognic.com",
+    "messageId": "1a20cd9dc0ab763b",
+    "threadId": "1a20cd9dc0ab763b",
+    "timestamp": "2026-11-24T09:18:56Z"
+  },
+  "hello@datasaur.ai": {
+    "tab": "AI Foundries 2",
+    "row": 49,
+    "company": "Datasaur (LLM, Code, Legal & Medical Data Foundry)",
+    "name": "Datasaur Partnerships",
+    "email": "hello@datasaur.ai",
+    "messageId": "1a20cd9edee26990",
+    "threadId": "1a20cd9edee26990",
+    "timestamp": "2026-11-24T09:19:00Z"
+  },
+  "info@deepen.ai": {
+    "tab": "AI Foundries 2",
+    "row": 50,
+    "company": "Deepen AI (3D Spatial, LiDAR & Simulation Data Foundry)",
+    "name": "Cheuk Yiu",
+    "email": "info@deepen.ai",
+    "messageId": "1a20cd9fa21fb029",
+    "threadId": "1a20cd9fa21fb029",
+    "timestamp": "2026-11-24T09:19:04Z"
+  },
+  "derek@redbrickai.com": {
+    "tab": "AI Foundries 2",
+    "row": 51,
+    "company": "RedBrick AI (Medical Imaging & Radiology AI Foundry)",
+    "name": "Derek Lukacs",
+    "email": "derek@redbrickai.com",
+    "messageId": "1a20cda09767cbf5",
+    "threadId": "1a20cda09767cbf5",
+    "timestamp": "2026-11-24T09:19:08Z"
+  },
+  "support@dataannotation.tech": {
+    "tab": "AI Foundries 2",
+    "row": 52,
+    "company": "xAI / Tutor & SWE Data Partners \u2014 DataAnnotation.tech",
+    "name": "DataAnnotation Partnerships",
+    "email": "support@dataannotation.tech",
+    "messageId": "1a20cda18cd7ff16",
+    "threadId": "1a20cda18cd7ff16",
+    "timestamp": "2026-11-24T09:19:11Z"
+  },
+  "info@claysciences.com": {
+    "tab": "AI Foundries 2",
+    "row": 53,
+    "company": "Clay Sciences (3D Video & Autonomous Vision AI Foundry)",
+    "name": "Matt R",
+    "email": "info@claysciences.com",
+    "messageId": "1a20cda27b9f40d0",
+    "threadId": "1a20cda27b9f40d0",
+    "timestamp": "2026-11-24T09:19:15Z"
+  },
+  "hello@quantigo.ai": {
+    "tab": "AI Foundries 2",
+    "row": 54,
+    "company": "Quantigo AI (3D, Video & Medical Imaging AI Data Foundry)",
+    "name": "md s",
+    "email": "hello@quantigo.ai",
+    "messageId": "1a20cda3898c534e",
+    "threadId": "1a20cda3898c534e",
+    "timestamp": "2026-11-24T09:19:20Z"
+  },
+  "manish@learningspiral.co.in": {
+    "tab": "AI Foundries 2",
+    "row": 55,
+    "company": "Learning Spiral AI (Multimodal, 3D & Medical AI Data Foundry)",
+    "name": "Manish Mohta",
+    "email": "manish@learningspiral.co.in",
+    "messageId": "1a20cda46a9a6adf",
+    "threadId": "1a20cda46a9a6adf",
+    "timestamp": "2026-11-24T09:19:24Z"
+  },
+  "hello@sequence.work": {
+    "tab": "AI Foundries 2",
+    "row": 56,
+    "company": "Sequence (3D, Video & Autonomous Simulation Data Foundry)",
+    "name": "partnerships team",
+    "email": "hello@sequence.work",
+    "messageId": "1a20cda5710723e0",
+    "threadId": "1a20cda5710723e0",
+    "timestamp": "2026-11-24T09:19:28Z"
+  },
+  "hello@terminal.io": {
+    "tab": "AI Foundries 2",
+    "row": 57,
+    "company": "Terminal.io (Global SWE & AI Code Data Foundry)",
+    "name": "Clay Kellogg",
+    "email": "hello@terminal.io",
+    "messageId": "1a20cda69c2c4cff",
+    "threadId": "1a20cda69c2c4cff",
+    "timestamp": "2026-11-24T09:19:32Z"
+  },
+  "chad@thoughtbot.com": {
+    "tab": "AI Foundries 2",
+    "row": 58,
+    "company": "Thoughtbot (Production Codebase & Rails/TypeScript/Mobile Foundry)",
+    "name": "Chad Pytel",
+    "email": "chad@thoughtbot.com",
+    "messageId": "1a20cda79cba8e31",
+    "threadId": "1a20cda79cba8e31",
+    "timestamp": "2026-11-24T09:19:36Z"
+  },
+  "data@jetbrains.com": {
+    "tab": "AI Foundries 2",
+    "row": 59,
+    "company": "DataCurve / Mechanize Partner \u2014 Grade / JetBrains AI Code Foundry",
+    "name": "info team",
+    "email": "data@jetbrains.com",
+    "messageId": "1a20cda89db29191",
+    "threadId": "1a20cda89db29191",
+    "timestamp": "2026-11-24T09:19:40Z"
+  },
+  "sven@gitpod.io": {
+    "tab": "AI Foundries 2",
+    "row": 60,
+    "company": "Gitpod / Ona (Automated SWE Development Environment Foundry)",
+    "name": "Sven Efftinge",
+    "email": "sven@gitpod.io",
+    "messageId": "1a20cda9885d20c5",
+    "threadId": "1a20cda9885d20c5",
+    "timestamp": "2026-11-24T09:19:45Z"
+  },
+  "ivan@daytona.io": {
+    "tab": "AI Foundries 2",
+    "row": 61,
+    "company": "Daytona (Autonomous SWE Agent Sandbox & Environment Foundry)",
+    "name": "Ivan Burazin",
+    "email": "ivan@daytona.io",
+    "messageId": "1a20cdaa860a15fa",
+    "threadId": "1a20cdaa860a15fa",
+    "timestamp": "2026-11-24T09:19:48Z"
+  },
+  "aditya@blacksmith.sh": {
+    "tab": "AI Foundries 2",
+    "row": 62,
+    "company": "Blacksmith / Warp Build (CI/CD & SWE Build Trajectory Foundry)",
+    "name": "Aditya Jayaprakash",
+    "email": "aditya@blacksmith.sh",
+    "messageId": "1a20cdab976ec2b0",
+    "threadId": "1a20cdab976ec2b0",
+    "timestamp": "2026-11-24T09:19:53Z"
+  },
+  "ori@linearb.io": {
+    "tab": "AI Foundries 2",
+    "row": 63,
+    "company": "LinearB (Software Engineering Metrics & Git History Platform)",
+    "name": "Ori Keren",
+    "email": "ori@linearb.io",
+    "messageId": "1a20cdacbddc2c47",
+    "threadId": "1a20cdacbddc2c47",
+    "timestamp": "2026-11-24T09:19:57Z"
+  }
+}

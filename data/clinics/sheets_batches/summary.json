@@ -1,0 +1,51 @@
+{
+  "Australia": {
+    "total_rows": 4035,
+    "num_batches": 17,
+    "file": "data/clinics\\sheets_batches\\australia_batches.json",
+    "batch_files": [
+      "data/clinics\\sheets_batches\\australia\\batch_00.json",
+      "data/clinics\\sheets_batches\\australia\\batch_01.json",
+      "data/clinics\\sheets_batches\\australia\\batch_02.json",
+      "data/clinics\\sheets_batches\\australia\\batch_03.json",
+      "data/clinics\\sheets_batches\\australia\\batch_04.json",
+      "data/clinics\\sheets_batches\\australia\\batch_05.json",
+      "data/clinics\\sheets_batches\\australia\\batch_06.json",
+      "data/clinics\\sheets_batches\\australia\\batch_07.json",
+      "data/clinics\\sheets_batches\\australia\\batch_08.json",
+      "data/clinics\\sheets_batches\\australia\\batch_09.json",
+      "data/clinics\\sheets_batches\\australia\\batch_10.json",
+      "data/clinics\\sheets_batches\\australia\\batch_11.json",
+      "data/clinics\\sheets_batches\\australia\\batch_12.json",
+      "data/clinics\\sheets_batches\\australia\\batch_13.json",
+      "data/clinics\\sheets_batches\\australia\\batch_14.json",
+      "data/clinics\\sheets_batches\\australia\\batch_15.json",
+      "data/clinics\\sheets_batches\\australia\\batch_16.json"
+    ]
+  },
+  "Mena": {
+    "total_rows": 4342,
+    "num_batches": 18,
+    "file": "data/clinics\\sheets_batches\\mena_batches.json",
+    "batch_files": [
+      "data/clinics\\sheets_batches\\mena\\batch_00.json",
+      "data/clinics\\sheets_batches\\mena\\batch_01.json",
+      "data/clinics\\sheets_batches\\mena\\batch_02.json",
+      "data/clinics\\sheets_batches\\mena\\batch_03.json",
+      "data/clinics\\sheets_batches\\mena\\batch_04.json",
+      "data/clinics\\sheets_batches\\mena\\batch_05.json",
+      "data/clinics\\sheets_batches\\mena\\batch_06.json",
+      "data/clinics\\sheets_batches\\mena\\batch_07.json",
+      "data/clinics\\sheets_batches\\mena\\batch_08.json",
+      "data/clinics\\sheets_batches\\mena\\batch_09.json",
+      "data/clinics\\sheets_batches\\mena\\batch_10.json",
+      "data/clinics\\sheets_batches\\mena\\batch_11.json",
+      "data/clinics\\sheets_batches\\mena\\batch_12.json",
+      "data/clinics\\sheets_batches\\mena\\batch_13.json",
+      "data/clinics\\sheets_batches\\mena\\batch_14.json",
+      "data/clinics\\sheets_batches\\mena\\batch_15.json",
+      "data/clinics\\sheets_batches\\mena\\batch_16.json",
+      "data/clinics\\sheets_batches\\mena\\batch_17.json"
+    ]
+  }
+}
