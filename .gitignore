@@ -93,3 +93,4 @@ services/openserp/
 services/reacher/
 services/truemail/
 services/email-verifier/
+services/opengtm/

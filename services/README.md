@@ -9,6 +9,7 @@
 | `email-verifier/` | `umuterturk/email-verifier` | `http://localhost:8083` | Layer 5 Go high-concurrency DNS/MX/catch-all/SMTP verifier. |
 | `email-marketing-bible/` | `CosmoBlk/email-marketing-bible` (v2.8.4) | Knowledge Skill + Copy Gate | Deliverability & cold-email playbook (`<2%` bounce stop gate, `50–125` word cold copy, Heatwave warmup rules) wired into `.agents/skills/email-marketing-bible/` and `pipelines/copy_engine/humanizer_and_bible_linter.py`. |
 | `humanizer/` | `blader/humanizer` (v4.0.0) | Knowledge Skill + Copy Gate | 26-rule anti-AI writing engine wired into `.agents/skills/humanizer/` and `pipelines/copy_engine/humanizer_and_bible_linter.py`. |
+| `opengtm/` | `debpalash/OpenGTM` (v4.0+ Go runtime) | `http://localhost:3000` + Built-in MCP Server | Self-hosted open-source Clay/GTM workspace (Go API + Worker + Scheduler + PostgreSQL + Redis + Chromium + MCP server) for cost-ordered enrichment waterfalls, cited company/person research, intent monitoring, suppression normalization & multi-channel outreach. |
 
 ## Quick Commands (Run from Repository Root)
 ```bash

@@ -1,0 +1,464 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-04T15:52:29Z",
+  "description": "Canonical Cross-Session Anti-Amnesia Task Ledger for RingAssist (Engine A Voice AI SaaS + Engine B Enterprise AI Data Licensing). Governed by specs/07-cross-session-task-tracking.md, ADR-007, and ADR-008.",
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "title": "Build Cross-Session Anti-Amnesia Task Tracking System (TASKS.json + task_tracker.py + TASKS.md + AGENTS.md hooks)",
+      "engine": "Shared Ops & Infrastructure",
+      "category": "Architecture & Governance",
+      "owner": "agent",
+      "priority": "P0",
+      "status": "done",
+      "due": "2026-12-04",
+      "source": "Dec 4 Operator Directive & Approved Plan Component 1",
+      "notes": "Built specs/07-cross-session-task-tracking.md, pipelines/ops/task_tracker.py, memory/TASKS.json, docs/TASKS.md, and wired Phase A Boot / Phase C Shutdown rules into AGENTS.md + ADR-007 & ADR-008 in memory/DECISIONS.md.",
+      "evidence_links": [
+        "specs/07-cross-session-task-tracking.md",
+        "pipelines/ops/task_tracker.py",
+        "memory/TASKS.json",
+        "docs/TASKS.md"
+      ],
+      "created_at": "2026-12-04T09:20:00Z",
+      "updated_at": "2026-12-04T09:26:42Z"
+    },
+    {
+      "id": "TASK-002",
+      "title": "Sync All Dec 2-4 Buyer Replies & 9 Total (8 Pending) NDAs into docs/AI_DATA_BUYERS_REPLIES.md + Live Google Doc",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Buyer Replies & NDAs",
+      "owner": "agent",
+      "priority": "P0",
+      "status": "done",
+      "due": "2026-12-04",
+      "source": "Dec 4 Operator Directive & Approved Plan Component 2",
+      "notes": "Archived Versos_AI_Mutual_NDA_2026.docx (13,388 B) and SourceX_Partnerships_NDA_Signed_2026.pdf (109,218 B), updated docs/AI_DATA_BUYERS_REPLIES.md (9-NDA tracker + 24 engaged companies verbatim through Dec 4), and verified read-back on Google Doc 1vDBn4Ohlo2i1htc8wOv9mZw_6lm0jAAfmpA9zMWLKrs (88,554 chars, 0 missing IDs).",
+      "evidence_links": [
+        "docs/AI_DATA_BUYERS_REPLIES.md",
+        "https://docs.google.com/document/d/1vDBn4Ohlo2i1htc8wOv9mZw_6lm0jAAfmpA9zMWLKrs/edit",
+        "docs/Versos_AI_Mutual_NDA_2026.docx",
+        "docs/SourceX_Partnerships_NDA_Signed_2026.pdf"
+      ],
+      "created_at": "2026-12-04T09:20:00Z",
+      "updated_at": "2026-12-04T09:55:06Z"
+    },
+    {
+      "id": "TASK-003",
+      "title": "Clean 3 Flagged Apollo Contacts + Pause Obvious Category Misfits (Padel Malta)",
+      "engine": "Engine A — RingAssist",
+      "category": "Deliverability & Apollo",
+      "owner": "agent",
+      "priority": "P0",
+      "status": "done",
+      "due": "2026-12-04",
+      "source": "Dec 4 Operator Directive & Approved Plan Component 3",
+      "notes": "Cleaned Dr. Carl Pan (finished/bounced), fixed Dr. Tarek Shawara last_name='Shawara', marked Andy Ferreira / Paladar Do Not Contact + email/call opted-out, and stopped 7 non-restaurant category misfits in Restaurant (Padel Malta, Taker, Yama Carbon, Akrone, DANAROC, Typsy, Custom Neon). Updated registries/apollo-sequences.md.",
+      "evidence_links": [
+        "registries/apollo-sequences.md"
+      ],
+      "created_at": "2026-12-04T09:20:00Z",
+      "updated_at": "2026-12-04T09:29:19Z"
+    },
+    {
+      "id": "TASK-004",
+      "title": "Scrape, Enrich, 6-Layer Verify & Create 5-Tab Google Sheet for Pakistan Specialist Clinics",
+      "engine": "Engine A — RingAssist",
+      "category": "Scraping & Verification",
+      "owner": "agent",
+      "priority": "P0",
+      "status": "done",
+      "due": "2026-12-04",
+      "source": "Dec 4 Operator Directive & Approved Plan Component 4",
+      "notes": "Scraped 1,557 raw -> 1,170 unique clinics across Lahore, Karachi & Islamabad/Rawalpindi; verified 298 safe_to_send email clinics across 4 specialty tabs + 145 WhatsApp-only top clinics in Tab 5 (443 total, 0 duplicates); created Google Sheet 1OKGWhySV7LsHSBylDJZjfpqnUvzPvWszZCoRPYnVv3Y on widad@ring-assist.net.",
+      "evidence_links": [
+        "registries/sheets-and-docs.md",
+        "https://docs.google.com/spreadsheets/d/1OKGWhySV7LsHSBylDJZjfpqnUvzPvWszZCoRPYnVv3Y/edit",
+        "data/verified_batches/pakistan_specialist_clinics_verified.csv",
+        "data/verified_batches/pakistan_clinics_whatsapp_only.csv"
+      ],
+      "created_at": "2026-12-04T09:20:00Z",
+      "updated_at": "2026-12-04T10:48:09Z"
+    },
+    {
+      "id": "TASK-005",
+      "title": "Reconcile All 9 Tabs (575 Contacts) of AI Data Buyers Directory Sheet & Produce Detailed Status Report",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Buyer Replies & NDAs",
+      "owner": "agent",
+      "priority": "P0",
+      "status": "done",
+      "due": "2026-12-04",
+      "source": "Dec 4 Operator Directive & Approved Plan Component 5",
+      "notes": "Reconciled 575/575 rows across all 9 tabs (247 Batch 1+2 contacted, 328 Batch 3 staged, 23+1=24 human-engaged companies, 8 auto-ticket/OOO companies, 180 AI Labs deep-dive, and all 16 follow-up exceptions) into docs/AI_DATA_BUYERS_SHEET_STATUS_REPORT.md.",
+      "evidence_links": [
+        "docs/AI_DATA_BUYERS_SHEET_STATUS_REPORT.md",
+        "https://docs.google.com/spreadsheets/d/1EENsjaT5utXOFve55FN4_eNIa3vLGRIj2jrOzD9BH7U/edit"
+      ],
+      "created_at": "2026-12-04T09:20:00Z",
+      "updated_at": "2026-12-04T09:48:23Z"
+    },
+    {
+      "id": "TASK-006",
+      "title": "Attend Pewter Data Call with Troy Aitken (Lawrence Nwajei 7:00 PM Slot Canceled)",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Meetings & Calls",
+      "owner": "operator",
+      "priority": "P0",
+      "status": "done",
+      "due": "2026-12-04 18:00 PKT",
+      "source": "Calendly Booking & Gmail 1a23eb074fe88370",
+      "notes": "Completed Dec 4 call with Troy Aitken (22m 17s, Troy-PewterData-Meeting.mp4). Shehriyar signed Pewter Mutual NDA live on call; created Meeting Minutes (.md + .docx) and linted post-call email draft.",
+      "evidence_links": [
+        "https://meet.google.com/ytc-oyqe-yed",
+        "docs/Pewter_Data_Troy_Aitken_Meeting_Minutes_2026-12-04.md",
+        "docs/Pewter_Data_Troy_Aitken_Meeting_Minutes_2026-12-04.docx"
+      ],
+      "created_at": "2026-12-04T09:20:00Z",
+      "updated_at": "2026-12-04T13:52:42Z"
+    },
+    {
+      "id": "TASK-007",
+      "title": "Attend Handshake AI Call with Jackson Meier",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Meetings & Calls",
+      "owner": "operator",
+      "priority": "P1",
+      "status": "todo",
+      "due": "2026-12-07 20:00 PKT",
+      "source": "Calendly Booking (widad@ring-assist.net)",
+      "notes": "Monday Dec 7, 2026 at 8:00 PM PKT with Jackson Meier (Handshake AI) on FRAG Games multi-repo Unity & SWE licensing.",
+      "evidence_links": [
+        "registries/calendly-and-links.md"
+      ],
+      "created_at": "2026-12-04T09:20:00Z",
+      "updated_at": "2026-12-04T09:24:00Z"
+    },
+    {
+      "id": "TASK-008",
+      "title": "Accept Neudata Scout Provider Invite & List FRAG Games + RingAssist Medical Datasets",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Buyer Replies & NDAs",
+      "owner": "operator",
+      "priority": "P1",
+      "status": "todo",
+      "due": "2026-12-06",
+      "source": "Gmail 1a23c571a7b68d13 (Madeline McGovern -> ubaidullah@ring-assist.net)",
+      "notes": "Click the personal Neudata Scout Provider registration invite sent by Madeline McGovern to ubaidullah@ring-assist.net (1a23c571a7b68d13) and create listings for FRAG Games code/3D + Medical Imaging.",
+      "evidence_links": [
+        "https://mail.google.com/mail/u/0/#inbox/1a23c571a7b68d13"
+      ],
+      "created_at": "2026-12-04T09:20:00Z",
+      "updated_at": "2026-12-04T09:24:00Z"
+    },
+    {
+      "id": "TASK-009",
+      "title": "Complete Datarade Seller Portal & Rightmark Marketplace Registrations",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Buyer Replies & NDAs",
+      "owner": "operator",
+      "priority": "P2",
+      "status": "todo",
+      "due": "2026-12-07",
+      "source": "Dec 1 Call & Buyer Replies (Datarade / Rightmark)",
+      "notes": "Complete self-serve vendor onboarding on https://app.datarade.ai/users/sign_up and https://app.rightmark.ai/register.",
+      "evidence_links": [
+        "https://app.datarade.ai/users/sign_up",
+        "https://app.rightmark.ai/register"
+      ],
+      "created_at": "2026-12-04T09:20:00Z",
+      "updated_at": "2026-12-04T09:24:00Z"
+    },
+    {
+      "id": "TASK-010",
+      "title": "Provision Dedicated Mailbox (e.g., partnerships@ring-assist.net) & Launch Batch 3 Buyers (328) + Supply Outreach (435)",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Deliverability & Apollo",
+      "owner": "operator",
+      "priority": "P1",
+      "status": "todo",
+      "due": "2026-12-08",
+      "source": "Dec 1 Call & Batch 3 / Supply Lead Preparation",
+      "notes": "328 verified Batch 3 AI Data Buyers (tabs AI Labs 3, Foundries 3, Data Aggregators 3) and 435 verified Supply-Side leads (Game Studios, SaaS, Medical, Legal) are staged and copy-linted; launch once dedicated mailbox is provisioned/warmed so widad@ring-assist.net stays within daily send caps.",
+      "evidence_links": [
+        "data/ai_data_buyers/batch3_outreach_sequence.md",
+        "data/supply_leads/supply_outreach_sequences.md"
+      ],
+      "created_at": "2026-12-04T09:20:00Z",
+      "updated_at": "2026-12-04T09:24:00Z"
+    },
+    {
+      "id": "TASK-011",
+      "title": "Configure 301 Redirect from https://ring-assist.net to https://ringassist.io at Domain Registrar / Cloudflare",
+      "engine": "Shared Ops & Infrastructure",
+      "category": "Deliverability & Apollo",
+      "owner": "operator",
+      "priority": "P2",
+      "status": "todo",
+      "due": "2026-12-07",
+      "source": "Deliverability Audit",
+      "notes": "Ensure prospects who paste sender domain ring-assist.net into a browser land cleanly on https://ringassist.io/ via HTTPS 301 redirect without touching MX/SPF/DKIM/DMARC.",
+      "evidence_links": [
+        "registries/mailboxes.md"
+      ],
+      "created_at": "2026-12-04T09:20:00Z",
+      "updated_at": "2026-12-04T09:24:00Z"
+    },
+    {
+      "id": "TASK-012",
+      "title": "8 Pending Buyer NDAs Awaiting Legal / Director Review & Countersignature (DO NOT SIGN BY AGENT)",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Buyer Replies & NDAs",
+      "owner": "shehriyar",
+      "priority": "P1",
+      "status": "parked_signoff",
+      "due": null,
+      "source": "Dec 2-4 Buyer Threads (widad@ring-assist.net & shehriyar@frag-games.com)",
+      "notes": "9 NDAs total: 2 SIGNED (Turing Ironclad + Pewter Data eSignatures signed live Dec 4) + 7 PENDING signoff: (1) Wirestock DocuSign, (2) Toloka Juro https://app.juro.com/tqcd8sTwiy, (3) Deepen AI NDA, (4) Created by Humans DocuSign, (5) Versos AI VersosMutualNDA.docx, (6) SourceX SourceX_Partnerships_NDA_Signed_2026.pdf, (7) Shaip Healthly Vendor MNDA.",
+      "evidence_links": [
+        "docs/AI_DATA_BUYERS_REPLIES.md",
+        "docs/Shaip_Healthly_Vendor_MNDA_2026.docx",
+        "docs/Versos_AI_Mutual_NDA_2026.docx",
+        "docs/SourceX_Partnerships_NDA_Signed_2026.pdf"
+      ],
+      "created_at": "2026-12-04T09:20:00Z",
+      "updated_at": "2026-12-04T13:52:43Z"
+    },
+    {
+      "id": "TASK-013",
+      "title": "SourceX Reverse AI Lab Exclusion List Decision (Post-NDA)",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Buyer Replies & NDAs",
+      "owner": "shehriyar",
+      "priority": "P2",
+      "status": "parked_signoff",
+      "due": null,
+      "source": "Gmail 1a2388316fd90cdb (Noah Loul, SourceX)",
+      "notes": "Noah Loul sent SourceX signed NDA and offered to work against our exclusion list of already-pitched AI Labs once countersigned.",
+      "evidence_links": [
+        "docs/SourceX_Partnerships_NDA_Signed_2026.pdf"
+      ],
+      "created_at": "2026-12-04T09:20:00Z",
+      "updated_at": "2026-12-04T09:24:00Z"
+    },
+    {
+      "id": "TASK-014",
+      "title": "Activate Aesthetic & Dermatology Clinics Sequence (6b11060dd5f6ba001c69e382 — 383 Verified Contacts)",
+      "engine": "Engine A — RingAssist",
+      "category": "Deliverability & Apollo",
+      "owner": "operator",
+      "priority": "P0",
+      "status": "done",
+      "due": "2026-12-04",
+      "source": "Dec 4 Operator Confirmation",
+      "notes": "Completed by operator on Dec 4, 2026; verified live via Apollo API (active: true, 383 verified contacts across AU, CA, UK, MENA, US).",
+      "evidence_links": [
+        "registries/apollo-sequences.md"
+      ],
+      "created_at": "2026-12-03T05:05:00Z",
+      "updated_at": "2026-12-04T09:20:00Z"
+    },
+    {
+      "id": "TASK-015",
+      "title": "Write DKIM / DMARC / Deliverability, Warmup & Apollo Plan",
+      "engine": "Shared Ops & Infrastructure",
+      "category": "Deliverability & Apollo",
+      "owner": "operator",
+      "priority": "P1",
+      "status": "done",
+      "due": "2026-12-04",
+      "source": "Dec 4 Operator Confirmation",
+      "notes": "Confirmed completed by operator on Dec 4, 2026. Live SPF, Google 2048-bit DKIM, and DMARC p=quarantine are active on ring-assist.net.",
+      "evidence_links": [
+        "registries/mailboxes.md"
+      ],
+      "created_at": "2026-12-01T19:20:00Z",
+      "updated_at": "2026-12-04T09:20:00Z"
+    },
+    {
+      "id": "TASK-016",
+      "title": "Write Formal Meeting Minutes (Created by Humans Dec 2 & Neudata Dec 3)",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Meetings & Calls",
+      "owner": "operator",
+      "priority": "P1",
+      "status": "done",
+      "due": "2026-12-04",
+      "source": "Dec 4 Operator Confirmation",
+      "notes": "Confirmed completed directly by operator on Dec 4, 2026. Never re-ask.",
+      "evidence_links": [],
+      "created_at": "2026-12-03T18:00:00Z",
+      "updated_at": "2026-12-04T09:20:00Z"
+    },
+    {
+      "id": "TASK-017",
+      "title": "Confirm WhatsApp Bot OTP Whitelisting with Hasnain",
+      "engine": "Engine A — RingAssist",
+      "category": "Supply & Partnerships",
+      "owner": "operator",
+      "priority": "P1",
+      "status": "done",
+      "due": "2026-12-04",
+      "source": "Dec 4 Operator Confirmation",
+      "notes": "Operator confirmed on Dec 4, 2026 that number is already whitelisted with Hasnain for WhatsApp Bot testing/demos.",
+      "evidence_links": [],
+      "created_at": "2026-12-01T19:20:00Z",
+      "updated_at": "2026-12-04T09:20:00Z"
+    },
+    {
+      "id": "TASK-018",
+      "title": "RingAssist <-> FRAG Games Written Back-to-Back Commission / Partnership Agreement",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Supply & Partnerships",
+      "owner": "operator",
+      "priority": "P2",
+      "status": "done",
+      "due": "2026-12-04",
+      "source": "Dec 4 Operator Directive",
+      "notes": "Marked complete / handled outside agent pipeline per explicit Dec 4 operator instruction.",
+      "evidence_links": [],
+      "created_at": "2026-12-01T19:20:00Z",
+      "updated_at": "2026-12-04T09:20:00Z"
+    },
+    {
+      "id": "TASK-019",
+      "title": "Supply & Technical Follow-Ups with FRAG / Jinnbyte / Hider Studios (Sheets, Dev Chat Exports, Video Links & Unity Deduplication)",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Supply & Partnerships",
+      "owner": "operator",
+      "priority": "P2",
+      "status": "done",
+      "due": "2026-12-04",
+      "source": "Dec 4 Operator Directive",
+      "notes": "Marked complete / handled outside agent pipeline per explicit Dec 4 operator instruction.",
+      "evidence_links": [],
+      "created_at": "2026-12-01T19:20:00Z",
+      "updated_at": "2026-12-04T09:20:00Z"
+    },
+    {
+      "id": "TASK-020",
+      "title": "Send All 24 Approved 1-to-1 AI Data Buyer Replies + Post-Call Follow-Ups (Neudata, Created by Humans, Label Your Data, Deepen AI)",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Buyer Replies & NDAs",
+      "owner": "agent",
+      "priority": "P0",
+      "status": "done",
+      "due": "2026-12-04",
+      "source": "Dec 2-4 Outreach Execution",
+      "notes": "All 24 initial buyer follow-ups + Jinnbyte reference docs + Dec 3-4 follow-ups sent from widad@ring-assist.net CC'ing shehriyar@frag-games.com and ubaidullah@ring-assist.net.",
+      "evidence_links": [
+        "data/ai_data_buyers/dec2_24_buyer_replies_sent_log.json",
+        "memory/OUTREACH_LEDGER.md"
+      ],
+      "created_at": "2026-12-02T16:00:00Z",
+      "updated_at": "2026-12-04T08:30:00Z"
+    },
+    {
+      "id": "TASK-021",
+      "title": "Send Step 3 Plain-Text Stat Touch (100k+ Medical Images, 0 Links) to 180 Batch 1 & Batch 2 Non-Responders",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Deliverability & Apollo",
+      "owner": "agent",
+      "priority": "P0",
+      "status": "done",
+      "due": "2026-12-03",
+      "source": "Dec 1 Call [01:02:00] & Dec 3 Execution",
+      "notes": "180/180 non-responders across Batch 1 & Batch 2 sent plain-text Step 3 follow-up with 0 bounces; triggered new replies from Versos AI (NDA sent) and Scale AI.",
+      "evidence_links": [
+        "data/ai_data_buyers/step3_stat_followup_sent_log.json"
+      ],
+      "created_at": "2026-12-03T06:00:00Z",
+      "updated_at": "2026-12-03T08:00:00Z"
+    },
+    {
+      "id": "TASK-022",
+      "title": "Upgrade All RingAssist Apollo Sequences (Hotels, Restaurant, Dental, Aesthetic) to 6 Humanized & Bible-Linted Steps",
+      "engine": "Engine A — RingAssist",
+      "category": "Deliverability & Apollo",
+      "owner": "agent",
+      "priority": "P0",
+      "status": "done",
+      "due": "2026-12-03",
+      "source": "Dec 2-3 Sequence Audit & Upgrade",
+      "notes": "All 4 Apollo sequences upgraded to 6 auto-email steps passing humanizer_and_bible_linter.py with 0 hard errors and 291 risky catch-all/gateway contacts stopped.",
+      "evidence_links": [
+        "registries/apollo-sequences.md",
+        "pipelines/copy_engine/humanizer_and_bible_linter.py"
+      ],
+      "created_at": "2026-12-02T15:00:00Z",
+      "updated_at": "2026-12-03T05:30:00Z"
+    },
+    {
+      "id": "TASK-023",
+      "title": "Draft & Stage Reply to Mineers Smile Center (info@mineersmilecenter.com)",
+      "engine": "Engine A — RingAssist",
+      "category": "Deliverability & Apollo",
+      "owner": "operator",
+      "priority": "P3",
+      "status": "dropped",
+      "due": null,
+      "source": "Dec 4 Operator Exclusion Directive (ADR-008)",
+      "notes": "PERMANENTLY DROPPED: Operator explicitly instructed 'remove the Draft & Stage Reply to Mineers Smile Center completely we are not engaging with them.' Never draft, send, or re-suggest.",
+      "evidence_links": [
+        "memory/DECISIONS.md"
+      ],
+      "created_at": "2026-12-04T09:15:00Z",
+      "updated_at": "2026-12-04T09:20:00Z"
+    },
+    {
+      "id": "TASK-024",
+      "title": "Build 8-Slide Medical Imaging & Legal Sample Dataset Manifest Deck",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Supply & Partnerships",
+      "owner": "operator",
+      "priority": "P3",
+      "status": "dropped",
+      "due": null,
+      "source": "Dec 4 Operator Exclusion Directive (ADR-008)",
+      "notes": "PERMANENTLY DROPPED: Operator confirmed this action item on the call belonged to someone else, not our team. Never build or re-suggest.",
+      "evidence_links": [
+        "memory/DECISIONS.md"
+      ],
+      "created_at": "2026-12-04T09:15:00Z",
+      "updated_at": "2026-12-04T09:20:00Z"
+    },
+    {
+      "id": "TASK-025",
+      "title": "Turn OFF TrulyInbox Synthetic Warmup on widad@ring-assist.net & ubaidullah@ring-assist.net",
+      "engine": "Shared Ops & Infrastructure",
+      "category": "Deliverability & Apollo",
+      "owner": "operator",
+      "priority": "P3",
+      "status": "dropped",
+      "due": null,
+      "source": "Dec 4 Operator Exclusion Directive (ADR-008)",
+      "notes": "PERMANENTLY DROPPED: Operator explicitly instructed to keep TrulyInbox warmup ON and has already configured Gmail filters to archive warmup messages out of the inbox. Never suggest turning warmup off.",
+      "evidence_links": [
+        "memory/DECISIONS.md"
+      ],
+      "created_at": "2026-12-04T09:15:00Z",
+      "updated_at": "2026-12-04T09:20:00Z"
+    },
+    {
+      "id": "TASK-026",
+      "title": "Approve & Send Post-Call Meeting Minutes + Deck to Troy Aitken (Pewter Data) & Execute DEA for Wave 1 Samples",
+      "engine": "Engine B — AI Data Licensing",
+      "category": "Buyer Replies & NDAs",
+      "owner": "operator",
+      "priority": "P0",
+      "status": "parked_signoff",
+      "due": "2026-12-04",
+      "source": "Dec 4 Call (Troy-PewterData-Meeting.mp4)",
+      "notes": "Post-call reply + Pewter_Data_Troy_Aitken_Meeting_Minutes_2026-12-04.docx + FRAG Slide Deck SENT on thread 1a24154c896197a7 (Sent ID: 1a241bfef1a2c0d8). Remaining: Shehriyar signs DEA in eSignatures (listing Turing under Excluded Buyers), then upload Sample 1 once Troy sends the private Dropbox link.",
+      "evidence_links": [
+        "docs/Pewter_Data_Troy_Aitken_Meeting_Minutes_2026-12-04.md",
+        "docs/Pewter_Data_Troy_Aitken_Meeting_Minutes_2026-12-04.docx",
+        "docs/Pewter_Data_Evaluation_Agreement_v5.pdf",
+        "docs/Pewter_Game_Sample_Creation_Prompt.pdf",
+        "https://mail.google.com/mail/u/0/#all/1a241bfef1a2c0d8"
+      ],
+      "created_at": "2026-12-04T13:52:44Z",
+      "updated_at": "2026-12-04T15:52:29Z"
+    }
+  ]
+}

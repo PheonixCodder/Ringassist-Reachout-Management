@@ -1,0 +1,436 @@
+Vertical,Company Name,Country,First Name,Last Name,Title,Email,Domain,Linkedin Url,Website,Gateway,Verification Method,safe_to_send
+Games & 3D Studios,Chaos Theory Games,Australia,Nico,King,Co-Founder & Creative Director,hello@chaostheorygames.com,chaostheorygames.com,https://www.linkedin.com/in/nicoking,https://chaostheorygames.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Mighty Kingdom,Australia,Philip,Mayes,Founder,hello@mightykingdom.com,mightykingdom.com,,https://mightykingdom.com,custom_smtp,live_website_attested,True
+Games & 3D Studios,Studio Drydock,Australia,Amanda,Schofield,Co-Founder & Managing Director,info@studiodrydock.com,studiodrydock.com,,https://studiodrydock.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Alpha Channel,Canada,Dalton,Soloway,Studio Head,info@alphachannelgames.com,alphachannelgames.com,,https://alphachannelgames.com,m365,live_website_attested,True
+Games & 3D Studios,crea-ture Studios,Canada,Marc-Andre,Houde,Co-Founder & Creative Director,info@crea-turestudios.com,crea-turestudios.com,,https://crea-turestudios.com,m365,live_website_attested,True
+Games & 3D Studios,Drinkbox Studios,Canada,Graham,Smith,Co-Founder,contact@drinkboxstudios.com,drinkboxstudios.com,,https://drinkboxstudios.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Endnight Games,Canada,Ben,Falcone,Co-Founder & CEO,info@endnightgames.com,endnightgames.com,,https://endnightgames.com,m365,live_website_attested,True
+Games & 3D Studios,Hatchery Games,Canada,Jonathan,Rancourt,Co-Founder & Creative Director,jonathan.rancourt@hatcherygames.com,hatcherygames.com,,https://hatcherygames.com,m365,m365_verified_exists,True
+Games & 3D Studios,Koolhaus Games,Canada,Bret,Pool,Co-Founder & Managing Director,info@koolhausgames.com,koolhausgames.com,,https://koolhausgames.com,m365,live_website_attested,True
+Games & 3D Studios,Laughing Dragon Studios,Canada,Ryan,Sohmer,Co-Founder & CEO,sohmer@laughingdragon.studio,laughingdragon.studio,,https://laughingdragon.studio,m365,m365_verified_exists,True
+Games & 3D Studios,Piranha Games,Canada,Russ,Bullock,Co-Founder & President,general@piranhagames.com,piranhagames.com,,https://piranhagames.com,m365,live_website_attested,True
+Games & 3D Studios,Relic Entertainment,Canada,Justin,Dowdeswell,CEO,justin@relic.com,relic.com,,https://relic.com,m365,m365_verified_exists,True
+Games & 3D Studios,Roarty Digital,Canada,Dan,Roarty,Founder & Studio Art Director,info@roartydigital.com,roartydigital.com,,https://roartydigital.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Snowed In Studios,Canada,Jean-Sylvain,Sormany,Co-Founder & Studio Head,info@snowedin.ca,snowedin.ca,,https://snowedin.ca,google_workspace,live_website_attested,True
+Games & 3D Studios,Squido Studio,Canada,David,Chartrand,Co-Founder & CEO,info@squidostudio.com,squidostudio.com,,https://www.squidostudio.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Triple Boris,Canada,Alexandre,St-Casimir,Co-Founder,info@tripleboris.com,tripleboris.com,,https://tripleboris.com,m365,live_website_attested,True
+Games & 3D Studios,Yellow Brick Games,Canada,Mike,Laidlaw,Co-Founder & Chief Creative Officer,mike@yellowbrickgames.ca,yellowbrickgames.ca,,https://yellowbrickgames.ca,m365,m365_verified_exists,True
+Games & 3D Studios,Ashborne Games,Czechia,Petr,Kolar,Studio Head,info@ashbornegames.com,ashbornegames.com,,https://ashbornegames.com,m365,live_website_attested,True
+Games & 3D Studios,Flying Rat Studio,Czechia,Martin,Pernica,Founder & CEO,martin.pernica@flying-rat.studio,flying-rat.studio,,https://www.flying-rat.studio,m365,live_website_attested,True
+Games & 3D Studios,INGAME STUDIOS,Czechia,Jarek,Kolar,Founder & CEO,info@ingamestudios.com,ingamestudios.com,,https://ingamestudios.com,m365,live_website_attested,True
+Games & 3D Studios,Keen Software House,Czechia,Marek,Rosa,Founder & CEO,info@keenswh.com,keenswh.com,,https://keenswh.com,google_workspace,live_website_attested,True
+Games & 3D Studios,MADFINGER Games,Czechia,Marek,Rabas,Co-Founder & CEO,contact@madfingergames.com,madfingergames.com,,https://madfingergames.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Warhorse Studios,Czechia,Martin,Klima,Co-Founder & Executive Producer,info@warhorsestudios.cz,warhorsestudios.cz,,https://warhorsestudios.cz,m365,live_website_attested,True
+Games & 3D Studios,BetaDwarf,Denmark,Steffen,Kabbelgaard,Founder & CEO,steffen@betadwarf.com,betadwarf.com,,https://betadwarf.com,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,Light Brick Studio,Denmark,Karsten,Lund,Co-Founder & Studio Head,info@lightbrick.com,lightbrick.com,,https://lightbrick.com,google_workspace,live_website_attested,True
+Games & 3D Studios,MOOD Visuals,Denmark,Rasmus,Berggreen,Co-Founder & Creative Director,contact@moodvisuals.com,moodvisuals.com,,https://moodvisuals.com,m365,live_website_attested,True
+Games & 3D Studios,Colossal Order,Finland,Mariina,Hallikainen,Co-Founder & CEO,company@colossalorder.fi,colossalorder.fi,,https://colossalorder.fi,custom_smtp,live_website_attested,True
+Games & 3D Studios,Critical Force,Finland,Sami,Tolonen,CEO,info@criticalforce.fi,criticalforce.fi,,https://criticalforce.fi,google_workspace,live_website_attested,True
+Games & 3D Studios,Dreamloop Games,Finland,Joni,Lappalainen,Co-Founder & CEO,joni@dreamloop.net,dreamloop.net,https://www.linkedin.com/in/joni-lappalainen-79100589,https://dreamloop.net,google_workspace,live_website_attested,True
+Games & 3D Studios,Fingersoft,Finland,Teemu,Narhi,CEO,teemu.narhi@fingersoft.com,fingersoft.com,,https://fingersoft.com,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,Frozenbyte,Finland,Lauri,Hyvarinen,Co-Founder & CEO,business@frozenbyte.com,frozenbyte.com,,https://frozenbyte.com,custom_smtp,live_website_attested,True
+Games & 3D Studios,Kitka Games,Finland,Olli,Lahtinen,CEO,business@kitkagames.com,kitkagames.com,,https://kitkagames.com,m365,live_website_attested,True
+Games & 3D Studios,Nitro Games,Finland,Jussi,Tahtinen,Co-Founder & CEO,jussi.tahtinen@nitrogames.com,nitrogames.com,https://www.linkedin.com/in/jussitahtinen,https://nitrogames.com,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,Redhill Games,Finland,Matias,Myllyrinne,Co-Founder & CEO,info@redhillgames.com,redhillgames.com,,https://redhillgames.com,m365,live_website_attested,True
+Games & 3D Studios,Bulwark Studios,France,Emmanuel,Monnereau,Co-Founder & Creative Director,contact@bulwarkstudios.com,bulwarkstudios.com,,https://bulwarkstudios.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Shiro Games,France,Nicolas,Cannasse,Co-Founder & CEO,contact@shirogames.com,shirogames.com,,https://shirogames.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Tindalos Interactive,France,Romain,Clavier,Founder & CEO,contact@tindalos-interactive.com,tindalos-interactive.com,,https://tindalos-interactive.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Aesir Interactive,Germany,Wolfgang,Emmer,CEO,biz@aesir-interactive.com,aesir-interactive.com,,https://aesir-interactive.com,m365,live_website_attested,True
+Games & 3D Studios,Daedalic Entertainment,Germany,Carsten,Fichtelmann,Founder & CEO,info@daedalic.com,daedalic.com,,https://daedalic.com,m365,live_website_attested,True
+Games & 3D Studios,metricminds,Germany,Philip,Weiss,Founder & Managing Director,info@metricminds.com,metricminds.com,,https://metricminds.com,m365,live_website_attested,True
+Games & 3D Studios,ROCKFISH Games,Germany,Michael,Schade,Co-Founder & CEO,contact@rockfishgames.com,rockfishgames.com,,https://rockfishgames.com,m365,live_website_attested,True
+Games & 3D Studios,IJsfontein,Netherlands,Jan,Willem Huisman,Co-Founder & Creative Director,info@ijsfontein.nl,ijsfontein.nl,,https://ijsfontein.nl,m365,live_website_attested,True
+Games & 3D Studios,Tiledmedia,Netherlands,Rob,Koenen,Co-Founder & CEO,hi@tiledmedia.com,tiledmedia.com,,https://tiledmedia.com,m365,live_website_attested,True
+Games & 3D Studios,Dinosaur Polo Club,New Zealand,Amie,Wolken,CEO,amie@dinopoloclub.com,dinopoloclub.com,,https://dinopoloclub.com,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,Floating Rock Studio,New Zealand,Lukas,Niklaus,Co-Founder & CEO,hello@floating-rock.com,floating-rock.com,,https://floating-rock.com,m365,live_website_attested,True
+Games & 3D Studios,PikPok,New Zealand,Mario,Wynands,Co-Founder & CEO,mario@pikpok.com,pikpok.com,,https://pikpok.com,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,RocketWerkz,New Zealand,Dean,Hall,Founder & CEO,dean.hall@rocketwerkz.com,rocketwerkz.com,,https://rocketwerkz.com,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,Caramel Tech Studios,Pakistan,Saad,Zaeem,Co-Founder & CEO,hi@carameltechstudios.com,carameltechstudios.com,,https://carameltechstudios.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Game District,Pakistan,Saad,Hameed,Co-Founder & CEO,hello@gamedistrict.co,gamedistrict.co,,https://gamedistrict.co,google_workspace,live_website_attested,True
+Games & 3D Studios,GenITeam Solutions,Pakistan,yasir,awan,Co-Founder,hello@geniteam.com,geniteam.com,,https://geniteam.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Mindstorm Studios,Pakistan,Babar,Ahmed,Founder & CEO,hello@mindstormstudios.com,mindstormstudios.com,,https://mindstormstudios.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Mobaso,Pakistan,Mohsin,Waheed,Founder & CEO,mohsin@mobaso.app,mobaso.app,,https://mobaso.app,google_workspace,live_website_attested,True
+Games & 3D Studios,RipeSeed,Pakistan,Hashir,Baig,Founder & CEO,hashir@ripeseed.io,ripeseed.io,,https://ripeseed.io,google_workspace,live_website_attested,True
+Games & 3D Studios,WeRPlay,Pakistan,Mohsin,Ali,Co-Founder & CEO,connect@werplay.com,werplay.com,,https://werplay.com,google_workspace,live_website_attested,True
+Games & 3D Studios,11 bit studios,Poland,Przemyslaw,Marszal,CEO,przemyslaw.marszal@11bitstudios.com,11bitstudios.com,,https://11bitstudios.com,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,Anshar Studios,Poland,Lukasz,Hacura,Founder & CEO,office@ansharstudios.com,ansharstudios.com,,https://ansharstudios.com,m365,live_website_attested,True
+Games & 3D Studios,Artifex Mundi,Poland,Przemyslaw,Blaszczyk,CEO,przemyslaw.blaszczyk@artifexmundi.com,artifexmundi.com,,https://artifexmundi.com,m365,m365_verified_exists,True
+Games & 3D Studios,Artifex Mundi,Poland,Tomasz,Grudzinski,Founder,tomasz.grudzinski@artifexmundi.com,artifexmundi.com,,https://artifexmundi.com,m365,m365_verified_exists,True
+Games & 3D Studios,ATM Virtual,Poland,Andrzej,Mlynarczyk,Managing Director,andrzej@atmvirtual.pl,atmvirtual.pl,,https://atmvirtual.pl,google_workspace,live_website_attested,True
+Games & 3D Studios,Byte Barrel,Poland,Ernest,Krystian,Co-Founder & CEO,contact@bytebarrel.com,bytebarrel.com,,https://bytebarrel.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Creepy Jar,Poland,Krzysztof,Kwiatek,Founder & CEO,office@creepyjar.com,creepyjar.com,,https://creepyjar.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Flying Wild Hog,Poland,Michal,Szustak,Co-Founder & CEO,contact@flyingwildhog.com,flyingwildhog.com,,https://flyingwildhog.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Fool's Theory,Poland,Jakub,Rokosz,Co-Founder & CEO,jakub.rokosz@foolstheory.com,foolstheory.com,,https://foolstheory.com,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,Hypnotic Ants,Poland,Marek,Kalinowski,Founder & CEO,hello@hypnoticants.com,hypnoticants.com,,https://hypnoticants.com,m365,live_website_attested,True
+Games & 3D Studios,People Can Fly,Poland,Sebastian,Wojciechowski,CEO,office@peoplecanfly.com,peoplecanfly.com,,https://peoplecanfly.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Rabbit Games,Poland,Sergey,Dovgan,Co-Founder & CEO,sergey.dovgan@rabbitgames.com,rabbitgames.com,,https://rabbitgames.com,m365,m365_verified_exists,True
+Games & 3D Studios,Tate Multimedia,Poland,Paul,Leskowicz,VP & Studio Lead,contact@tatemultimedia.com,tatemultimedia.com,,https://tatemultimedia.com,m365,live_website_attested,True
+Games & 3D Studios,Ten Square Games,Poland,Andrzej,Ilczuk,CEO,contact@tensquaregames.com,tensquaregames.com,,https://tensquaregames.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Teyon,Poland,Michal,Tatka,Co-Founder & CEO,office@teyon.com,teyon.com,,https://teyon.com,m365,live_website_attested,True
+Games & 3D Studios,Ulysses Graphics,Poland,Anatoliy,Chechel,Founder & CEO,info@ulysses-graphics.com,ulysses-graphics.com,,https://ulysses-graphics.com,custom_smtp,live_website_attested,True
+Games & 3D Studios,Vivid Games,Poland,Piotr,Gamracy,CEO,office@vividgames.com,vividgames.com,https://www.linkedin.com/in/piotr-gamracy-1189512,https://vividgames.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Ovilex Soft,Romania,Ovidiu,Stoica,Founder & CEO,contact@ovilex.com,ovilex.com,,https://ovilex.com,m365,live_website_attested,True
+Games & 3D Studios,Sand Sailor Studio,Romania,Cristian,Diaconescu,Co-Founder & Creative Director,office@sandsailorstudio.com,sandsailorstudio.com,,https://sandsailorstudio.com,custom_smtp,live_website_attested,True
+Games & 3D Studios,StaticVFX Studio,Romania,Alin,Dumitru,Co-Founder,alin@staticvfx.com,staticvfx.com,https://www.linkedin.com/in/alexandru-alin-dumitru-18276a33,https://staticvfx.com,m365,live_website_attested,True
+Games & 3D Studios,StaticVFX Studio,Romania,Liviu,Dinu,Co-Founder,liviu@staticvfx.com,staticvfx.com,https://www.linkedin.com/in/liviugabrieldinu,https://staticvfx.com,m365,live_website_attested,True
+Games & 3D Studios,Those Awesome Guys,Romania,Nicolae,Berbece,Founder & Creative Director,contact@thoseawesomeguys.com,thoseawesomeguys.com,,https://thoseawesomeguys.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Mighty Bear Games,Singapore,Simon,Davis,Co-Founder & CEO,simon@mightybeargames.com,mightybeargames.com,,https://mightybeargames.com,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,Omens Studios,Singapore,Chi Sim,Tang,Founder & CEO,business@omens-studios.com,omens-studios.com,,https://omens-studios.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Potato Play,Singapore,Vincent,Low,Co-Founder & CEO,vincent@potatoplay.com,potatoplay.com,,https://potatoplay.com,m365,m365_verified_exists,True
+Games & 3D Studios,Springloaded,Singapore,James,Barnard,Founder & CEO,james@springloadedsoftware.com,springloadedsoftware.com,,https://springloadedsoftware.com,google_workspace,live_website_attested,True
+Games & 3D Studios,The Gentlebros,Singapore,Desmond,Wong,Co-Founder & CEO,contact@thegentlebros.com,thegentlebros.com,,https://thegentlebros.com,custom_smtp,live_website_attested,True
+Games & 3D Studios,TrueWorld Studios,Singapore,Abizer,Imran,Co-Founder & CEO,hello@trueworldstudios.com,trueworldstudios.com,,https://trueworldstudios.com,m365,live_website_attested,True
+Games & 3D Studios,Fast Travel Games,Sweden,Oskar,Burman,Co-Founder & CEO,info@fasttravelgames.com,fasttravelgames.com,,https://fasttravelgames.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Goodbye Kansas Studios,Sweden,Carsten,Myhill,CEO,carsten.myhill@goodbyekansas.com,goodbyekansas.com,,https://goodbyekansas.com,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,MachineGames,Sweden,Jerk,Gustafsson,Co-Founder & Studio Director,jerk.gustafsson@machinegames.com,machinegames.com,,https://machinegames.com,m365,m365_verified_exists,True
+Games & 3D Studios,Starbreeze Studios,Sweden,Adolf,Kristjansson,CEO,info@starbreeze.com,starbreeze.com,,https://starbreeze.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Stunlock Studios,Sweden,Rickard,Frisegard,CEO,rickard.frisegard@stunlockstudios.com,stunlockstudios.com,,https://stunlockstudios.com,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,The Outsiders,Sweden,David,Goldfarb,Founder & Creative Director,contact@theoutsiders.se,theoutsiders.se,,https://theoutsiders.se,custom_smtp,live_website_attested,True
+Games & 3D Studios,Null Studio,United Arab Emirates,Nabeel,Ahmed,Founder,nabeel@nullstud.io,nullstud.io,,https://nullstud.io,custom_smtp,live_website_attested,True
+Games & 3D Studios,Tamatem Games,United Arab Emirates,Hussam,Hammo,Founder & CEO,hussam@tamatem.co,tamatem.co,,https://tamatem.co,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,Airship Interactive,United Kingdom,Joe,Harford,Founder & CEO,bd@goairship.uk,goairship.uk,https://www.linkedin.com/in/joeharford,https://goairship.uk,m365,live_website_attested,True
+Games & 3D Studios,Amuzo Games,United Kingdom,Mike,Hawkyard,Co-Founder & Managing Director,studio@amuzo.com,amuzo.com,,https://amuzo.com,m365,live_website_attested,True
+Games & 3D Studios,Atomhawk,United Kingdom,Tim,Watson,Managing Director,info@atomhawk.com,atomhawk.com,,https://atomhawk.com,m365,live_website_attested,True
+Games & 3D Studios,Auroch Digital,United Kingdom,Nina,Adams,Studio Director,info@aurochdigital.com,aurochdigital.com,,https://aurochdigital.com,m365,live_website_attested,True
+Games & 3D Studios,Dovetail Games,United Kingdom,Gemma,Brown,Co-CEO,enquiries@dovetailgames.com,dovetailgames.com,,https://dovetailgames.com,m365,live_website_attested,True
+Games & 3D Studios,Flix Interactive,United Kingdom,John,Tearle,Co-Founder & CEO,john@flixinteractive.com,flixinteractive.com,,https://flixinteractive.com,m365,m365_verified_exists,True
+Games & 3D Studios,Great Ape Games,United Kingdom,Nicholas,Gregory,Co-Founder & Director,biz@greatapegames.com,greatapegames.com,,https://greatapegames.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Rev Rooms,United Kingdom,Gwen,Raymond,Co-Founder & Technical Director,info@revrooms.co.uk,revrooms.co.uk,,https://revrooms.co.uk,m365,live_website_attested,True
+Games & 3D Studios,Steel City Interactive,United Kingdom,Ash,Habib,Founder & CEO,ash.habib@steelcityinteractive.co.uk,steelcityinteractive.co.uk,,https://steelcityinteractive.co.uk,m365,m365_verified_exists,True
+Games & 3D Studios,BulletFarm,United States,David,Vonderhaar,Studio Head & President,david@bulletfarm.com,bulletfarm.com,,https://bulletfarm.com,m365,m365_verified_exists,True
+Games & 3D Studios,Eleventh Hour Games,United States,Judd,Cobler,Founder & CEO,business@eleventhhour.games,eleventhhour.games,https://www.linkedin.com/in/judd-cobler,https://eleventhhour.games,custom_smtp,live_website_attested,True
+Games & 3D Studios,Free Range Games,United States,Chris,Scholz,Co-Founder & CEO,chris.scholz@freerangegames.com,freerangegames.com,https://www.linkedin.com/in/chrisscholz,https://freerangegames.com,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,Giant Squid,United States,Matt,Nava,Founder & Creative Director,contact@giantsquidstudios.com,giantsquidstudios.com,,https://giantsquidstudios.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Gunfire Games,United States,David,Adams,Founder & CEO,david@gunfiregames.com,gunfiregames.com,,https://gunfiregames.com,m365,m365_verified_exists,True
+Games & 3D Studios,Schell Games,United States,Jesse,Schell,Founder & CEO,jschell@schellgames.com,schellgames.com,https://www.linkedin.com/in/jesseschell,https://schellgames.com,google_workspace,live_website_attested,True
+Games & 3D Studios,Second Dinner,United States,Hamilton,Chu,Co-Founder & CEO,hamilton@seconddinner.com,seconddinner.com,,https://seconddinner.com,google_workspace,smtp_250_non_catchall,True
+Games & 3D Studios,Singularity 6,United States,Anthony,Leung,Co-Founder & CEO,hello@singularity6.com,singularity6.com,https://www.linkedin.com/in/anthonyleung,https://singularity6.com,google_workspace,live_website_attested,True
+Games & 3D Studios,That's No Moon,United States,Michael,Mumbauer,Co-Founder & CEO,mmumbauer@thatsnomoon.com,thatsnomoon.com,,https://thatsnomoon.com,m365,m365_verified_exists,True
+Games & 3D Studios,That's No Moon,United States,Taylor,Kurosaki,Co-Founder,tkurosaki@thatsnomoon.com,thatsnomoon.com,,https://thatsnomoon.com,m365,m365_verified_exists,True
+Games & 3D Studios,WhiteMoon Dreams,United States,Scott,Campbell,Co-Founder & Creative Director,scott@whitemoondreams.com,whitemoondreams.com,,https://whitemoondreams.com,m365,m365_verified_exists,True
+SaaS & Software Codebases,Appetiser Apps,Australia,Michael,MacRae,Co-Founder & CEO,michael.macrae@appetiser.com.au,appetiser.com.au,,https://appetiser.com.au,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Bilue,Australia,Cameron,Barrie,Founder & CEO,cameron.barrie@bilue.com.au,bilue.com.au,,https://bilue.com.au,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,EB Pearls,Australia,Rupak,Shakya,Co-Founder & Managing Director,info@ebpearls.com.au,ebpearls.com.au,,https://ebpearls.com.au,google_workspace,live_website_attested,True
+SaaS & Software Codebases,iotasol,Australia,Yashpal,Singla,Founder & CEO,team@iotasol.com,iotasol.com,https://www.linkedin.com/in/yashpal-singla,https://iotasol.com,m365,live_website_attested,True
+SaaS & Software Codebases,Nuclieos,Australia,Puneet,Garg,Founder & CEO,contact@nuclieos.com,nuclieos.com,,https://nuclieos.com,m365,live_website_attested,True
+SaaS & Software Codebases,Wave Digital,Australia,Mark,Harbottle,Co-Founder & Director,contact@wavedigital.com.au,wavedigital.com.au,,https://wavedigital.com.au,google_workspace,live_website_attested,True
+SaaS & Software Codebases,WorkingMouse,Australia,Eban,Escott,Founder & CEO,info@workingmouse.com.au,workingmouse.com.au,,https://workingmouse.com.au,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Aversan,Canada,Nathan,Nandhakumaran,COO,nathan@aversan.com,aversan.com,,https://aversan.com,m365,m365_verified_exists,True
+SaaS & Software Codebases,bitBakery,Canada,Wes,Worsfold,Co-Founder & CEO,wes@bitbakery.co,bitbakery.co,,https://bitbakery.co,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Cabot Technology Solutions,Canada,Venkatesh,Thyagarajan,Co-Founder & CEO,info@cabotsolutions.com,cabotsolutions.com,,https://cabotsolutions.com,m365,live_website_attested,True
+SaaS & Software Codebases,Delbridge Solutions,Canada,Leon,Kharkhourin,Founder & CEO,lkharkhourin@delbridge.solutions,delbridge.solutions,,https://delbridge.solutions,m365,m365_verified_exists,True
+SaaS & Software Codebases,MindSea,Canada,Reuben,Hall,CEO,reuben.hall@mindsea.com,mindsea.com,,https://mindsea.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Plank,Canada,Warren,Wilansky,Founder & President,warren.wilansky@plank.co,plank.co,https://www.linkedin.com/in/warrenwilansky,https://plank.co,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Rangle.io,Canada,Nick,Van Weerdenburg,Founder & CEO,info@rangle.io,rangle.io,,https://rangle.io,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Sparkrock,Canada,Andy,Tryba,CEO,connect@sparkrock.com,sparkrock.com,https://www.linkedin.com/in/andytryba,https://sparkrock.com,m365,live_website_attested,True
+SaaS & Software Codebases,Zazz,Canada,Abdallah,Haji,Founder & CEO,info@zazz.io,zazz.io,,https://zazz.io,m365,live_website_attested,True
+SaaS & Software Codebases,Zortech Solutions,Canada,Ajay,Pasala,Co-CEO,ajay@zortechsolutions.ca,zortechsolutions.ca,,https://zortechsolutions.ca,m365,m365_verified_exists,True
+SaaS & Software Codebases,cosee,Germany,Ralf,Haeger,Managing Director,kontakt@cosee.biz,cosee.biz,,https://cosee.biz,m365,live_website_attested,True
+SaaS & Software Codebases,Frisbii,Germany,Gregory,Herbert,CEO,contact@frisbii.com,frisbii.com,,https://frisbii.com,m365,live_website_attested,True
+SaaS & Software Codebases,iMedia24 GmbH,Germany,Amine,El Ayadi,Managing Director,contact@imedia24.de,imedia24.de,,https://www.imedia24.de,m365,live_website_attested,True
+SaaS & Software Codebases,INNOQ,Germany,Phillip,Ghadir,Co-Founder & Managing Director,info@innoq.com,innoq.com,,https://innoq.com,m365,live_website_attested,True
+SaaS & Software Codebases,inovex,Germany,Stephan,Mueller,Founder & Managing Director,stephan.mueller@inovex.de,inovex.de,,https://inovex.de,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,ion2s,Germany,Mark,Toschek,Managing Director,info@ion2s.com,ion2s.com,https://www.linkedin.com/in/mark-toschek-568195,https://ion2s.com,m365,live_website_attested,True
+SaaS & Software Codebases,Jambit,Germany,Thomas,Rottach,CEO,office@jambit.com,jambit.com,,https://jambit.com,m365,live_website_attested,True
+SaaS & Software Codebases,MaibornWolff,Germany,Florian,Theimer,CEO,info@maibornwolff.de,maibornwolff.de,,https://maibornwolff.de,m365,live_website_attested,True
+SaaS & Software Codebases,Mayflower GmbH,Germany,Bjorn,Schotte,Managing Director,kontakt@mayflower.de,mayflower.de,,https://mayflower.de,custom_smtp,live_website_attested,True
+SaaS & Software Codebases,neuland,Germany,Jens,Himmelreich,Managing Director,info@neuland-bfi.de,neuland-bfi.de,,https://neuland-bfi.de,custom_smtp,live_website_attested,True
+SaaS & Software Codebases,Peerigon,Germany,Stephan,Batteiger,Co-Founder & Managing Director,hello@peerigon.com,peerigon.com,,https://www.peerigon.com,m365,live_website_attested,True
+SaaS & Software Codebases,proMX,Germany,Peter,Linke,CEO,peter.linke@promx.net,promx.net,https://www.linkedin.com/in/peterlinke,https://promx.net,m365,live_website_attested,True
+SaaS & Software Codebases,TNG Technology Consulting,Germany,Henrik,Klagges,Co-Founder & Managing Partner,info@tngtech.com,tngtech.com,,https://tngtech.com,custom_smtp,live_website_attested,True
+SaaS & Software Codebases,Wandelbots,Germany,Christian,Piechnick,Co-Founder & CEO,contact@wandelbots.com,wandelbots.com,,https://wandelbots.com,m365,live_website_attested,True
+SaaS & Software Codebases,Each&Other,Ireland,Brian,Herron,Co-Founder & Director,brian.herron@eachandother.com,eachandother.com,https://www.linkedin.com/in/brian-herron-80950717,https://www.eachandother.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,fourTheorem,Ireland,Peter,Elger,Co-Founder & CEO,peter.elger@fourtheorem.com,fourtheorem.com,,https://fourtheorem.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,NearForm,Ireland,Ciaran,Cosgrave,CEO,info@nearform.com,nearform.com,,https://nearform.com,custom_smtp,live_website_attested,True
+SaaS & Software Codebases,OpenSky Data Systems,Ireland,Michael,Cronin,Co-Founder & Managing Director,info@openskydata.com,openskydata.com,,https://openskydata.com,m365,live_website_attested,True
+SaaS & Software Codebases,Spanish Point Technologies,Ireland,John,Corley,Co-Founder & CEO,info@spanishpoint.ie,spanishpoint.ie,,https://spanishpoint.ie,m365,live_website_attested,True
+SaaS & Software Codebases,Dutch Coding Company,Netherlands,Glenn,Bergmans,Founder & CEO,glenn@dutchcodingcompany.com,dutchcodingcompany.com,https://www.linkedin.com/in/glennbergmans,https://dutchcodingcompany.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Enrise,Netherlands,Hermen,Heinen,Founder & Director,hermen.heinen@enrise.com,enrise.com,,https://enrise.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Infi,Netherlands,Jeroen,van der Rijst,Co-Founder & Managing Director,jeroen@infi.nl,infi.nl,,https://infi.nl,m365,live_website_attested,True
+SaaS & Software Codebases,Label A,Netherlands,Chris,Hall,Founder,info@labela.nl,labela.nl,,https://labela.nl,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Lizard Global,Netherlands,Jeremy,Raes,Co-Founder & CEO,jeremy@lizard.global,lizard.global,,https://lizard.global,google_workspace,live_website_attested,True
+SaaS & Software Codebases,VIKTOR,Netherlands,Fryderyk,Wiatrowski,Co-Founder & CEO,contact@viktor.ai,viktor.ai,,https://viktor.ai,m365,live_website_attested,True
+SaaS & Software Codebases,10Pearls,Pakistan,Imran,Aftab,Co-Founder & CEO,info@10pearls.com,10pearls.com,,https://10pearls.com,m365,live_website_attested,True
+SaaS & Software Codebases,Arbisoft,Pakistan,Yasser,Bashir,Co-Founder & CEO,contact@arbisoft.com,arbisoft.com,https://linkedin.com/in/yasserbashir,https://arbisoft.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Cipher Developers,Pakistan,Ali,Hamza,Managing Director,info@cipherdevelopers.com,cipherdevelopers.com,,https://www.cipherdevelopers.com,m365,live_website_attested,True
+SaaS & Software Codebases,Contour Software,Pakistan,Bilal,Mahmood,Founder & Managing Director,info@contour-software.com,contour-software.com,,https://contour-software.com,proofpoint,live_website_attested,True
+SaaS & Software Codebases,Cubix,Pakistan,Salman,Lakhani,Founder & CEO,info@cubix.co,cubix.co,,https://cubix.co,google_workspace,live_website_attested,True
+SaaS & Software Codebases,CureMD,Pakistan,Bilal,Hashmat,Co-Founder & CEO,bilal.hashmat@curemd.com,curemd.com,,https://curemd.com,m365,m365_verified_exists,True
+SaaS & Software Codebases,Datum Brain,Pakistan,Fahad,Siddiqui,Founder & CEO,fahad@datumbrain.com,datumbrain.com,,https://datumbrain.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,FiveRivers Technologies,Pakistan,Shoaib,Siddiqui,CEO,shoaib.siddiqui@fiveriverstech.com,fiveriverstech.com,,https://fiveriverstech.com,m365,m365_verified_exists,True
+SaaS & Software Codebases,InvoZone,Pakistan,Furqan,Aziz,Founder & CEO,furqan@invozone.com,invozone.com,,https://invozone.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Softech Worldwide,Pakistan,Salman,Iqbal,CEO,contact@softechww.com,softechww.com,,https://softechww.com,m365,live_website_attested,True
+SaaS & Software Codebases,SpurSol,Pakistan,Farrukh,Omar,Founder & CEO,fomar@spursol.com,spursol.com,,https://spursol.com,m365,m365_verified_exists,True
+SaaS & Software Codebases,Synavos,Pakistan,Moazzam,Ali,CEO,ask@synavos.com,synavos.com,,https://synavos.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Systems Limited,Pakistan,Asif,Peer,Group CEO & Managing Director,asif.peer@systemsltd.com,systemsltd.com,,https://systemsltd.com,m365,m365_verified_exists,True
+SaaS & Software Codebases,Tkxel,Pakistan,Umair,Javed,Founder & CEO,info@tkxel.com,tkxel.com,,https://tkxel.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,VentureDive,Pakistan,Atif,Azim,Co-Founder & CEO,atif.azim@venturedive.com,venturedive.com,,https://venturedive.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Apptension,Poland,Zbigniew,Czarnecki,Co-Founder & CEO,zczarnecki@apptension.com,apptension.com,,https://apptension.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Boldare,Poland,Anna,Zarudzka,Co-Founder & Co-CEO,business@boldare.com,boldare.com,,https://boldare.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Brainhub,Poland,Leszek,Knoll,Co-Founder & CEO,leszek@brainhub.eu,brainhub.eu,https://www.linkedin.com/in/leszekknoll,https://brainhub.eu,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Callstack,Poland,Mike,Grabowski,Co-Founder & CEO,mike.grabowski@callstack.com,callstack.com,,https://www.callstack.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Espeo Software,Poland,Przemyslaw,Koper,CEO,hi@espeo.eu,espeo.eu,,https://espeo.eu,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Gecko Dynamics,Poland,Alex,Tarasiuk,Founder & CEO,alex.tarasiuk@geckodynamics.com,geckodynamics.com,,https://geckodynamics.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Miquido,Poland,Piotr,Dzwonnik,CEO,piotr.dzwonnik@miquido.com,miquido.com,,https://miquido.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Monterail,Poland,Szymon,Boniecki,Co-Founder & Co-CEO,szymon.boniecki@monterail.com,monterail.com,https://www.linkedin.com/in/szymonboniecki,https://monterail.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Netguru,Poland,Robert,Scholz,CEO,hello@netguru.com,netguru.com,,https://netguru.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,PLVision,Poland,Olena,Kozlova,Founder & CEO,contact@plvision.eu,plvision.eu,,https://plvision.eu,m365,live_website_attested,True
+SaaS & Software Codebases,Pragmatic Coders,Poland,Wiktor,Zolnowski,Founder & CEO,contact@pragmaticcoders.com,pragmaticcoders.com,,https://pragmaticcoders.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Selleo,Poland,Dawid,Poslinski,CEO,hello@selleo.com,selleo.com,,https://selleo.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,SoftwareMill,Poland,Tomasz,Szymanski,CEO,tomasz.szymanski@softwaremill.com,softwaremill.com,,https://softwaremill.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,STX Next,Poland,Yuriy,Adamchuk,CEO,business@stxnext.com,stxnext.com,,https://stxnext.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,The Software House,Poland,Marek,Gajda,Co-Founder & COO,marek.gajda@tsh.io,tsh.io,,https://tsh.io,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Branex,United Arab Emirates,Raheel,Jawed,Founder & CEO,info@branex.ae,branex.ae,,https://branex.ae,custom_smtp,live_website_attested,True
+SaaS & Software Codebases,Element 8,United Arab Emirates,Shihab,VA,Co-Founder & Technical Director,info@element8.ae,element8.ae,,https://element8.ae,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Phaedra Solutions,United Arab Emirates,Abu Bakr,Shams,Co-Founder & CEO,hello@phaedrasolutions.com,phaedrasolutions.com,,https://phaedrasolutions.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,TekRevol,United Arab Emirates,Abeer,Raza,Co-Founder,abeer@tekrevol.com,tekrevol.com,https://www.linkedin.com/in/abeerraza,https://tekrevol.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,TekRevol,United Arab Emirates,Asim,Rais Siddiqui,Co-Founder & CTO,asim@tekrevol.com,tekrevol.com,https://www.linkedin.com/in/asimrsiddiqui,https://tekrevol.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Answer Digital,United Kingdom,Rich,Pugmire,CEO,enquiries@answerdigital.com,answerdigital.com,,https://answerdigital.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Appdrawn Software Development,United Kingdom,Tim,Kloss,Founder & Managing Director,hello@appdrawn.com,appdrawn.com,https://www.linkedin.com/in/tim-kloss-appdrawn-software,https://appdrawn.com,m365,live_website_attested,True
+SaaS & Software Codebases,Audacia,United Kingdom,Philip,White,Founder & Managing Director,partnerships@audacia.co.uk,audacia.co.uk,https://uk.linkedin.com/in/philipjwhite,https://audacia.co.uk,m365,live_website_attested,True
+SaaS & Software Codebases,Box UK,United Kingdom,Paul,Evans,CEO,info@boxuk.com,boxuk.com,,https://boxuk.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Ghyston,United Kingdom,Emily,Hill,Co-Founder & CEO,hello@ghyston.com,ghyston.com,,https://ghyston.com,custom_smtp,live_website_attested,True
+SaaS & Software Codebases,GoodCore Software,United Kingdom,Yasin,Altaf,Managing Director,contact@goodcore.co.uk,goodcore.co.uk,,https://goodcore.co.uk,m365,live_website_attested,True
+SaaS & Software Codebases,Honeycomb Software,United Kingdom,Alex,Semeniuk,Co-Founder & CEO,hello@honeycombsoft.com,honeycombsoft.com,,https://honeycombsoft.com,m365,live_website_attested,True
+SaaS & Software Codebases,Instil,United Kingdom,Paddy,O'Hagan,CEO,enquiries@instil.co,instil.co,,https://instil.co,m365,live_website_attested,True
+SaaS & Software Codebases,Kyan,United Kingdom,Laurent,Maguire,Co-Founder & CEO,hello@kyan.com,kyan.com,,https://kyan.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Pixl8,United Kingdom,Alex,Skinner,Co-Founder & CEO,alex.skinner@pixl8.com,pixl8.com,,https://pixl8.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Razor,United Kingdom,Jamie,Hinton,Founder & CEO,hello@razor.co.uk,razor.co.uk,,https://razor.co.uk,google_workspace,live_website_attested,True
+SaaS & Software Codebases,RedRock Consulting,United Kingdom,Ben,Curnock,Co-Founder & Managing Director,ben.curnock@redrockconsulting.co.uk,redrockconsulting.co.uk,https://www.linkedin.com/in/ben-curnock-502558a,https://redrockconsulting.co.uk,m365,live_website_attested,True
+SaaS & Software Codebases,Scott Logic,United Kingdom,Russell,Sloan,CEO,russell@scottlogic.com,scottlogic.com,,https://scottlogic.com,m365,live_website_attested,True
+SaaS & Software Codebases,Softwire,United Kingdom,Tim,Benjamin,CTO,info@softwire.com,softwire.com,,https://softwire.com,mimecast,live_website_attested,True
+SaaS & Software Codebases,Torchbox,United Kingdom,James,Leavesley,CEO,james.leavesley@torchbox.com,torchbox.com,,https://torchbox.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,TulipTech,United Kingdom,Masum,Shamjad,Founder & CEO,info@tulip-tech.com,tulip-tech.com,,https://www.tulip-tech.com,m365,live_website_attested,True
+SaaS & Software Codebases,Waterstons,United Kingdom,Michael,Stirrup,CEO,info@waterstons.com,waterstons.com,,https://waterstons.com,m365,live_website_attested,True
+SaaS & Software Codebases,xDesign,United Kingdom,Euan,Andrews,Founder & CEO,euan.andrews@xdesign.com,xdesign.com,https://www.linkedin.com/in/euan-andrews,https://xdesign.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,8th Light,United States,Jenny,Farver,CEO,jfarver@8thlight.com,8thlight.com,,https://8thlight.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,8th Light,United States,Paul,Pagel,Co-Founder & Chairman,paul@8thlight.com,8thlight.com,,https://8thlight.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Atomic Object,United States,Mike,Marsiglia,Co-CEO,mike.marsiglia@atomicobject.com,atomicobject.com,,https://atomicobject.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Atomic Object,United States,Shawn,Crowley,Co-CEO,shawn.crowley@atomicobject.com,atomicobject.com,,https://atomicobject.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Echobind,United States,Michael,Yared,Co-Founder & CEO,hi@echobind.com,echobind.com,,https://echobind.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Headway,United States,Andrew,Verboncouer,Co-Founder & CEO,andrew@headway.io,headway.io,https://www.linkedin.com/in/andrewverboncouer,https://headway.io,google_workspace,live_website_attested,True
+SaaS & Software Codebases,MojoTech,United States,Nick,Kishfy,Founder,hello@mojotech.com,mojotech.com,,https://mojotech.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Praxent,United States,Tim,Hamilton,Founder & CEO,info@praxent.com,praxent.com,,https://praxent.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Revelry Labs,United States,Chad,Wanless,Co-Founder & CEO,hello@revelry.co,revelry.co,,https://revelry.co,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Simple Thread,United States,Justin,Etheredge,Co-Founder & CEO,hello@simplethread.com,simplethread.com,,https://simplethread.com,google_workspace,live_website_attested,True
+SaaS & Software Codebases,Test Double,United States,Todd,Kaufman,Co-Founder & CEO,todd@testdouble.com,testdouble.com,,https://testdouble.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Very,United States,Ryan,Prosser,CEO,ryan@verytechnology.com,verytechnology.com,,https://verytechnology.com,google_workspace,smtp_250_non_catchall,True
+SaaS & Software Codebases,Viget,United States,Brian,Williams,Co-Founder & CEO,brian.williams@viget.com,viget.com,,https://viget.com,google_workspace,smtp_250_non_catchall,True
+Medical Imaging & Diagnostics,DiagnostiCare,Australia,Stephen,Fasulakis,Medical Director,info@diagnosticare.com.au,diagnosticare.com.au,,https://diagnosticare.com.au,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Envision Medical Imaging,Australia,Brendan,Adler,Founder & CEO,brendan.adler@envisionmi.com.au,envisionmi.com.au,,https://envisionmi.com.au,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,Harbour Radiology,Australia,Vahid,Afaghi,Principal Radiologist,vahid@harbour-radiology.com.au,harbour-radiology.com.au,,https://harbour-radiology.com.au,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,Integral Diagnostics,Australia,Jason,Martinez,Managing Director & CEO,info@integraldiagnostics.com.au,integraldiagnostics.com.au,,https://integraldiagnostics.com.au,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Life Medical Imaging,Australia,Vikram,Sagar,Clinical Director,info@lifeimaging.com.au,lifeimaging.com.au,,https://lifeimaging.com.au,m365,live_website_attested,True
+Medical Imaging & Diagnostics,My Radiology Centre,Australia,Amarash,Dayanandan,Medical Director,info@myradiologycentre.com.au,myradiologycentre.com.au,,https://myradiologycentre.com.au,google_workspace,live_website_attested,True
+Medical Imaging & Diagnostics,NutriPATH Pathology,Australia,James,Cavaggion,CEO,info@nutripath.com.au,nutripath.com.au,,https://nutripath.com.au,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Spectrum Medical Imaging,Australia,Anthony,Kaplan,Founding Partner & Managing Director,akaplan@spectrumradiology.com.au,spectrumradiology.com.au,,https://spectrumradiology.com.au,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,Sydney Imaging Specialists Pty Ltd,Australia,Linda,Borella,CEO,info@sydneyimaging.com.au,sydneyimaging.com.au,,https://sydneyimaging.com.au,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Synergy Radiology,Australia,Tej,Dugal,Managing Partner,tdugal@synrad.com.au,synrad.com.au,,https://synrad.com.au,google_workspace,smtp_250_non_catchall,True
+Medical Imaging & Diagnostics,United Radiology,Australia,John,Conidi,Founder & Managing Director,john@unitedradiology.com.au,unitedradiology.com.au,,https://unitedradiology.com.au,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,United Radiology,Australia,Tom,Sutherland,Chief Medical Officer & Partner,tomsutherland@unitedradiology.com.au,unitedradiology.com.au,,https://unitedradiology.com.au,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,Vision Radiology,Australia,Omar,Ameen,Managing Partner & CEO,oameen@visionradiology.com.au,visionradiology.com.au,,https://visionradiology.com.au,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,Canada Diagnostic Centres,Canada,Robert,Davies,CEO & Medical Director,rdavies@canadadiagnostics.ca,canadadiagnostics.ca,,https://canadadiagnostics.ca,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,INITIO Nuclear Medicine,Canada,Mina,Bechai,CEO,info@initiomedical.ca,initiomedical.ca,,https://initiomedical.ca,google_workspace,live_website_attested,True
+Medical Imaging & Diagnostics,LevelJump Healthcare,Canada,Mitch,Geisler,CEO,mitch@leveljumphealthcare.com,leveljumphealthcare.com,,https://leveljumphealthcare.com,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,Merivale Medical Imaging,Canada,Nirav,Patel,CEO & Principal Radiologist,info@mmimaging.com,mmimaging.com,,https://mmimaging.com,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Premier Diagnostic Network,Canada,Jae,Kim,Medical Director,info@pdxn.ca,pdxn.ca,,https://pdxn.ca,google_workspace,live_website_attested,True
+Medical Imaging & Diagnostics,Pureform Radiology,Canada,Ryan,Thompson,CEO,info@mypureform.com,mypureform.com,,https://mypureform.com,m365,live_website_attested,True
+Medical Imaging & Diagnostics,VM-Med,Canada,Morris,Browman,Director of Medical Imaging,info@vmmed.com,vmmed.com,,https://vmmed.com,m365,live_website_attested,True
+Medical Imaging & Diagnostics,York Radiology Consultants,Canada,Neil,Isaac,President & CEO,info@yorkradiology.ca,yorkradiology.ca,,https://yorkradiology.ca,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Beyond Imaging,Germany,Marcus,Schmidt,CEO,medtech@beyond-imaging.com,beyond-imaging.com,,https://beyond-imaging.com,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Curagita,Germany,Johannes,Schmidt-Tophoff,Managing Director,info@curagita.com,curagita.com,,https://curagita.com,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Die Radiologie,Germany,Philipp,Remplik,Managing Director,info@die-radiologie.de,die-radiologie.de,,https://die-radiologie.de,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Mint Medical,Germany,Matthias,Baumhauer,Managing Director,info@mint-medical.com,mint-medical.com,,https://mint-medical.com,m365,live_website_attested,True
+Medical Imaging & Diagnostics,MVZ fuer Pathologie Bergisch Gladbach,Germany,Thomas,Zirbes,Managing Director,sekretariat@pathologie-gl.de,pathologie-gl.de,,https://pathologie-gl.de,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,MVZ Institut fuer Pathologie Saarbruecken,Germany,Elke,Eltze,Medical Director,sekretariat@pathologie-saarbruecken.de,pathologie-saarbruecken.de,,https://pathologie-saarbruecken.de,m365,live_website_attested,True
+Medical Imaging & Diagnostics,MVZ Radiologie im Elisenhof,Germany,Boris,Koppers,Managing Partner,info@radiologie-elisenhof.de,radiologie-elisenhof.de,,https://radiologie-elisenhof.de,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,MVZ Radiologie Vorderpfalz GmbH,Germany,Stefan,Fuchs,Managing Director,info@radiologie-vorderpfalz.de,radiologie-vorderpfalz.de,,https://radiologie-vorderpfalz.de,proofpoint,live_website_attested,True
+Medical Imaging & Diagnostics,MVZ Radiologie-Netzwerk NRW,Germany,Christoph,Schleich,Managing Director,info@radiologie-netzwerk-nrw.de,radiologie-netzwerk-nrw.de,,https://radiologie-netzwerk-nrw.de,m365,live_website_attested,True
+Medical Imaging & Diagnostics,RAD-x Group,Germany,Arthur,Vogt,Co-Founder & Managing Director,info@rad-x.eu,rad-x.eu,,https://rad-x.eu,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Radiologie am RKK Bremen,Germany,Walter,Klingelhoefer,Managing Director,kontakt@radiologie-am-rkk.de,radiologie-am-rkk.de,,https://radiologie-am-rkk.de,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Radiologie an der Werft,Germany,Nahla,Tarabin,Managing Partner,info@radiologie-anderwerft.de,radiologie-anderwerft.de,,https://radiologie-anderwerft.de,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Radiologie Augsburg Friedberg,Germany,Thomas,Hagen,Senior Partner Radiologist,info@radiologie-augsburg.de,radiologie-augsburg.de,,https://radiologie-augsburg.de,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Radiologie Heinrichsallee,Germany,Stefan,Schaller,Managing Partner Radiologist,info@radiologie-ac.de,radiologie-ac.de,,https://radiologie-ac.de,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Radiologie Hoch 3,Germany,Dominik,Maas,Managing Partner,info@radiologiehoch3.de,radiologiehoch3.de,,https://radiologiehoch3.de,google_workspace,live_website_attested,True
+Medical Imaging & Diagnostics,Radiologie Neustadt MVZ,Germany,Christian,Georg,Managing Director,info@radiologie-nw.de,radiologie-nw.de,,https://radiologie-nw.de,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Radiologische Allianz,Germany,Joern,Sandstede,Managing Partner,info@radiologische-allianz.de,radiologische-allianz.de,,https://radiologische-allianz.de,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Radiologische Praxis KEH Berlin,Germany,Antje,Heiniche,Managing Director,info@radiologie-keh-berlin.de,radiologie-keh-berlin.de,,https://radiologie-keh-berlin.de,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Radiologisches Zentrum Hoechstadt,Germany,Norbert,Wilke,Managing Partner,info@radiologie-hoechstadt.de,radiologie-hoechstadt.de,,https://radiologie-hoechstadt.de,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,RADTOP,Germany,Mehmet,Topcu,Founder & Medical Director,info@radtop.de,radtop.de,,https://radtop.de,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Raya Diagnostics,Germany,Christoph,Commes,Co-Founder & Co-CEO,contact@raya-diagnostics.com,raya-diagnostics.com,,https://raya-diagnostics.com,m365,live_website_attested,True
+Medical Imaging & Diagnostics,RUHRRADIOLOGIE,Germany,Henning,Steffen,Senior Radiologist Partner,info-essen@ruhrradiologie.de,ruhrradiologie.de,,https://ruhrradiologie.de,m365,live_website_attested,True
+Medical Imaging & Diagnostics,RZM Radiologisches Zentrum Muenchen,Germany,Daniel,Theisen,Managing Partner,rzm@rzm.de,rzm.de,,https://rzm.de,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Alliance Medical Ireland,Ireland,Malcolm,Banks,Managing Director,malcolm.banks@alliancemedical.ie,alliancemedical.ie,,https://alliancemedical.ie,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,Alliance Medical Ireland,Ireland,Olwyn,McWeeney,Clinical Director,olwyn.mcweeney@alliancemedical.ie,alliancemedical.ie,,https://alliancemedical.ie,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,Medica Ireland,Ireland,Caroline,Byrne,Managing Director,info@medica.ie,medica.ie,,https://medica.ie,m365,live_website_attested,True
+Medical Imaging & Diagnostics,The Ultrasound Suite,Ireland,Deborah,Sudding,Managing Director,info@theultrasoundsuite.ie,theultrasoundsuite.ie,,https://theultrasoundsuite.ie,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Ultrasound Ireland,Ireland,Monica,Healy,Principal Radiologist,monica@ultrasound.ie,ultrasound.ie,,https://ultrasound.ie,google_workspace,smtp_250_non_catchall,True
+Medical Imaging & Diagnostics,Certe Medische Diagnostiek,Netherlands,Wilja,Strating,CEO,info@certe.nl,certe.nl,,https://certe.nl,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Bay Radiology,New Zealand,David,Healey,Chief Medical Officer,info@bayradiology.co.nz,bayradiology.co.nz,,https://bayradiology.co.nz,m365,live_website_attested,True
+Medical Imaging & Diagnostics,River Radiology,New Zealand,Peter,Gendall,Managing Director,peter@riverradiology.co.nz,riverradiology.co.nz,,https://riverradiology.co.nz,custom_smtp,smtp_250_non_catchall,True
+Medical Imaging & Diagnostics,Alnoor Diagnostic Centre,Pakistan,Safdar,Malik,Founder & CEO,info@alnoordiagnostic.com,alnoordiagnostic.com,,https://alnoordiagnostic.com,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Aznostics Diagnostic Centre,Pakistan,Najam,Din,CEO,contact@aznostics.pk,aznostics.pk,,https://aznostics.pk,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Chughtai Lab,Pakistan,Omar,Chughtai,Director of Operations,info@chughtailab.com,chughtailab.com,,https://chughtailab.com,google_workspace,live_website_attested,True
+Medical Imaging & Diagnostics,Excel Labs (Pvt) Ltd,Pakistan,Naseer,Ahmad,Founder & CEO,naseer@excel-labs.com,excel-labs.com,,https://excel-labs.com,google_workspace,smtp_250_non_catchall,True
+Medical Imaging & Diagnostics,Nayab Labs & Diagnostic Centre,Pakistan,Zaheeruddin,Shaikh,CEO,info@nayablabs.com,nayablabs.com,,https://nayablabs.com,google_workspace,live_website_attested,True
+Medical Imaging & Diagnostics,Al-Arab Medical Laboratories,Saudi Arabia,Mahmoud,El-Ansary,Founder & CEO,info@alarablabs.com,alarablabs.com,,https://alarablabs.com,google_workspace,live_website_attested,True
+Medical Imaging & Diagnostics,Diagnostics Elite,Saudi Arabia,Amr,Ajlan,Founder & CEO,amr.ajlan@diagnosticselite.com,diagnosticselite.com,,https://diagnosticselite.com,google_workspace,smtp_250_non_catchall,True
+Medical Imaging & Diagnostics,AsiaMedic,Singapore,Arifin,Kwek,CEO,info@asiamedic.com.sg,asiamedic.com.sg,,https://asiamedic.com.sg,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Lifescan Imaging,Singapore,Puay Joo,Lim,Medical Director,puayjoo.lim@lifescanimaging.sg,lifescanimaging.sg,,https://lifescanimaging.sg,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,Pathology Asia,Singapore,Rajkumar,Rengaraju,CEO,rajkumarrengaraju@pathologyasia.com,pathologyasia.com,,https://pathologyasia.com,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,RadLink Diagnostic Imaging,Singapore,Chee Way,Eng,Managing Director,enquiry@radlink.com.sg,radlink.com.sg,,https://radlink.com.sg,mimecast,live_website_attested,True
+Medical Imaging & Diagnostics,Centre d'Imagerie Medicale de Cornavin,Switzerland,Sven,Haller,Medical Director,info@cimc-ge.ch,cimc-ge.ch,,https://cimc-ge.ch,proofpoint,live_website_attested,True
+Medical Imaging & Diagnostics,Centre d'Imagerie Rive Droite,Switzerland,Christian,Grangier,Medical Director,info@cird.ch,cird.ch,,https://cird.ch,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Groupe 3R Reseau Radiologique Romand,Switzerland,Simon,Pericou,CEO,contact@groupe3r.ch,groupe3r.ch,,https://groupe3r.ch,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Radiologie Zuerich,Switzerland,Christoph,Agten,Medical Director,info@radiologie-zh.ch,radiologie-zh.ch,,https://radiologie-zh.ch,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Team Radiologie Plus,Switzerland,Gustav,Andreisek,Medical Director,rabag.frauenfeld@team-radiologie.ch,team-radiologie.ch,,https://team-radiologie.ch,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Zentrum fuer Bilddiagnostik,Switzerland,Caroline,Zaehringer,Medical Director,frontdesk@bilddiagnostik.ch,bilddiagnostik.ch,,https://bilddiagnostik.ch,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Al Etihad Diagnostic Center,United Arab Emirates,Khalid,Al-Hashimi,Medical Director,info@aletihadradiology.com,aletihadradiology.com,,https://aletihadradiology.com,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Al Safwa Radiology Center,United Arab Emirates,Tarek,Al Safwa,Medical Director,info@alsafwame.com,alsafwame.com,,https://alsafwame.com,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Doctors Clinic Diagnostic Center,United Arab Emirates,Sahoo,Mazhari,Medical Director,info@doctorsclinicdubai.ae,doctorsclinicdubai.ae,,https://doctorsclinicdubai.ae,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Ideal Diagnostic Center Dubai,United Arab Emirates,Usha,Matele,Medical Director,info@idealdiagnostics.ae,idealdiagnostics.ae,,https://idealdiagnostics.ae,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Mega Scan Dubai,United Arab Emirates,Tarek,Al-Mansoor,Managing Director,info@megascandubai.com,megascandubai.com,,https://megascandubai.com,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Premier Diagnostic Center Dubai,United Arab Emirates,Syed,Salahuddin,Managing Director,info@premierdiagnostics.ae,premierdiagnostics.ae,,https://premierdiagnostics.ae,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Acorn Private Clinic,United Kingdom,Syed,Junaid,Medical Director,contact@acornprivateclinic.co.uk,acornprivateclinic.co.uk,,https://acornprivateclinic.co.uk,google_workspace,live_website_attested,True
+Medical Imaging & Diagnostics,AM Diagnostic Imaging,United Kingdom,Adel,Sonnokrot,Founder & Commercial Director,info@amdiagnostic.co.uk,amdiagnostic.co.uk,,https://amdiagnostic.co.uk,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Atlas Diagnostics,United Kingdom,Paul,Wheeler,Founder & CEO,hello@atlasdiagnostics.co.uk,atlasdiagnostics.co.uk,,https://atlasdiagnostics.co.uk,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Burgess Diagnostics,United Kingdom,Mary,Bronserud,Managing Director,mary.bronserud@burgessdiagnostics.com,burgessdiagnostics.com,,https://burgessdiagnostics.com,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,Cobalt Health,United Kingdom,Jim,Brown,CEO,enquiries@cobalthealth.co.uk,cobalthealth.co.uk,,https://cobalthealth.co.uk,m365,live_website_attested,True
+Medical Imaging & Diagnostics,First Health Imaging,United Kingdom,Steven,Baskett,Clinical Director,info@firsthealthimaging.co.uk,firsthealthimaging.co.uk,,https://firsthealthimaging.co.uk,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Harley Street Ultrasound Group,United Kingdom,Ayman,Mahfouz,Principal Radiologist,ayman.mahfouz@harleystreetultrasound.com,harleystreetultrasound.com,,https://harleystreetultrasound.com,google_workspace,smtp_250_non_catchall,True
+Medical Imaging & Diagnostics,London Diagnostic Clinic,United Kingdom,Milton,Maltz,Medical Director,info@mriscanslondon.com,mriscanslondon.com,,https://mriscanslondon.com,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,London Private Ultrasound,United Kingdom,Babak,Soleimanpour,Medical Director,info@londonsono.com,londonsono.com,,https://londonsono.com,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Medical Imaging Partnership,United Kingdom,Ynyr,Hughes-Roberts,Medical Director,contactus@medicalimaging.org.uk,medicalimaging.org.uk,,https://medicalimaging.org.uk,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Medneo UK,United Kingdom,Ella,Tracey,CEO,ella.tracey@medneo.co.uk,medneo.co.uk,,https://medneo.co.uk,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,MyScanHub Diagnostics,United Kingdom,Desmond,Owusu,Medical Director,info@myscanhub.com,myscanhub.com,,https://myscanhub.com,google_workspace,live_website_attested,True
+Medical Imaging & Diagnostics,Pall Mall Medical Diagnostics,United Kingdom,Raj,Singh,Medical Director,info@pallmallmedical.co.uk,pallmallmedical.co.uk,,https://pallmallmedical.co.uk,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Prime Health Diagnostics,United Kingdom,Jonathan,Vellacott,CEO,enquiries@prime-health.co.uk,prime-health.co.uk,,https://prime-health.co.uk,m365,live_website_attested,True
+Medical Imaging & Diagnostics,TIC Health,United Kingdom,Christian,Kleanthous,CEO,info@tichealth.co.uk,tichealth.co.uk,,https://tichealth.co.uk,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Ultrasound Direct,United Kingdom,Peter,Oattes,Director,ultrasound@uds.uk.com,uds.uk.com,,https://uds.uk.com,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Vital Radiology Services,United Kingdom,Arun,Chauhan,Founder & Group CEO,info@vitalrad.co.uk,vitalrad.co.uk,,https://vitalrad.co.uk,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Bright Light Medical Imaging,United States,Ramit,Mendi,Medical Director,ramit.mendi@brightlightimaging.com,brightlightimaging.com,,https://brightlightimaging.com,google_workspace,smtp_250_non_catchall,True
+Medical Imaging & Diagnostics,Bright Light Medical Imaging,United States,Resham,Mendi,Medical Director,resham.mendi@brightlightimaging.com,brightlightimaging.com,,https://brightlightimaging.com,google_workspace,smtp_250_non_catchall,True
+Medical Imaging & Diagnostics,CellNetix Pathology and Laboratories,United States,Kenneth,Meckler,CEO,info@cellnetix.com,cellnetix.com,,https://cellnetix.com,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Delaney Radiology,United States,Neal,Beard,President,nbeard@delaneyrad.com,delaneyrad.com,,https://delaneyrad.com,google_workspace,smtp_250_non_catchall,True
+Medical Imaging & Diagnostics,Diagnostic Imaging Centers,United States,Jennifer,Crawley,President,jcrawley@dic-kc.com,dic-kc.com,,https://dic-kc.com,custom_smtp,smtp_250_non_catchall,True
+Medical Imaging & Diagnostics,Diagnostic Imaging Centers of Texas,United States,Todd,Greene,CEO,info@dicotexas.com,dicotexas.com,,https://dicotexas.com,m365,live_website_attested,True
+Medical Imaging & Diagnostics,Iowa Radiology,United States,Kent,Lehr,CEO,info@iowaradiology.com,iowaradiology.com,,https://iowaradiology.com,m365,live_website_attested,True
+Medical Imaging & Diagnostics,LucidHealth,United States,David,Grau,CEO,info@lucidhealth.com,lucidhealth.com,https://www.linkedin.com/in/david-grau-001a2a11,https://lucidhealth.com,mimecast,live_website_attested,True
+Medical Imaging & Diagnostics,"M&S Radiology Associates, PA",United States,Greg,Ramsey,President,greg.ramsey@msradiology.com,msradiology.com,,https://msradiology.com,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,MAWD Pathology Group,United States,Samuel,Caughron,President & CEO,scaughron@mawdpathology.com,mawdpathology.com,,https://mawdpathology.com,custom_smtp,smtp_250_non_catchall,True
+Medical Imaging & Diagnostics,Minneapolis Radiology Associates,United States,Troy,Roovers,CEO,info@mplsrad.com,mplsrad.com,,https://mplsrad.com,barracuda,live_website_attested,True
+Medical Imaging & Diagnostics,Molecular Pathology Laboratory Network,United States,Roger,Hubbard,President & CEO,info@mplnet.com,mplnet.com,,https://mplnet.com,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Radiology and Imaging Specialists,United States,Osarugue,Aideyan,Principal Radiologist,oaideyan@risimaging.com,risimaging.com,,https://risimaging.com,m365,m365_verified_exists,True
+Medical Imaging & Diagnostics,Radiology Associates of Baton Rouge,United States,Scott,Schuber,Managing Partner,info@raimaging.com,raimaging.com,,https://raimaging.com,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,The Radiology Group,United States,Anand,Lalaji,CEO,info@theradiologygroup.org,theradiologygroup.org,https://www.linkedin.com/in/anand-p-lalaji-md-6b62971,https://theradiologygroup.org,barracuda,live_website_attested,True
+Medical Imaging & Diagnostics,Vesta TeleRadiology,United States,Vijay,Vonguru,President,info@vestarad.com,vestarad.com,,https://vestarad.com,custom_smtp,live_website_attested,True
+Medical Imaging & Diagnostics,Yosemite Pathology Medical Group,United States,Jennifer,Pinasco,CEO,jpinasco@ypmg.com,ypmg.com,,https://ypmg.com,custom_smtp,smtp_250_non_catchall,True
+Legal Case Files & Archives,Bennett Litigation and Commercial Law,Australia,Nathan,Ebbs,Managing Partner,info@bennettlaw.com.au,bennettlaw.com.au,,https://bennettlaw.com.au,m365,live_website_attested,True
+Legal Case Files & Archives,Best Hooper Lawyers,Australia,John,Cicero,Senior Partner,mail@besthooper.com.au,besthooper.com.au,,https://besthooper.com.au,custom_smtp,live_website_attested,True
+Legal Case Files & Archives,CCK Lawyers,Australia,Ben,Wilson,Managing Partner,bwilson@ccklawyers.com,ccklawyers.com,https://www.linkedin.com/in/benwilson7,https://ccklawyers.com,m365,live_website_attested,True
+Legal Case Files & Archives,Clairs Keeley Lawyers,Australia,Debbie,Clinch,Managing Partner,enquiries@clairskeeley.com.au,clairskeeley.com.au,,https://clairskeeley.com.au,m365,live_website_attested,True
+Legal Case Files & Archives,Cornwalls,Australia,Levent,Shevki,CEO,l.shevki@cornwalls.com.au,cornwalls.com.au,https://www.linkedin.com/in/leventshevki,https://cornwalls.com.au,custom_smtp,live_website_attested,True
+Legal Case Files & Archives,Hamilton Locke,Australia,Nick,Humphrey,Managing Partner,info@hamiltonlocke.com.au,hamiltonlocke.com.au,,https://hamiltonlocke.com.au,mimecast,live_website_attested,True
+Legal Case Files & Archives,McCarthy Durie Lawyers,Australia,Shane,McCarthy,CEO,info@mdl.com.au,mdl.com.au,,https://mdl.com.au,m365,live_website_attested,True
+Legal Case Files & Archives,Rostron Carlyle Rojas Lawyers,Australia,Greg,Rostron,Managing Partner,g.rostron@rclaw.com.au,rclaw.com.au,https://au.linkedin.com/in/greg-rostron-7b5bb310,https://rclaw.com.au,m365,live_website_attested,True
+Legal Case Files & Archives,Twomey Dispute Lawyers,Australia,Ben,Twomey,Managing Director,info@tdllaw.com.au,tdllaw.com.au,,https://tdllaw.com.au,m365,live_website_attested,True
+Legal Case Files & Archives,William Roberts Lawyers,Australia,Robert,Ishak,Managing Partner,robert.ishak@williamroberts.com.au,williamroberts.com.au,,https://williamroberts.com.au,m365,live_website_attested,True
+Legal Case Files & Archives,Babin Bessner Spry LLP,Canada,Edward,Babin,Founding Partner,ebabin@babinbessnerspry.com,babinbessnerspry.com,,https://babinbessnerspry.com,m365,live_website_attested,True
+Legal Case Files & Archives,Hunter Litigation Chambers,Canada,Claire,Hunter,Senior Partner,info@litigationchambers.com,litigationchambers.com,,https://litigationchambers.com,m365,live_website_attested,True
+Legal Case Files & Archives,Lax O'Sullivan Lisus Gottlieb LLP,Canada,Jonathan,Lisus,Managing Partner,jlisus@lolg.ca,lolg.ca,https://www.linkedin.com/in/jonathan-lisus-09483829,https://lolg.ca,barracuda,live_website_attested,True
+Legal Case Files & Archives,Lenczner Slaght,Canada,Monique,Jilesen,Managing Partner,info@litigate.com,litigate.com,,https://litigate.com,proofpoint,live_website_attested,True
+Legal Case Files & Archives,Ogilvie LLP,Canada,Trevor,Reddekopp,Managing Partner,treddekopp@ogilvielaw.com,ogilvielaw.com,https://www.linkedin.com/in/trevor-reddekopp-7b252816,https://ogilvielaw.com,m365,live_website_attested,True
+Legal Case Files & Archives,Paliare Roland Rosenberg Rothstein LLP,Canada,Chris,Paliare,Senior Partner,chris.paliare@paliareroland.com,paliareroland.com,,https://paliareroland.com,custom_smtp,smtp_250_non_catchall,True
+Legal Case Files & Archives,"Perley-Robertson, Hill & McDougall LLP",Canada,Aaron,Rubinoff,Senior Partner,arubinoff@perlaw.ca,perlaw.ca,,https://perlaw.ca,m365,live_website_attested,True
+Legal Case Files & Archives,Singleton Urquhart Reynolds Vogel LLP,Canada,Sharon,Vogel,Managing Partner,info@singleton.com,singleton.com,,https://singleton.com,mimecast,live_website_attested,True
+Legal Case Files & Archives,Tierney Stauffer LLP,Canada,Susan,Mitchell,Managing Partner,smitchell@tslawyers.ca,tslawyers.ca,,https://tslawyers.ca,m365,live_website_attested,True
+Legal Case Files & Archives,GLNS,Germany,Georg,Lindner,Senior Partner,lindner@glns.de,glns.de,https://www.linkedin.com/in/georg-lindner-30b21157,https://glns.de,m365,live_website_attested,True
+Legal Case Files & Archives,KLEINER Rechtsanwaelte,Germany,Christoph,Kleiner,Managing Partner,ckleiner@kleiner-law.com,kleiner-law.com,,https://kleiner-law.com,m365,live_website_attested,True
+Legal Case Files & Archives,lindenpartners,Germany,Thomas,Asmus,Co-Managing Partner,asmus@lindenpartners.eu,lindenpartners.eu,,https://lindenpartners.eu,m365,live_website_attested,True
+Legal Case Files & Archives,LOSCHELDER,Germany,Henning,Wahlers,Senior Partner,info@loschelder.de,loschelder.de,,https://loschelder.de,custom_smtp,live_website_attested,True
+Legal Case Files & Archives,Raue,Germany,Markus,Plesser,Managing Partner,markus.plesser@raue.com,raue.com,,https://raue.com,m365,live_website_attested,True
+Legal Case Files & Archives,Schalast,Germany,Christoph,Schalast,Managing Partner,info@schalast.com,schalast.com,,https://schalast.com,m365,live_website_attested,True
+Legal Case Files & Archives,Beauchamps,Ireland,John,White,Managing Partner,info@beauchamps.ie,beauchamps.ie,,https://beauchamps.ie,mimecast,live_website_attested,True
+Legal Case Files & Archives,BHSM LLP,Ireland,Mark,Homan,Managing Partner,mhoman@bhsm.ie,bhsm.ie,,https://bhsm.ie,m365,live_website_attested,True
+Legal Case Files & Archives,Comyn Kelleher Tobin,Ireland,Patrice,OKeeffe,Managing Partner,patrice.okeeffe@ckt.ie,ckt.ie,,https://ckt.ie,m365,live_website_attested,True
+Legal Case Files & Archives,J.W. O'Donovan Solicitors,Ireland,Anne-Marie,Linehan,Managing Partner,alinehan@jwod.ie,jwod.ie,,https://jwod.ie,m365,live_website_attested,True
+Legal Case Files & Archives,Lavelle Partners LLP,Ireland,Michael,Lavelle,Managing Partner,mlavelle@lavellepartners.ie,lavellepartners.ie,https://www.linkedin.com/in/lavellemichael,https://lavellepartners.ie,custom_smtp,live_website_attested,True
+Legal Case Files & Archives,Marcus Lynch Solicitors,Ireland,Marcus,Lynch,Partner,marcus.lynch@lynchlaw.ie,lynchlaw.ie,,https://lynchlaw.ie,m365,live_website_attested,True
+Legal Case Files & Archives,Mullany Walsh Maxwells,Ireland,Conor,Mullany,Managing Partner,cmullany@mwmlegal.ie,mwmlegal.ie,https://ie.linkedin.com/in/conor-mullany-0b51302b,https://mwmlegal.ie,m365,live_website_attested,True
+Legal Case Files & Archives,AKD,Netherlands,Carlos,Pita Cao,Managing Partner,info@akd.eu,akd.eu,,https://akd.eu,custom_smtp,live_website_attested,True
+Legal Case Files & Archives,De Brauw Blackstone Westbroek,Netherlands,Klaas,de Vries,Managing Partner,info@debrauw.com,debrauw.com,,https://debrauw.com,m365,live_website_attested,True
+Legal Case Files & Archives,Houthoff,Netherlands,Lucas,Louwerier,Managing Partner,info@houthoff.com,houthoff.com,,https://houthoff.com,m365,live_website_attested,True
+Legal Case Files & Archives,Pellicaan Advocaten,Netherlands,Xander,Alders,Senior Partner,xander.alders@pellicaan.nl,pellicaan.nl,,https://pellicaan.nl,m365,m365_verified_exists,True
+Legal Case Files & Archives,Stek Advocaten,Netherlands,Herman,Wamelink,Managing Director,info@stek.com,stek.com,,https://stek.com,m365,live_website_attested,True
+Legal Case Files & Archives,Van Doorne,Netherlands,Sjoerd,Kamerbeek,Managing Partner,info@vandoorne.com,vandoorne.com,,https://vandoorne.com,custom_smtp,live_website_attested,True
+Legal Case Files & Archives,ABS & Co,Pakistan,Ahmer,Soofi,Founding Partner,ahmersoofi@absco.pk,absco.pk,,https://absco.pk,google_workspace,live_website_attested,True
+Legal Case Files & Archives,Ali & Associates,Pakistan,Karimullah,Adeni,Managing Partner,info@aliassociates.com.pk,aliassociates.com.pk,https://www.linkedin.com/in/karimullah-adeni,https://aliassociates.com.pk,google_workspace,live_website_attested,True
+Legal Case Files & Archives,"ANR & Co., Advocates & Legal Consultants",Pakistan,Aftab,Ayub,Senior Partner,info@anrlegal.com.pk,anrlegal.com.pk,,https://anrlegal.com.pk,google_workspace,live_website_attested,True
+Legal Case Files & Archives,Cornelius Lane & Mufti,Pakistan,Salman,Butt,Senior Partner,info@clm.com.pk,clm.com.pk,,https://clm.com.pk,google_workspace,live_website_attested,True
+Legal Case Files & Archives,FGE Ebrahim Hosain,Pakistan,Zaki,Rahman,Managing Partner,z.rahman@fge-eh.com,fge-eh.com,,https://fge-eh.com,m365,live_website_attested,True
+Legal Case Files & Archives,Kabraji & Talibuddin,Pakistan,Kairas,Kabraji,Founding Partner,kandt@kandtlaw.com,kandtlaw.com,,https://kandtlaw.com,google_workspace,live_website_attested,True
+Legal Case Files & Archives,Khan & Associates,Pakistan,Mansoor,Khan,Managing Partner,mkhan@khanassociates.com.pk,khanassociates.com.pk,,https://khanassociates.com.pk,m365,live_website_attested,True
+Legal Case Files & Archives,Majeed & Partners,Pakistan,Saqib,Majeed,Managing Partner,smajeed@mplaw.com.pk,mplaw.com.pk,,https://mplaw.com.pk,m365,m365_verified_exists,True
+Legal Case Files & Archives,Mohsin Tayebaly & Co,Pakistan,Irfan,Tayebaly,Senior Partner,contact@mtclaw.com.pk,mtclaw.com.pk,,https://mtclaw.com.pk,m365,live_website_attested,True
+Legal Case Files & Archives,"Orr, Dignam & Co.",Pakistan,Aliya,Yusuf,Senior Partner,aliya.yusuf@orrdignam.com,orrdignam.com,,https://orrdignam.com,custom_smtp,live_website_attested,True
+Legal Case Files & Archives,Saiduddin & Co,Pakistan,Ammar,Saeed,Senior Partner,ammar@saiduddin.com.pk,saiduddin.com.pk,https://www.linkedin.com/in/ammar-ather-saeed-a67a9b10,https://saiduddin.com.pk,m365,live_website_attested,True
+Legal Case Files & Archives,Sarwar and Tarar,Pakistan,Asad,Tarar,Senior Partner,info@sarwarandtarar.com,sarwarandtarar.com,,https://sarwarandtarar.com,custom_smtp,live_website_attested,True
+Legal Case Files & Archives,Tanveer Ahmed & Associates,Pakistan,Tanveer,Ahmed,Founding Partner,info@taalaw.net,taalaw.net,,https://taalaw.net,custom_smtp,live_website_attested,True
+Legal Case Files & Archives,Vellani & Vellani,Pakistan,Ameen,Vellani,Managing Partner,ameen.vellani@vellani.com,vellani.com,https://www.linkedin.com/in/ameen-vellani-8428781a,https://vellani.com,custom_smtp,live_website_attested,True
+Legal Case Files & Archives,Aequitas Law LLP,Singapore,Tat,Lim,Managing Partner,admin@aequitasllp.com,aequitasllp.com,,https://aequitasllp.com,m365,live_website_attested,True
+Legal Case Files & Archives,Aquinas Law Alliance LLP,Singapore,Aloysius,Wee,Managing Partner,aloysius.wee@aquinaslaw.sg,aquinaslaw.sg,,https://aquinaslaw.sg,m365,m365_verified_exists,True
+Legal Case Files & Archives,Bayfront Law LLC,Singapore,Kesavan,Nair,Managing Director,enquiries@bayfrontlaw.sg,bayfrontlaw.sg,,https://bayfrontlaw.sg,m365,live_website_attested,True
+Legal Case Files & Archives,Covenant Chambers LLC,Singapore,Lee,Yang,Managing Director,info@covenantchambers.com,covenantchambers.com,https://sg.linkedin.com/in/eeyang-lee,https://covenantchambers.com,google_workspace,live_website_attested,True
+Legal Case Files & Archives,Davinder Singh Chambers LLC,Singapore,Jaikanth,Shankar,CEO,mail@davindersinghchambers.com,davindersinghchambers.com,,https://davindersinghchambers.com,m365,live_website_attested,True
+Legal Case Files & Archives,Donaldson & Burkinshaw LLP,Singapore,Michelle,Ng,Managing Partner,michelle.ng@donburk.asia,donburk.asia,,https://donburk.asia,m365,live_website_attested,True
+Legal Case Files & Archives,Forte Law LLC,Singapore,Jean,Foo,Managing Director,info@fortelaw.com,fortelaw.com,,https://fortelaw.com,m365,live_website_attested,True
+Legal Case Files & Archives,I.R.B. Law LLP,Singapore,Mohamed,Baiross,Managing Partner,hello@irblaw.com.sg,irblaw.com.sg,,https://irblaw.com.sg,m365,live_website_attested,True
+Legal Case Files & Archives,Incisive Law LLC,Singapore,Wai Yue,Loh,Managing Director,waiyue.loh@incisivelaw.com,incisivelaw.com,,https://incisivelaw.com,m365,m365_verified_exists,True
+Legal Case Files & Archives,JTJB LLP,Singapore,John,Sze,Managing Partner,info@jtjb.com,jtjb.com,,https://jtjb.com,m365,live_website_attested,True
+Legal Case Files & Archives,Providence Law Asia LLC,Singapore,Abraham,Vergis,Managing Director,abraham@providencelawasia.com,providencelawasia.com,https://www.linkedin.com/in/abrahamvergis,https://providencelawasia.com,m365,live_website_attested,True
+Legal Case Files & Archives,RHTLaw Asia LLP,Singapore,Azman,Jaafar,Managing Partner,azman.jaafar@rhtlawasia.com,rhtlawasia.com,,https://rhtlawasia.com,m365,m365_verified_exists,True
+Legal Case Files & Archives,Setia Law LLC,Singapore,Danny,Ong,Managing Director,danny.ong@setialaw.com,setialaw.com,,https://setialaw.com,m365,m365_verified_exists,True
+Legal Case Files & Archives,Silvester Legal LLC,Singapore,Walter,Silvester,Managing Director,walter@silvesterlegal.com,silvesterlegal.com,,https://silvesterlegal.com,m365,m365_verified_exists,True
+Legal Case Files & Archives,Tito Isaac & Co LLP,Singapore,Kawal,Singh,Managing Partner,kawal.singh@titoisaaclaw.com,titoisaaclaw.com,,https://titoisaaclaw.com,m365,live_website_attested,True
+Legal Case Files & Archives,Barandun Law,Switzerland,Nicola,Barandun,Founding Partner,nicola.barandun@barandun-law.ch,barandun-law.ch,,https://barandun-law.ch,m365,live_website_attested,True
+Legal Case Files & Archives,Bonnard Lawson,Switzerland,Yves,Bonnard,Founding Partner,yb@bonnard-lawson.com,bonnard-lawson.com,https://ch.linkedin.com/in/yves-bonnard-979a8341,https://bonnard-lawson.com,m365,live_website_attested,True
+Legal Case Files & Archives,Borel & Barbey,Switzerland,Nicolas,Killen,Managing Partner,info@borel-barbey.ch,borel-barbey.ch,,https://borel-barbey.ch,m365,live_website_attested,True
+Legal Case Files & Archives,Chabrier Avocats,Switzerland,Thierry,Burnens,Partner,burnens@chabrier.ch,chabrier.ch,,https://chabrier.ch,m365,live_website_attested,True
+Legal Case Files & Archives,EPARTNERS,Switzerland,Thomas,Braun-Büsser,Senior Partner,info@epartners.ch,epartners.ch,,https://epartners.ch,m365,live_website_attested,True
+Legal Case Files & Archives,Fortior Law,Switzerland,Vitaliy,Kozachenko,Managing Partner,hello@fortiorlaw.com,fortiorlaw.com,https://www.linkedin.com/in/vitaliy-kozachenko-23ba761b,https://fortiorlaw.com,google_workspace,live_website_attested,True
+Legal Case Files & Archives,LALIVE,Switzerland,Thomas,Brown,Managing Partner,info@lalive.law,lalive.law,,https://lalive.law,custom_smtp,live_website_attested,True
+Legal Case Files & Archives,LEAX Avocats,Switzerland,Vincent,Mignon,Senior Partner,vincent.mignon@leax.ch,leax.ch,https://www.linkedin.com/in/vincent-mignon-2574bb30,https://leax.ch,m365,live_website_attested,True
+Legal Case Files & Archives,Levy Kaufmann-Kohler,Switzerland,Gabrielle,Kaufmann-Kohler,Founding Partner,info@lk-k.com,lk-k.com,,https://lk-k.com,m365,live_website_attested,True
+Legal Case Files & Archives,Lustenberger + Partners,Switzerland,Urs,Lustenberger,Founding Partner,office@lplegal.ch,lplegal.ch,,https://lplegal.ch,m365,live_website_attested,True
+Legal Case Files & Archives,Pestalozzi Attorneys at Law,Switzerland,Christoph,Lang,Chair & Managing Partner,christoph.lang@pestalozzilaw.com,pestalozzilaw.com,,https://pestalozzilaw.com,m365,live_website_attested,True
+Legal Case Files & Archives,Staiger Law,Switzerland,Gaudenz,Geiger,Managing Partner,gaudenz.geiger@staiger.law,staiger.law,https://www.linkedin.com/in/gaudenz-geiger-7b9b79b5,https://staiger.law,m365,live_website_attested,True
+Legal Case Files & Archives,Suter Howald,Switzerland,Urs,Egli,Senior Partner,mail@suterhowald.ch,suterhowald.ch,,https://suterhowald.ch,m365,live_website_attested,True
+Legal Case Files & Archives,Wartmann Merker,Switzerland,Peter,Reichart,Managing Partner,p.reichart@wartmann-merker.ch,wartmann-merker.ch,https://www.linkedin.com/in/peter-reichart-0a361818,https://wartmann-merker.ch,m365,live_website_attested,True
+Legal Case Files & Archives,Wenger Plattner,Switzerland,Oliver,Kuenzler,Partner & Executive Board,oliver.kuenzler@wenger-plattner.ch,wenger-plattner.ch,https://www.linkedin.com/in/oliver-k,https://wenger-plattner.ch,m365,live_website_attested,True
+Legal Case Files & Archives,ABA Advocates & Legal Consultants,United Arab Emirates,Zainab,Abdul,Managing Director,zainab@advoamira.ae,advoamira.ae,,https://advoamira.ae,m365,live_website_attested,True
+Legal Case Files & Archives,ADG Legal,United Arab Emirates,Peter,Gray,Managing Partner,info@adglegal.com,adglegal.com,,https://adglegal.com,m365,live_website_attested,True
+Legal Case Files & Archives,BSA Law,United Arab Emirates,Jimmy,Haoula,Managing Partner,jimmy.haoula@bsalaw.com,bsalaw.com,,https://bsalaw.com,m365,live_website_attested,True
+Legal Case Files & Archives,Galadari Advocates & Legal Consultants,United Arab Emirates,Ahmed,Galadari,Managing Partner,info@galadarilaw.com,galadarilaw.com,,https://galadarilaw.com,barracuda,live_website_attested,True
+Legal Case Files & Archives,Global Advocacy and Legal Counsel,United Arab Emirates,Ali,Al Hashimi,Managing Partner,info.auh@globaladvocates.net,globaladvocates.net,,https://globaladvocates.net,m365,live_website_attested,True
+Legal Case Files & Archives,Hadef & Partners,United Arab Emirates,Sadiq,Jafar,Managing Partner,info@hadefpartners.com,hadefpartners.com,,https://hadefpartners.com,mimecast,live_website_attested,True
+Legal Case Files & Archives,Horizons & Co,United Arab Emirates,Mohamed,Mahrous,Senior Partner,mohamedmahrous@horizlaw.ae,horizlaw.ae,,https://horizlaw.ae,barracuda,live_website_attested,True
+Legal Case Files & Archives,Prestige Advocates & Legal Consultants,United Arab Emirates,Hany,Omar,Managing Director,contact@prestigeadvocates.com,prestigeadvocates.com,,https://prestigeadvocates.com,custom_smtp,live_website_attested,True
+Legal Case Files & Archives,Arma Litigation,United Kingdom,Rajat,Sharma,Managing Partner,rajat.sharma@armalitigation.com,armalitigation.com,,https://armalitigation.com,m365,m365_verified_exists,True
+Legal Case Files & Archives,Atkin Chambers,United Kingdom,David,Barnes,CEO,clerks@atkinchambers.com,atkinchambers.com,,https://atkinchambers.com,mimecast,live_website_attested,True
+Legal Case Files & Archives,Crown Office Chambers,United Kingdom,Andrew,Rigney,Head of Chambers,clerks@crownofficechambers.com,crownofficechambers.com,,https://crownofficechambers.com,mimecast,live_website_attested,True
+Legal Case Files & Archives,Dere Street Barristers,United Kingdom,John,Elvidge,Head of Chambers,clerks@derestreet.co.uk,derestreet.co.uk,,https://derestreet.co.uk,m365,live_website_attested,True
+Legal Case Files & Archives,Enyo Law,United Kingdom,George,Maling,Managing Partner,enquiries@enyolaw.com,enyolaw.com,,https://enyolaw.com,mimecast,live_website_attested,True
+Legal Case Files & Archives,Gatehouse Chambers,United Kingdom,Amanda,Illing,Chief Executive,amanda.illing@gatehouselaw.co.uk,gatehouselaw.co.uk,,https://gatehouselaw.co.uk,m365,live_website_attested,True
+Legal Case Files & Archives,Greene & Greene Solicitors,United Kingdom,Mark,Williams,Senior Partner,mail@greene-greene.com,greene-greene.com,,https://greene-greene.com,m365,live_website_attested,True
+Legal Case Files & Archives,Howells Solicitors,United Kingdom,Laith,Khatib,Managing Partner,info@howells.law,howells.law,,https://howells.law,barracuda,live_website_attested,True
+Legal Case Files & Archives,John Fowlers Solicitors,United Kingdom,Neil,Watts,Managing Partner,neil.watts@johnfowlers.co.uk,johnfowlers.co.uk,,https://johnfowlers.co.uk,m365,live_website_attested,True
+Legal Case Files & Archives,Joseph Hage Aaronson & Bremen,United Kingdom,Joe,Hage,Founding Partner,joe.hage@jha.com,jha.com,,https://jha.com,m365,m365_verified_exists,True
+Legal Case Files & Archives,Lamb Chambers,United Kingdom,Richard,Power,Head of Chambers,richardpower@lambchambers.co.uk,lambchambers.co.uk,,https://lambchambers.co.uk,custom_smtp,smtp_250_non_catchall,True
+Legal Case Files & Archives,"Trinity Chambers, Barristers",United Kingdom,Tom,Prideaux,CEO,tom.prideaux@trinitychambers.co.uk,trinitychambers.co.uk,,https://trinitychambers.co.uk,custom_smtp,live_website_attested,True
+Legal Case Files & Archives,Witan Solicitors,United Kingdom,Qarrar,Somji,Managing Director & Senior Partner,qarrar@witansolicitors.co.uk,witansolicitors.co.uk,https://uk.linkedin.com/in/qarrar-somji,https://witansolicitors.co.uk,m365,live_website_attested,True
+Legal Case Files & Archives,Beck Redden LLP,United States,David,Beck,Founding Partner,dbeck@beckredden.com,beckredden.com,,https://beckredden.com,m365,smtp_250_non_catchall,True
+Legal Case Files & Archives,Crawford Wishnew & Lang PLLC,United States,Trey,Crawford,Founding Partner,tcrawford@cwl.law,cwl.law,https://www.linkedin.com/in/trey-crawford-11086a8b,https://cwl.law,m365,live_website_attested,True
+Legal Case Files & Archives,Kibler Fowler & Cave LLP,United States,Michael,Kibler,Managing Partner,mkibler@kfc.law,kfc.law,,https://kfc.law,m365,live_website_attested,True
+Legal Case Files & Archives,Lankler Siffert & Wohl LLP,United States,John,Siffert,Founding Partner,info@lswlaw.com,lswlaw.com,,https://lswlaw.com,mimecast,live_website_attested,True
+Legal Case Files & Archives,Susman Godfrey LLP,United States,Kalpana,Srinivasan,Managing Partner,ksrinivasan@susmangodfrey.com,susmangodfrey.com,,https://susmangodfrey.com,mimecast,live_website_attested,True

@@ -1,61 +1,129 @@
 # RingAssist — AI Data Buyers & Aggregators Outreach Responses
 
-**Last Updated:** December 1, 2026  
-**Sending Mailbox:** `widad@ring-assist.net`  
+**Last Updated:** December 4, 2026  
+**Sending Mailbox:** `widad@ring-assist.net` (plus Scout Onboarding Invite on `ubaidullah@ring-assist.net`)  
 **Campaign Subject:** `Proprietary datasets for AI model training & fine tuning`  
-**Master Lead Sheet (6 Category Tabs — Batch 1 & Batch 2):** [AI Data Buyers Directory (Google Sheet)](https://docs.google.com/spreadsheets/d/1EENsjaT5utXOFve55FN4_eNIa3vLGRIj2jrOzD9BH7U/edit?usp=sharing)  
+**Master Lead Sheet (9 Category Tabs — Batch 1, Batch 2 & Batch 3):** [AI Data Buyers Directory (Google Sheet)](https://docs.google.com/spreadsheets/d/1EENsjaT5utXOFve55FN4_eNIa3vLGRIj2jrOzD9BH7U/edit?usp=sharing)  
 **Google Doc:** [Responses Data Buyers (Google Doc)](https://docs.google.com/document/d/1vDBn4Ohlo2i1htc8wOv9mZw_6lm0jAAfmpA9zMWLKrs/edit?usp=sharing)  
-**FRAG Games Visual Portfolio & Gameplay Deck:** [FRAG Games Portfolio Deck (Google Slides)](https://docs.google.com/presentation/d/1FGW2cLUngkeb_LSBdn17TiOIS8iSeXe4OGc9RpNoIho/edit?slide=id.frag_intro_2026#slide=id.frag_intro_2026)
+**FRAG Games Visual Portfolio & Gameplay Deck:** [FRAG Games Portfolio Deck (Google Slides)](https://docs.google.com/presentation/d/1FGW2cLUngkeb_LSBdn17TiOIS8iSeXe4OGc9RpNoIho/edit?slide=id.frag_intro_2026#slide=id.frag_intro_2026)  
+**FRAG Games 3D Art & Environments Deck:** [FRAG Games 3D Portfolio Deck (Google Slides)](https://docs.google.com/presentation/d/12OubYx8GB0FdO5-kbXdtP14PRPatWxgV6OwAn8QkPkI/edit?usp=sharing)
 
 ---
 
 ## Executive Summary
 
-- **Total Verified Decision-Makers Contacted Across Batch 1 & Batch 2:** **`247` verified contacts across `206` unique companies** across 6 tabs:
-  1. **Data Aggregators (`Data Aggregators` [23] + `Data Aggregators 2` [62] = `85` contacts / `68` unique companies)** — **`12` Active Companies Responded (`44` Inbound Emails, Invites & Meeting Notes):**
-     - **Created by Humans** (`5` — Co-Founder & CTO Edward Igushev rescheduled 30-min Google Meet for **Wed, Dec 2, 2026 at 12:00 PM PKT**)
-     - **Wirestock** (`4` — Jeferson Silva followed up Nov 30 to execute NDA & evaluate 5 FRAG Unity titles; routed via Marcela)
-     - **Origin Data Partners** (`3` — Aleksandar Perak surfaced a **$350,000 non-exclusive AI-training license offer** from Handshake for the 13-title FRAG portfolio & followed up Nov 27)
-     - **Pewter Data** (`11` — Managing Partners Troy Aitken & Lawrence Nwajei; buyer lab liked FRAG scale and requested 1-line per-title rights clearance + Lawrence shared 30-min calendar link)
-     - **Dekogon Studios** (`3` — Founder Clinton Crumpler completed 30-min Google Meet Nov 25; agreed on finder's-fee partnership for **10,000+ 3D assets & 100+ UE5 environments** + exploring FRAG 3D art collaboration)
-     - **Neudata** (`2` — CEO Rado Lipuš looped in consulting team; Senior Consultant Stuart Broughton sent call booking link)
-     - **SourceX** (`6` — Founder Noah Loul & Jeanie Montebon; ready to pitch FRAG Games to 7+ AI lab partners once remaining fields on `sourcex.si/apply` are completed)
-     - **Datarade** (`3` — Co-Founder & CRO Richard Hoffmann; invited provider onboarding at `providers.datarade.ai/apply` & replied Nov 27)
+- **Total Verified Decision-Makers Contacted Across Batch 1 & Batch 2:** **`247` verified contacts across `206` unique companies** across 6 tabs (`100%` of `211` non-responder threads completed through Step 3 on Dec 2, 2026; plus `328` verified Batch 3 contacts staged across Tabs 7–9):
+  - **Active Engaged Companies (`Batch 1` + `Batch 2` + Supply Studio):** **`24` Active Engaged Companies** (`12` Data Aggregators & Marketplaces + `1` Active Supply-Side Partner Studio [`Jinnbyte`] + `8` AI Data Foundries + `3` AI Labs)
+  - **Active NDA Pipeline (`9` Total NDAs):** **`2` Signed** (`Turing`, `Pewter Data`) + **`7` Pending** (`Wirestock`, `Toloka AI`, `Deepen AI`, `Created by Humans`, `Versos AI`, `SourceX`, `Shaip`)
+  1. **Data Aggregators, Marketplaces & Partner Studios (`Data Aggregators` [23] + `Data Aggregators 2` [62] = `85` contacts / `68` unique buyer companies + `1` active supply partner studio = `13` Engaged Organizations):**
+     - **Created by Humans** (`9` — Co-Founder & CTO Edward / Eduard Igushev completed Dec 2 call with Shehriyar Kamal, confirmed Git code + gameplay fit, and issued DocuSign `MNDA - Created by Humans` on Dec 3)
+     - **Wirestock** (`5` — Jeferson Silva sent DocuSign Mutual NDA to `shehriyar@frag-games.com` on Dec 2 + written terms: **`$5,000` upfront evaluation fee per accepted Unity project** + **`50%` net licensing revenue share**, starting with `Arkborne`, `Warring Tribes`, and `Sandbox Survival`)
+     - **Origin Data Partners** (`3` — Aleksandar Perak surfaced a **`$350,000` non-exclusive AI-training license offer** from Handshake for the 13-title FRAG portfolio & followed up Nov 27; NDA + draft agreement requested Dec 2)
+     - **Pewter Data** (`15` — Managing Partners Troy Aitken & Lawrence Nwajei; Troy confirmed Mutual NDA sent to Shehriyar via `eSignatures` on Dec 3 ahead of **Fri, Dec 4 @ 6:00 PM PKT** Google Meet; Lawrence canceled separate `7:00 PM PKT` slot on Dec 4)
+     - **Dekogon Studios** (`3` — Founder Clinton Crumpler completed 30-min Google Meet Nov 25; agreed on finder's-fee partnership for **`10,000+` 3D assets & `100+` UE5 environments** + exploring FRAG 3D art collaboration)
+     - **Neudata** (`6` — CEO Rado Lipuš, Senior Consultant Stuart Broughton, Clare Moody & Madeline McGovern; completed Dec 3 call approving FRAG Games for Neudata's `AI Training Data Catalogue` at `0%` commission and sent Scout Provider platform invite link to `ubaidullah@ring-assist.net`)
+     - **SourceX** (`7` — Founder Noah Loul & Jeanie Montebon; Noah sent pre-signed `SourceX_Partnerships_NDA_signed (4).pdf` on Dec 2 and offered reverse AI lab/foundry exclusion list)
+     - **Datarade** (`4` — Co-Founder & CRO Richard Hoffmann; confirmed on Dec 2 that provider opt-in is always based on disclosed buyer company)
      - **Polyshares** (`2` — Founder Ryan Lock looped in Larissa Bertoletti, John Alfred & Clinton Veinot on Nov 23)
      - **Protege** (`1` — Ethan Fischler; buyers focused strictly on Healthcare / Medical Imaging manifests)
      - **PARA AI Labs** (`1` — Prince Kumar; shared micro1 partner quote link)
      - **vLex / Clio** (`1` — Strategic Advisor & Interim CCO Lluís Faus; shared direct Clio email `lluis.faus@clio.com`)
-  2. **AI Data Foundries (`AI Foundries` [28] + `AI Foundries 2` [62] = `90` contacts / `75` unique companies)** — **`7` Active Companies Responded (`25` Inbound Emails & Invites):**
-     - **Handshake AI** (`5` — CEO Garrett Lord -> Director Emily Lubow -> Video Game Acquisitions Lead Jackson Meier confirming Unity codebases + Git history are a strong fit; shared supplier portal & calendar link)
-     - **Toloka AI** (`4` — CSO Vaibhav Srivastava -> Pradeep Kumar Grandhi -> Daniel Akinola confirming **`Arkborne` is a strong fit** + Mazan Manzhikov ready to issue Mutual NDA via Juro)
+     - **Jinnbyte (`Supply Partner Studio`)** (`1` — Post-call FRAG Games reference package & 3D portfolio sent to `bilal@jinnbyte.com` on Dec 2 to standardize Jinnbyte's software + 3D game manifest)
+  2. **AI Data Foundries (`AI Foundries` [28] + `AI Foundries 2` [62] = `90` contacts / `75` unique companies) — `8` Active Engaged Companies:**
+     - **Handshake AI** (`6` — CEO Garrett Lord -> Director Emily Lubow -> Video Game Acquisitions Lead Jackson Meier; call booked & confirmed for **Mon, Dec 7, 2026 at 8:00 PM – 8:15 PM PKT**)
+     - **Toloka AI** (`5` — CSO Vaibhav Srivastava -> Pradeep Kumar Grandhi -> Daniel Akinola confirming **`Arkborne` is a strong fit** + Mazan Manzhikov issued Juro Mutual NDA `https://app.juro.com/tqcd8sTwiy` on Dec 2)
      - **micro1** (`4` — Director Aanikh Kler & Tommy Nguyen; requested `company.micro1.ai` intake form, top 5 gameplay links & Codebase Assessment Skill output to price FRAG repositories)
-     - **Turing (`Project Lazarus`)** (`4` — Jeffrey Weichsel, Sanjit Kotwal & Sheldon Quadros; MNDA signed via Ironclad; Sheldon confirmed direct contact with Shehryar on FRAG & requested additional Unity/UE5 studios)
-     - **Shaip** (`1` — Co-Founder & CRO Hardik Parikh looped in `vendorcolab@shaip.com` acquisition team on Nov 25)
-     - **Deepen AI** (`1` — Founder & CEO Mohammad Musa requested parent company & catalog details on Nov 24)
-     - **SuperAnnotate** (`6` — Director Leo Lindén; happy to reschedule 30-min call for >50k LOC repositories with PR history)
-  3. **AI Labs (`AI Labs` [14] + `AI Labs 2` [58] = `72` contacts / `63` unique companies)** — **`2` Direct Company Replies (`3` Inbound Emails) + Step 2 Follow-Ups Sent Dec 1:**
-     - **Mirage** (`2` — Sam confirmed receipt of FRAG Games catalog & shared internally with Mirage's 3D/game AI team)
+     - **Turing (`Project Lazarus`)** (`4` — Jeffrey Weichsel, Sanjit Kotwal & Sheldon Quadros; **Ironclad MNDA Signed**; Sheldon confirmed direct contact with Shehriyar on FRAG & requested additional Unity/UE5 studios)
+     - **Shaip** (`2` — Co-Founder & CRO Hardik Parikh -> Sr. Project Coordinator Anand Borge attached `01. TEMPLATE_Healthly-VENDOR NAME(Vendor)_MNDA_2026.docx` on Dec 2 for DocuSign execution + requested imaging patient geography)
+     - **Deepen AI** (`3` — Founder & CEO Mohammad Musa invited Deepen Refinery onboarding on Dec 2 and confirmed **Mutual NDA sent** on Dec 3 with two-way blind marketplace mechanics)
+     - **SuperAnnotate** (`6` — Director Leo Lindén; open to rescheduling 30-min call for >50k LOC repositories with PR history)
+     - **Label Your Data -> Rightmark.ai** (`2` — Deputy CEO Ann Kuss replied to Step 3 on Dec 2 & referred partner licensing marketplace `https://rightmark.ai/` on Dec 3)
+  3. **AI Labs (`AI Labs` [14] + `AI Labs 2` [58] = `72` contacts / `63` unique companies) — `3` Active Engaged Companies:**
+     - **Mirage** (`3` — Sam confirmed receipt on Nov 24 and replied Dec 2 forwarding additional 3D portfolio & dataset details internally)
      - **Physna** (`1` — Founder & CEO Paul Powers replied on 3D deterministic ground truth training data)
-- **Grand Total Inbound Activity:** **`72` Inbound Responses, Calendar Invites & Meeting Notes across `21` Active Companies** (plus **`8` Automated Support Ticket / Contact-Change Notices** from *Tabnine, Harvard Dataverse, Poliigon, KitBash3D, Luma AI, Playground/Particle.ai, and Scale AI*).
+     - **Versos AI** (`2` — Hunter Thompson confirmed PoC interest in 100% studio-owned Unity/3D titles on Dec 1 and attached `VersosMutualNDA.docx` + direct S3 sample workflow on Dec 3)
+- **Grand Total Inbound Activity:** **`91+` Inbound Responses, NDAs, Calendar Invites & Meeting Notes across `24` Engaged Companies** (plus **`8` Automated Support Ticket / OOO / Contact-Change Notices** from *Tabnine, Harvard Dataverse, Poliigon, KitBash3D, Luma AI, Playground/Particle.ai, Scale AI, and Gradient Health*).
 
 ---
 
-# PART 1 — DATA AGGREGATORS, BROKERS & MARKETPLACES (`12` Companies)
+## Master NDA Tracker (`9` Total NDAs: `1` Signed · `8` Pending)
+
+| # | Company | Status | Format / Platform | Contracting Entity & Signer | Local File / Platform Link / Message ID |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | **Turing (`Project Lazarus`)** | **Signed** | Ironclad Public Launch | `FRAG Games Private Limited` (`Shehriyar Kamal`) | [Ironclad MNDA](https://ironcladapp.com/public-launch/6ae5245ae48b7cf2fe2756fc) · Gmail `1a1c19a234f8b689` |
+| **2** | **Wirestock** (`Jeferson Silva`) | **Pending** | DocuSign (sent to `shehriyar@frag-games.com`) | `FRAG Games Private Limited` (`Shehriyar Kamal, Director`) | DocuSign in `shehriyar@frag-games.com` · Gmail [`1a237629cf2b089c`](https://mail.google.com/mail/u/0/#inbox/1a237629cf2b089c) (`Dec 2, 15:32 UTC`) |
+| **3** | **Toloka AI** (`Mazan Manzhikov`) | **Pending** | Juro Collaborative Contract | `FRAG Games Private Limited` (`Shehriyar Kamal, Director`) | [https://app.juro.com/tqcd8sTwiy](https://app.juro.com/tqcd8sTwiy) · Gmail [`1a2377c96573ccee`](https://mail.google.com/mail/u/0/#inbox/1a2377c96573ccee) (`Dec 2, 16:00 UTC`) |
+| **4** | **Pewter Data** (`Troy Aitken`) | **Signed** | eSignatures (signed live by Shehriyar on Dec 4 call) | `FRAG Games Private Limited` (`Shehriyar Kamal, Director`) | Signed Dec 4 (`Troy-PewterData-Meeting.mp4`) · Minutes: [`docs/Pewter_Data_Troy_Aitken_Meeting_Minutes_2026-12-04.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/Pewter_Data_Troy_Aitken_Meeting_Minutes_2026-12-04.md) |
+| **5** | **Deepen AI** (`Mohammad Musa`) | **Pending** | Standard Mutual NDA (sent to `shehriyar@frag-games.com`) | `FRAG Games Private Limited` (`Shehriyar Kamal, Director`) | Sent per Mohammad Musa · Gmail [`1a23df98bdd9e45b`](https://mail.google.com/mail/u/0/#inbox/1a23df98bdd9e45b) (`Dec 3, 22:14 UTC`) |
+| **6** | **Created by Humans** (`Eduard Igushev`) | **Pending** | DocuSign (`MNDA - Created by Humans w_ __.docx` sent & voided/resent) | `FRAG Games Private Limited` (`Shehriyar Kamal, Director`) | Gmail [`1a23e4fb66231099`](https://mail.google.com/mail/u/0/#inbox/1a23e4fb66231099) (`23:49 UTC`) & [`1a23e599f0d28056`](https://mail.google.com/mail/u/0/#inbox/1a23e599f0d28056) (`23:59 UTC, Dec 3`) |
+| **7** | **Versos AI** (`Hunter Thompson`) | **Pending** | Word `.docx` Attachment (`VersosMutualNDA.docx`) | `FRAG Games Private Limited` (`Shehriyar Kamal, Director`) | [`docs/Versos_AI_Mutual_NDA_2026.docx`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/Versos_AI_Mutual_NDA_2026.docx) · Gmail [`1a23dc8ad37657d9`](https://mail.google.com/mail/u/0/#inbox/1a23dc8ad37657d9) (`Dec 3, 21:20 UTC`) |
+| **8** | **SourceX** (`Noah Loul`) | **Pending** | Pre-Signed PDF Attachment (`SourceX_Partnerships_NDA_signed (4).pdf`) | `FRAG Games Private Limited` (`Shehriyar Kamal, Director`) | [`docs/SourceX_Partnerships_NDA_Signed_2026.pdf`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/SourceX_Partnerships_NDA_Signed_2026.pdf) · Gmail [`1a2388316fd90cdb`](https://mail.google.com/mail/u/0/#inbox/1a2388316fd90cdb) (`Dec 2, 20:47 UTC`) |
+| **9** | **Shaip** (`Anand Borge` / `Healthly.AI Data LLC`) | **Pending** | Word `.docx` Template -> Legal DocuSign | `RingAssist` (Medical Imaging / Non-Gaming) | [`docs/Shaip_Healthly_Vendor_MNDA_2026.docx`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/Shaip_Healthly_Vendor_MNDA_2026.docx) · Gmail [`1a23720a1c107837`](https://mail.google.com/mail/u/0/#inbox/1a23720a1c107837) (`Dec 2, 14:20 UTC`) |
 
 ---
 
-## 1. Created by Humans (`createdbyhumans.ai`) — Edward Igushev (Co-Founder & CTO)
-- **Responder:** **Edward Igushev** (`Co-Founder & CTO, Created by Humans`, `igushev@createdbyhumans.ai`)
+# PART 1 — DATA AGGREGATORS, BROKERS, MARKETPLACES & PARTNER STUDIOS (`13` Companies)
+
+---
+
+## 1. Created by Humans (`createdbyhumans.ai`) — Edward / Eduard Igushev (Co-Founder & CTO)
+- **Responder:** **Edward (Eduard) Igushev** (`Co-Founder & CTO, Created by Humans`, `igushev@createdbyhumans.ai` & `dse_NA4@docusign.net`)
 - **Category:** `Data Aggregators 2` (Batch 2)
-- **Status:** **Call Rescheduled for Wednesday, December 2, 2026 at 12:00 PM – 12:30 PM PKT (Google Meet)**
+- **Status:** **Call Completed Wed, Dec 2, 2026 (12:00 PM PKT with Shehriyar Kamal) -> Confirmed Git Code + Gameplay Fit -> DocuSign `MNDA - Created by Humans` Sent & Voided/Resent on Dec 3 for `FRAG Games Private Limited` (`Pending NDA`)**
 - **Gmail Messages:**
+  - DocuSign Voided / Resent Notice (`Dec 3, 2026 at 23:59 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23e599f0d28056
+  - DocuSign MNDA Envelope Sent (`Dec 3, 2026 at 23:49 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23e4fb66231099
+  - Edward Igushev Working on NDA Confirmation (`Dec 3, 2026 at 05:28 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23a5ff85ccf2c3
+  - Widad Reply Confirming Code + Gameplay (`Dec 3, 2026 at 04:41 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23a3555c0a54cb
+  - Edward Igushev Post-Call Code + Gameplay Question (`Dec 2, 2026 at 22:21 UTC`): https://mail.google.com/mail/u/0/#inbox/1a238d9500e3ac9a
+  - Widad Post-Call NDA Entity Note (`Dec 2, 2026 at 14:08 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23715b65a1cad4
+  - Shehriyar Kamal Live Call Join Note (`Dec 2, 2026 at 07:01 UTC` — `meet.google.com/pob-pzug-oiw`): https://mail.google.com/mail/u/0/#inbox/1a2358f3be1ac9f2
+  - Google Calendar Acceptance (`Dec 1, 2026 at 14:16 UTC`): https://mail.google.com/mail/u/0/#inbox/1a231f6dcee91fa2
   - Reschedule Confirmation Email (`Dec 1, 2026 at 07:43 UTC`): https://mail.google.com/mail/u/0/#inbox/1a2308f564b206ea
   - New Calendly Booking (`Dec 1, 2026 at 07:43 UTC` — Wed Dec 2 @ 12:00 PM PKT): https://mail.google.com/mail/u/0/#inbox/1a2308f09191cf53
   - Initial Google Calendar Acceptance (`Nov 24, 2026 at 19:41 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20f144c65122bb
   - Initial Email Reply (`Nov 24, 2026 at 17:58 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20eb5993f97a52
   - Initial Calendly Booking (`Nov 24, 2026 at 17:58 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20eb56ca22a8c3
 
-### Latest Reply — Dec 1, 2026 at 07:43 UTC (`igushev@createdbyhumans.ai`)
+### DocuSign Voided / Resent Notice — Dec 3, 2026 at 23:59 UTC (`Eduard Igushev via Docusign <dse_NA4@docusign.net>`, Subject: `Voided: Complete with Docusign: MNDA - Created by Humans w_ __.docx`)
+> Hello Widad Kamran,
+>
+> Complete with Docusign: MNDA - Created by Humans w_ __.docx has been voided for the following reason:  
+> Resent
+>
+> Envelope ID  
+> `507bd532-cb6a-8a22-825f-8eb9fcfd1c2e`
+>
+> This message was sent to you by Eduard Igushev who is using the Docusign Electronic Signature Service.
+
+### DocuSign MNDA Sent — Dec 3, 2026 at 23:49 UTC (`Eduard Igushev via Docusign <dse_NA4@docusign.net>`, Subject: `Complete with Docusign: MNDA - Created by Humans w_ __.docx`)
+> Hello Widad Kamran,
+>
+> Eduard Igushev has sent you a new Docusign document to view and sign. Please click on the link below to begin signing.
+>
+> Review Document: `https://na4.docusign.net/Signing/EmailStart.aspx?a=9b415e5c-8b5f-805f-8232-f3dde4368ed0&etti=33&acct=3670224e-7813-4783-9527-baf8f838be79&er=9f862738-d4b7-8655-82ec-17a89cfed8aa`
+
+### Reply — Dec 3, 2026 at 05:28 UTC (`igushev@createdbyhumans.ai`)
+> Hello Widad!
+>
+> Thanks! Working on the NDA.
+
+### Outbound Reply — Dec 3, 2026 at 04:41 UTC (`widad@ring-assist.net`, CC: `shehriyar@frag-games.com`, `ubaidullah@ring-assist.net`)
+> Hi Edward,
+>
+> Yes, we have both.
+>
+> Across FRAG Games' 13 Unity projects, we have the full Bitbucket Git source repositories (2.78M lines of first-party C#, TypeScript, and Go studio code across 54 repos and 45,778 commits) paired with unedited gameplay recordings for 11 of the titles. You can preview the gameplay video links and title breakdowns in the deck here: https://docs.google.com/presentation/d/1FGW2cLUngkeb_LSBdn17TiOIS8iSeXe4OGc9RpNoIho/edit?slide=id.frag_intro_2026#slide=id.frag_intro_2026
+>
+> Whenever your mutual NDA for FRAG Games Private Limited is ready, send it over and we can share uncompiled Unity sample slices too.
+>
+> Best,  
+> Widad Kamran
+
+### Post-Call Follow-Up Question — Dec 2, 2026 at 22:21 UTC (`igushev@createdbyhumans.ai`)
+> Quick question: for game data, do you have code and gameplay? Thanks!
+
+### Earlier Reply — Dec 1, 2026 at 07:43 UTC (`igushev@createdbyhumans.ai`)
 > Hello Widad! I scheduled a call for tomorrow.
 
 ### Calendly Rescheduled Event — Dec 1, 2026 at 07:43 UTC (`notifications@calendly.com`)
@@ -76,14 +144,28 @@
 ## 2. Wirestock (`wirestock.io`) — Jeferson Silva & Marcela
 - **Responders:** **Jeferson Silva** (`AI Data Partnerships, Wirestock`, `jeferson@wirestock.io`) & **Marcela** (`support@wirestock.io`)
 - **Category:** `Data Aggregators 2` (Batch 2)
-- **Status:** **Hot — Followed up Nov 30 ready to send NDA to evaluate Dastaan, Arkborne, Antara, Warring Tribes, or Sandbox Survival**
+- **Status:** **Hot (`Pending NDA` + Written Commercial Offer) — DocuSign Mutual NDA Sent to `shehriyar@frag-games.com` (`FRAG Games Private Limited`) + `$5,000` Upfront Evaluation Fee per Accepted Unity Title (`50%` at Term Sheet, `50%` on Technical Acceptance) + `50%` Net Revenue Share (`Arkborne`, `Warring Tribes`, `Sandbox Survival`)**
 - **Gmail Messages:**
+  - Jeferson Silva — DocuSign MNDA Sent + `$5,000` Eval Fee & `50%` Rev-Share Terms (`Dec 2, 2026 at 15:32 UTC`): https://mail.google.com/mail/u/0/#inbox/1a237629cf2b089c
+  - Widad Reply Sharing `FRAG Games Private Limited` Signer & Clean Titles (`Dec 2, 2026 at 14:08 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23715b71cd5424
   - Jeferson Silva Follow-Up (`Nov 30, 2026 at 16:56 UTC`): https://mail.google.com/mail/u/0/#inbox/1a22d63336663738
   - Jeferson Silva Initial Review (`Nov 24, 2026 at 20:34 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20f44a39ef18d2
   - Marcela Routing Email (`Nov 24, 2026 at 10:01 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20d008986d1ec7
   - Support Ticket Auto-Receipt (`Nov 24, 2026 at 09:13 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20cd5048b193e6
 
-### Latest Reply — Nov 30, 2026 at 16:56 UTC (`jeferson@wirestock.io`)
+### Latest Reply — Dec 2, 2026 at 15:32 UTC (`jeferson@wirestock.io`, CC: `shehriyar@frag-games.com`, `ubaidullah@ring-assist.net`)
+> Hi Widad,
+> Great to meet you, Shehriyar and Ubaidullah!
+> I just sent the Mutual NDA over to Shehriyar for FRAG Games Private Limited via DocuSign. Starting with your wholly owned in-house Unity titles (Arkborne, Warring Tribes, and Sandbox Survival) sounds ideal.
+> Here is how our standard process and terms work for game source code:
+> 1. Initial Sample Check (Free under NDA): Once the Mutual NDA is signed, you share uncompiled Unity-editor-ready slices/samples so our engineering team can verify project structure, code quality, and asset organization.
+> 2. Term Sheet & Full Evaluation ($5,000 Evaluation Fee): If the initial samples look good, we sign a non-exclusive Term Sheet and our team evaluates the full uncompiled project packages (including Git commit history where available). We pay a $5,000 upfront evaluation fee per accepted project (paid 50% upon Term Sheet signature and 50% upon technical acceptance of the full source package).
+> 3. Downstream Licensing & Revenue Share (50% Net Rev Share): Wirestock packages the dataset and licenses it non-exclusively to vetted AI labs for internal model training only. Studios retain 100% IP ownership and receive 50% of net licensing revenue, with only the upfront evaluation fee recouped off the top (no other cost deductions).
+>
+> Once Shehriyar completes the NDA, feel free to share a folder with the uncompiled Unity slices for Arkborne, Warring Tribes, and Sandbox Survival, and we will get engineering started right away.
+> Best, Jeferson
+
+### Earlier Reply — Nov 30, 2026 at 16:56 UTC (`jeferson@wirestock.io`)
 > Hi Widad,
 >
 > Following up on my last email about the FRAG Games Unity projects. We're still interested in exploring a couple of titles, with an NDA in place before reviewing any samples.
@@ -173,10 +255,19 @@
   1. **Troy Aitken** (`Managing Partner, Pewter Data`, `troy@pewterdata.com` | `804-310-6704` · St. Pete Beach, FL)
   2. **Lawrence Nwajei** (`Managing Partner, Pewter Data`, `lawrence@pewterdata.com` | `929-828-2835` · New York)
 - **Category:** `Data Aggregators` (Batch 1)
+- **Status:** **Call Active Tonight (Fri, Dec 4, 2026 @ 6:00 PM – 6:30 PM PKT with Troy Aitken, `https://meet.google.com/ytc-oyqe-yed`) + Mutual NDA Sent via `eSignatures` to `shehriyar@frag-games.com` (`Pending NDA`) · Lawrence's Separate `7:00 PM PKT` Slot Canceled on Dec 4**
 - **Action Links:**
+  - Tonight's Active Google Meet with Troy Aitken (`Fri Dec 4 @ 6:00 PM PKT`): https://meet.google.com/ytc-oyqe-yed
   - Lawrence's Google Calendar Booking Link: https://calendar.app.google/9dhqKAqwzb5H1gYx5
   - Troy's Calendly Link: https://calendly.com/troy-pewterdata/30min
 - **Gmail Messages:**
+  - Widad Reply Attaching Meeting Minutes & 6-Column Multi-Vertical Inventory (`Pewter_Data_Troy_Aitken_Meeting_Minutes_2026-12-04.docx`) + FRAG Slide Deck (`Dec 4, 2026 at 15:50 UTC`): https://mail.google.com/mail/u/0/#all/1a241bfef1a2c0d8
+  - Troy Aitken — Sent DEA Reference Copy (`Pewter-Data-Evaluation-Agreement-v5.pdf`), Game Sample Brief (`Game_Sample_Creation_Prompt.pdf`), `eSignatures` DEA to Shehriyar & 22-Category Buyer Demand List (`Dec 4, 2026 at 13:53 UTC`): https://mail.google.com/mail/u/0/#inbox/1a24154c896197a7
+  - Lawrence Nwajei — Canceled Separate `7:00 PM PKT` Appointment (`Dec 4, 2026 at 01:34 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23eb074fe88370
+  - Troy Aitken — Mutual NDA Sent to Shehriyar via `eSignatures` (`Dec 3, 2026 at 22:03 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23def825b95454
+  - Calendly Reminder — Troy Aitken Fri Dec 4 @ 6:00 PM PKT (`Dec 3, 2026 at 13:00 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23bfe42889c659
+  - Troy Aitken — Calendar Invite Booked Fri Dec 4 @ 6:00 PM – 6:30 PM PKT (`Dec 2, 2026 at 14:37 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23730c22a5f39a
+  - Lawrence Nwajei — Initial Appointment Booked Fri Dec 4 @ 7:00 PM – 7:30 PM PKT (`Dec 2, 2026 at 13:59 UTC`): https://mail.google.com/mail/u/0/#inbox/1a2370dd11b90368
   - Troy Aitken — Buyer Lab Feedback & 1-Line Rights Request (`Nov 25, 2026 at 00:40 UTC`): https://mail.google.com/mail/u/0/#inbox/1a21025efbfb2aff
   - Lawrence Nwajei — Calendar Link for Codebases & Medical (`Nov 24, 2026 at 12:43 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20d955eb016e9b
   - Troy Aitken — Submitted Strongest Titles to Buyer + 5 Questions (`Nov 18, 2026 at 13:08 UTC`): https://mail.google.com/mail/u/0/#inbox/1a1eec6790126b59
@@ -189,7 +280,29 @@
   - Troy Aitken — Follow-Up (`Nov 11, 2026 at 19:44 UTC`): https://mail.google.com/mail/u/0/#inbox/1a1cc24362603c4c
   - Troy Aitken — Initial Reply (`Nov 9, 2026 at 13:12 UTC`): https://mail.google.com/mail/u/0/#inbox/1a1c070420b312e5
 
-### Latest Reply from Troy Aitken — Nov 25, 2026 at 00:40 UTC (`troy@pewterdata.com`)
+### Latest Update from Lawrence Nwajei — Dec 4, 2026 at 01:34 UTC (`lawrence@pewterdata.com`, Subject: `Appointment canceled: 30 min with Lawrence (Widad Kamran) @ Fri Dec 4, 2026 7pm - 7:30pm (GMT+5) (widad@ring-assist.net)`)
+> Lawrence Nwajei has canceled this appointment.
+>
+> 30 min with Lawrence (Widad Kamran)  
+> Friday Dec 4, 2026 ⋅ 7pm – 7:30pm  
+> Pakistan Standard Time
+>
+> Booked by  
+> Widad Kamran  
+> `widad@ring-assist.net`
+>
+> Book another appointment: https://calendar.google.com/calendar/appointments/schedules/AcZssZ3D3Ufo3i3oT_MkBCGaOqu2X3hvlswauv0s7dd6e6QvmehDBrX9ZOc7kU6CT-C2_y_Y4i2WvpnI
+> *(Note: Tonight's 6:00 PM – 6:30 PM PKT Confidential Offer Review call with Troy Aitken at `https://meet.google.com/ytc-oyqe-yed` remains active and confirmed.)*
+
+### Latest Reply from Troy Aitken — Dec 3, 2026 at 22:03 UTC (`troy@pewterdata.com`, CC: `shehriyar@frag-games.com`)
+> Hi Widad,
+>
+> Confirming that the mutual NDA for FRAG Games Private Limited went to Shehriyar via eSignatures. I’ve copied him here so he can let me know if the signing email didn’t come through.
+>
+> Thanks,  
+> Troy
+
+### Earlier Reply from Troy Aitken — Nov 25, 2026 at 00:40 UTC (`troy@pewterdata.com`)
 > Hi Widad,
 >
 > Quick update on FRAG. The buyer liked the scale but held off for one reason: rights. They won't show a title to the lab until rights are clear for that title.
@@ -308,15 +421,65 @@
 
 ---
 
-## 6. Neudata (`neudata.co`) — Rado Lipuš (CEO) & Stuart Broughton (Senior Consultant)
-- **Responders:** **Rado Lipuš** (`Founder & CEO, Neudata`, `rado@neudata.co`) & **Stuart Broughton** (`Senior Consultant, Neudata`, `stuartbroughton@neudata.co` | `+44 (0)7793844616` · London)
-- **CC'd Team:** `dean@neudata.co`, `sondra@neudata.co`
+## 6. Neudata (`neudata.co`) — Rado Lipuš (CEO), Stuart Broughton (Senior Consultant), Clare Moody & Madeline McGovern (Scout Onboarding)
+- **Responders:** **Rado Lipuš** (`Founder & CEO, Neudata`, `rado@neudata.co`), **Stuart Broughton** (`Senior Consultant, Neudata`, `stuartbroughton@neudata.co` | `+44 (0)7793844616` · London), **Clare Moody** (`claremoody@neudata.co`), & **Madeline McGovern** (`madelinemcgovern@neudata.co`)
+- **CC'd Team:** `dean@neudata.co`, `sondra@neudata.co`, `claremoody@neudata.co`, `madelinemcgovern@neudata.co`
 - **Category:** `Data Aggregators 2` (Batch 2)
+- **Status:** **Call Completed Dec 3, 2026 (2:45–3:01 PM PKT) — Approved for Neudata's `AI Training Data Catalogue` (`0%` Commission) -> Madeline McGovern Sent Scout Provider Platform Invite Link to `ubaidullah@ring-assist.net` on Dec 3 (`14:37 UTC`)**
+- **Portal Links:**
+  - Neudata Provider Platform Invite Link (sent to `ubaidullah@ring-assist.net`, expires Mar 3, 2027): `https://mg.mail.neudata.co/c/eJxMzL1u6zAMQOGnkbZr6MexkkHDLVJtnYqi6BRQFNMQceTAou327Yts2T6c4ZQYfG92mqINh8Gb_RCMvsTircHSH8CcAQruXAm-eCy9D-eDdYPmOGRrA2VCzEM4ZTOE7HfFoTf7s1W92Sgb292ARz3Gi8i9Kf9fuaRc2ratq7QUEOhwUi49dLrP08qF5qZc4rqygPBUlUuASHdR_qmeZLpSVf74-4lf7x_259ZeX0j6hGl_1XNcMnBZxhEuqjcz1-9_0Bo36SqJlniklRu9AY80a4lPX65N5gUfbnqN7i8AAP__6Q5fow`
+  - Free Provider Request Form (HubSpot): https://www.neudata.co/data_providers/sign_up?requested_subscription_status=pending_free (`https://share-eu1.hsforms.com/2aJYqiRAIS-amigZJB6VJzQ2dlt6d`)
+  - Neudata Scout Login (Post-Approval): https://www.neudata.co/users/sign_in
 - **Gmail Messages:**
+  - Madeline McGovern Confirmation of Invite Sent (`Dec 3, 2026 at 14:38 UTC` in `widad@ring-assist.net`): https://mail.google.com/mail/u/0/#inbox/1a23c580a16c4c7e
+  - Neudata Scout Provider Platform Invite (`Dec 3, 2026 at 14:37 UTC` in `ubaidullah@ring-assist.net`): https://mail.google.com/mail/u/0/#inbox/1a23c571a7b68d13
+  - Widad Reply to Clare Moody, Madeline McGovern & Stuart Broughton Looping In Ubaidullah (`Dec 3, 2026 at 10:50 UTC`): https://mail.google.com/mail/u/0/#all/1a23b86df8dcf283
+  - Stuart Broughton Post-Call Scout Onboarding Intro (`Dec 3, 2026 at 10:07 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23b5f5ed35dc72
+  - Stuart Broughton Pre-Call Confirmation (`Dec 2, 2026 at 15:32 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23762cffeab67e
   - Stuart Broughton Intro & Call Invite (`Nov 24, 2026 at 14:02 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20dddec2e4f212
   - CEO Rado Lipuš Team Intro (`Nov 24, 2026 at 09:21 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20cdc5492d7b92
 
-### Latest Reply — Nov 24, 2026 at 14:02 UTC (`stuartbroughton@neudata.co`, Subject: `Thanks for reaching out`)
+### Latest Reply — Madeline McGovern (`Dec 3, 2026 at 14:38 UTC`, `madelinemcgovern@neudata.co`, CC: `claremoody@neudata.co`, `stuartbroughton@neudata.co`, `shehriyar@frag-games.com`, `ubaidullah@ring-assist.net`)
+> Hi Widad,
+>
+> I've sent a platform invite link through to ubaidullah@ring-assist.net to begin setting up FRAG Games' profile. Please let me know if you haven't received this link.
+>
+> Best,  
+> Madeline
+
+### Neudata Scout Provider Platform Invite — Dec 3, 2026 at 14:37 UTC (`Neudata Scout <no-reply@mail.neudata.co>`, To: `ubaidullah@ring-assist.net`, Subject: `Invitation instructions`)
+> Hello ubaidullah@ring-assist.net
+>
+> You are invited to set up an account on the Neudata Provider platform. You can accept the invitation through the link below.
+>
+> `https://mg.mail.neudata.co/c/eJxMzL1u6zAMQOGnkbZr6MexkkHDLVJtnYqi6BRQFNMQceTAou327Yts2T6c4ZQYfG92mqINh8Gb_RCMvsTircHSH8CcAQruXAm-eCy9D-eDdYPmOGRrA2VCzEM4ZTOE7HfFoTf7s1W92Sgb292ARz3Gi8i9Kf9fuaRc2ratq7QUEOhwUi49dLrP08qF5qZc4rqygPBUlUuASHdR_qmeZLpSVf74-4lf7x_259ZeX0j6hGl_1XNcMnBZxhEuqjcz1-9_0Bo36SqJlniklRu9AY80a4lPX65N5gUfbnqN7i8AAP__6Q5fow`
+>
+> This invitation will expire on March 03, 2027 02:37 PM.
+>
+> If you don't want to accept the invitation, please ignore this email.  
+> Your account won't be created until you access the link above and set your password.
+
+### Post-Call Onboarding Intro — Dec 3, 2026 at 10:07 UTC (`stuartbroughton@neudata.co`, Subject: `Setting up Neudata Scout profile`)
+- **To:** `shehriyar@frag-games.com`, `Widad Kamran <widad@ring-assist.net>`, `Clare Moody <claremoody@neudata.co>`, `Madeline McGovern <madelinemcgovern@neudata.co>`
+> Hi
+>
+> I wanted to introduce you to our Scout onboarding team, who will be able to help you get your profile set up on the Neudata Scout platform.
+>
+> Having reviewed your data offering, I think there is a strong fit for our growing AI Training Data Catalogue, which is attracting increasing interest from AI labs and LLM developers.
+>
+> I'll leave you in the capable hands of the team to guide you through the onboarding process and ensure your profile showcases your data offering effectively to the relevant audiences.
+>
+> I'll stay close to the process, but please let us know if you need anything further in the meantime.
+>
+> Best regards,  
+> Stuart
+
+### Call Summary — Dec 3, 2026 (`Neudata-Meeting.mp4`, `15m 43s` — Stuart Broughton, Shehriyar Kamal & Ubaidullah)
+- **Domain Catch (`00:35–01:45`):** Stuart noted `ring-assist.net` currently shows *"We're under construction"*; Shehriyar clarified `ringassist.io` is the Voice AI SaaS product while **FRAG Games (`https://frag-games.com`)** is the 10-year studio (`2014–present`) anchoring the gaming/3D code & asset catalog alongside partner medical imaging, legal case archives, and software codebases.
+- **Commercial Model (`08:30–13:40`):** Neudata Scout is a discovery intelligence marketplace (`1,200+` buy-side institutions & frontier AI labs, `4,500` vendors, `11,000` datasets). Listing is **100% free (`0%` commission)** — AI labs pay Neudata an annual subscription, filter datasets by modality, historical depth (`5+` yrs), and vendor trading history (`10+` yrs), and request direct warm introductions to contract straight with the vendor.
+- **Single Parent Profile Structure (`14:35–15:10`):** Stuart confirmed we should register **one parent company profile** (`FRAG Games Private Limited`, `https://frag-games.com`, `10+` years trading history) and list **multiple distinct datasets** underneath it across all verticals (Unity/multi-stack game repos, 3D environments/assets, gameplay video, de-identified medical imaging, legal case archives, and enterprise SaaS codebases).
+
+### Earlier Reply — Nov 24, 2026 at 14:02 UTC (`stuartbroughton@neudata.co`, Subject: `Thanks for reaching out`)
 > Hi Widad,
 >
 > I hope you are well.
@@ -341,8 +504,12 @@
 ## 7. SourceX (`sourcex.si`) — Noah Loul (Founder & CEO) & Jeanie Montebon
 - **Responders:** **Noah Loul** (`CEO & Founder, SourceX`, `noah@sourcex.si` | `424-386-5400`) & **Jeanie Montebon** (`Licensing Team, SourceX`, `jeanie@sourcex.si`)
 - **Category:** `Data Aggregators` (Batch 1)
+- **Status:** **Pre-Signed Mutual NDA Attached (`docs/SourceX_Partnerships_NDA_Signed_2026.pdf`, `Pending Counter-Signature`) + Offered Reverse AI Lab/Foundry Exclusion List**
 - **Action Link (Supplier Application):** https://sourcex.si/apply
+- **Archived NDA Attachment:** [`docs/SourceX_Partnerships_NDA_Signed_2026.pdf`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/SourceX_Partnerships_NDA_Signed_2026.pdf) (`SourceX_Partnerships_NDA_signed (4).pdf`)
 - **Gmail Messages:**
+  - Noah Loul — Pre-Signed Partnerships NDA Attached + Reverse Lab Exclusion Proposal (`Dec 2, 2026 at 20:47 UTC`): https://mail.google.com/mail/u/0/#inbox/1a2388316fd90cdb
+  - Widad Reply Requesting Mutual NDA & Lab Overlap Check (`Dec 2, 2026 at 14:08 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23715bc3a7dbc8
   - Noah Loul Review of FRAG Games (`Nov 19, 2026 at 17:33 UTC`): https://mail.google.com/mail/u/0/#inbox/1a1f4df0346b42fd
   - Jeanie Montebon Readiness Follow-Up (`Nov 16, 2026 at 22:31 UTC`): https://mail.google.com/mail/u/0/#inbox/1a1e67c641d156d8
   - Jeanie Montebon Application Follow-Up (`Nov 13, 2026 at 20:01 UTC`): https://mail.google.com/mail/u/0/#inbox/1a1d67ffbbd8dcce
@@ -350,7 +517,18 @@
   - Jeanie Montebon Initial Portal Invite (`Nov 9, 2026 at 19:05 UTC`): https://mail.google.com/mail/u/0/#inbox/1a1c1b3334163842
   - Noah Loul Initial Reply (`Nov 9, 2026 at 16:46 UTC`): https://mail.google.com/mail/u/0/#inbox/1a1c134bf39dd575
 
-### Latest Reply from Noah Loul — Nov 19, 2026 at 17:33 UTC (`noah@sourcex.si`)
+### Latest Reply from Noah Loul — Dec 2, 2026 at 20:47 UTC (`noah@sourcex.si`, CC: `jeanie@sourcex.si`, `shehriyar@frag-games.com`, `ubaidullah@ring-assist.net`, Attachment: `SourceX_Partnerships_NDA_signed (4).pdf`)
+> Dear Widad,
+>
+> Happy to do a mutual NDA with FRAG Games. See signed NDA attached.
+>
+> **On the labs**: we keep our lab partners confidential, so we can't share names. The easy fix is the other way around. Send us the list of labs and foundries you're already talking to and we'll make sure FRAG's titles don't go to any of them through us.
+>
+> Once that's squared away, please finish the application so we can get moving.
+>
+> Noah
+
+### Earlier Reply from Noah Loul — Nov 19, 2026 at 17:33 UTC (`noah@sourcex.si`)
 > Hi Widad,
 >
 > Thanks for pulling this together. The development histories look interesting, and we'd love to get FRAG Games in front of our 7+ AI lab partners.
@@ -388,12 +566,23 @@
 ## 8. Datarade (`datarade.ai`) — Richard Hoffmann (Co-Founder & CRO)
 - **Responder:** **Richard Hoffmann** (`Co-Founder & CRO, Datarade`, `richard@datarade.ai`)
 - **Category:** `Data Aggregators` (Batch 1)
+- **Status:** **Confirmed Provider Opt-In Per Disclosed Buyer Company (Dec 2, 2026)**
 - **Action Link:** https://providers.datarade.ai/apply
 - **Gmail Messages:**
+  - Dec 2 Opt-In Confirmation Reply (`Dec 2, 2026 at 14:56 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23741d09a16a3d
+  - Widad Reply Checking Buyer Disclosure Before Listing (`Dec 2, 2026 at 14:08 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23715bd441b404
   - Nov 27 Follow-Up Reply (`Nov 27, 2026 at 10:20 UTC`): https://mail.google.com/mail/u/0/#inbox/1a21c85bc1b9fac4
   - Initial Reply (`Nov 4, 2026 at 15:30 UTC`): https://mail.google.com/mail/u/0/#inbox/1a1a72f07b77b79b
 
-### Latest Reply — Nov 27, 2026 at 10:20 UTC (`richard@datarade.ai`)
+### Latest Reply — Dec 2, 2026 at 14:56 UTC (`richard@datarade.ai`, CC: `shehriyar@frag-games.com`, `ubaidullah@ring-assist.net`)
+> Hi Widad,
+>
+> Yes, you will always be able to opt in based on the provider company we disclose.
+>
+> Great to have you with us!  
+> **Richard Hoffmann** | Co-Founder & CRO | Datarade · World's largest Data Marketplace | Powered by Monda Labs GmbH · Mollstr. 32, 10249 Berlin, Germany · HRB 199191 B
+
+### Earlier Reply — Nov 27, 2026 at 10:20 UTC (`richard@datarade.ai`)
 > Hi Widad,
 >
 > Sounds great! Wishing you a lot of success on Datarade!  
@@ -480,7 +669,18 @@
 
 ---
 
-# PART 2 — AI DATA FOUNDRIES (`7` Companies)
+## 24. Jinnbyte (`jinnbyte.com` — Active Supply-Side Partner Studio) — Bilal
+- **Stakeholder:** **Bilal** (`Jinnbyte`, `bilal@jinnbyte.com`)
+- **Category:** `Supply-Side Partner Studio` (Games, 3D & Software Codebases — Phone Call Completed Dec 1, 2026)
+- **Status:** **Active Partner Onboarding — Sent FRAG Games Reference Manifest, Repository Metrics & Dual Portfolio Decks on Dec 2 (`14:10 UTC`) to Structure Jinnbyte's Software + 3D Game Catalog**
+- **Gmail Message:** https://mail.google.com/mail/u/0/#inbox/1a23717562f81868
+
+### Post-Call Reference Package Sent — Dec 2, 2026 at 14:10 UTC (`widad@ring-assist.net`, To: `bilal@jinnbyte.com`, CC: `shehriyar@frag-games.com`, `ubaidullah@ring-assist.net`, Subject: `FRAG Games reference package & 3D portfolio for Jinnbyte`)
+- Attached `FRAG_Games_Unity_Codebase_Overview.md` and `FRAG_Games_Unity_Repository_Metrics.xlsx` plus both the FRAG Gameplay Deck and 3D Art Portfolio Deck so Jinnbyte can mirror the exact repository metrics and valuation structure for AI lab submissions.
+
+---
+
+# PART 2 — AI DATA FOUNDRIES (`8` Companies)
 
 ---
 
@@ -491,17 +691,31 @@
   3. **Garrett Lord** (`CEO & Co-Founder, Handshake`, `garrett@joinhandshake.com`)
 - **CC'd Stakeholder:** **Jad Jawad** (`jad.jawad@joinhandshake.com`)
 - **Category:** `AI Foundries` (Batch 1)
+- **Status:** **Call Booked & Confirmed — Monday, December 7, 2026 at 8:00 PM – 8:15 PM PKT (`Data Partnership Call` with Jackson Meier)**
 - **Action Links:**
   - Handshake AI Data Supplier Portal: https://haidatapartnerships.my.salesforce-sites.com/supplier
   - Jackson Meier's Calendar Link: https://calendar.app.google/BDLwVwBBVWiuGq9i6
 - **Gmail Messages:**
+  - Jackson Meier — Appointment Booked Mon Dec 7, 2026 @ 8:00 PM – 8:15 PM PKT (`Dec 2, 2026 at 14:41 UTC`): https://mail.google.com/mail/u/0/#inbox/1a237347325ac127
+  - Widad Reply Sending FRAG Manifest & Metrics (`Dec 2, 2026 at 14:10 UTC`): https://mail.google.com/mail/u/0/#inbox/1a237175484b68c5
   - Jackson Meier — Video Game Acquisitions Lead Reply (`Nov 23, 2026 at 05:59 UTC`): https://mail.google.com/mail/u/0/#inbox/1a206fd6fd0a0ae7
   - Emily Lubow — Gaming Manifests Intro to Jackson (`Nov 13, 2026 at 17:38 UTC`): https://mail.google.com/mail/u/0/#inbox/1a1d5fd14818205b
   - Emily Lubow — Review Update (`Nov 12, 2026 at 15:46 UTC`): https://mail.google.com/mail/u/0/#inbox/1a1d070a53a9a23a
   - Emily Lubow — Initial Qualification Reply (`Nov 4, 2026 at 17:54 UTC`): https://mail.google.com/mail/u/0/#inbox/1a1a7b3089e37201
   - Garrett Lord — CEO Team Loop-In (`Nov 4, 2026 at 12:05 UTC`): https://mail.google.com/mail/u/0/#inbox/1a1a67368ad2d10d
 
-### Latest Reply — Jackson Meier (`Nov 23, 2026 at 05:59 UTC`, `jackson.meier@joinhandshake.com`)
+### Confirmed Call Booking — Dec 2, 2026 at 14:41 UTC (`jackson.meier@joinhandshake.com`, Subject: `Appointment booked: Data Partnership Call  (Widad Kamran) @ Mon Dec 7, 2026 8pm - 8:15pm (GMT+5) (widad@ring-assist.net)`)
+> Data Partnership Call (Widad Kamran)  
+> Monday Dec 7, 2026 ⋅ 8pm – 8:15pm  
+> Pakistan Standard Time
+>
+> Booked by  
+> Widad Kamran  
+> `widad@ring-assist.net`
+>
+> Cancel or book another appointment: https://calendar.google.com/calendar/appointments/booking/AcZssZ2N7ctnInC_XsB5iIjFKBwiFsZ-TxRezRFMRY3c21BTzJhuqJM9sJc6lvgaGScLQQ1Ll2kxrJPO
+
+### Earlier Reply — Jackson Meier (`Nov 23, 2026 at 05:59 UTC`, `jackson.meier@joinhandshake.com`)
 > Hi Widad,
 >
 > Emily passed along your note. I'm Jackson, and I lead video game acquisitions at Handshake AI, where we license game source code and development history to frontier AI labs. The Unity game codebases you mentioned sound like a strong fit.
@@ -534,14 +748,28 @@
   3. **Pradeep Kumar Grandhi** (`Toloka AI`, `grandhi.pradeep@toloka.ai`) — looped in **Natalia Rayner** (Head of Proprietary & Real-Data Acquisition) & Partnerships team
   4. **Vaibhav Srivastava** (`Chief Sales Officer, Toloka AI`, `vaibhav@toloka.ai` | `+1 781-437-2198`)
 - **Category:** `AI Foundries` (Batch 1)
-- **Status:** **Hot — `Arkborne` confirmed as a strong fit + Mazan ready to send Mutual NDA via Juro**
+- **Status:** **Hot (`Pending NDA`) — `Arkborne` Confirmed as a Strong Fit + Juro Mutual NDA Prepared for `FRAG Games Private Limited` (`https://app.juro.com/tqcd8sTwiy`)**
+- **Action Link (Juro Mutual NDA):** https://app.juro.com/tqcd8sTwiy
 - **Gmail Messages:**
-  - Mazan Manzhikov — Mutual NDA via Juro (`Nov 24, 2026 at 16:17 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20e598bd2db8cd
+  - Mazan Manzhikov — Juro Mutual NDA Link Sent (`Dec 2, 2026 at 16:00 UTC`): https://mail.google.com/mail/u/0/#inbox/1a2377c96573ccee
+  - Widad Replies Sharing `FRAG Games Private Limited` Entity & Clean Titles (`Dec 2, 2026 at 14:10–14:11 UTC`): https://mail.google.com/mail/u/0/#inbox/1a237175a3620974 & https://mail.google.com/mail/u/0/#inbox/1a23718a872bc581
+  - Mazan Manzhikov — Mutual NDA via Juro Request (`Nov 24, 2026 at 16:17 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20e598bd2db8cd
   - Daniel Akinola — `Arkborne` Fit & Technical Review (`Nov 24, 2026 at 14:19 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20decefda98075
   - Pradeep Kumar Grandhi — Game Dev & Multi-Category Demand (`Nov 23, 2026 at 13:13 UTC`): https://mail.google.com/mail/u/0/#inbox/1a2088a514fa7dd8
   - Vaibhav Srivastava — CSO Intro (`Nov 23, 2026 at 04:25 UTC`): https://mail.google.com/mail/u/0/#inbox/1a206a76d71af7b5
 
-### Latest Reply #1 — Mazan Manzhikov (`Nov 24, 2026 at 16:17 UTC`, `m.manzhikov@toloka.ai`)
+### Latest Reply — Mazan Manzhikov (`Dec 2, 2026 at 16:00 UTC`, `m.manzhikov@toloka.ai`, CC: `daniel@toloka.ai`, `grandhi.pradeep@toloka.ai`, `shehriyar@frag-games.com`, `ubaidullah@ring-assist.net`)
+> Hi Widad, Shehriyar,
+>
+> Thank you for the details.
+>
+> We've prepared the mutual NDA with FRAG Games Private Limited. You can review it here: https://app.juro.com/tqcd8sTwiy
+>
+> Please feel free to leave any comments directly in the document. Once everything looks good, Shehriyar will receive a separate link for signing.
+>
+> **Kind regards, Mazan Manzhikov | Partnership Manager | Toloka AI**
+
+### Earlier Reply #1 — Mazan Manzhikov (`Nov 24, 2026 at 16:17 UTC`, `m.manzhikov@toloka.ai`)
 > Hi Widad,
 >
 > I'm Mazan, Pradeep's colleague on the Partnerships team at Toloka. I'll be handling the NDA and any further paperwork on our side.
@@ -688,14 +916,43 @@
 
 ---
 
-## 17. Shaip (`shaip.com`) — Hardik Parikh (Co-Founder & CRO)
-- **Responder:** **Hardik Parikh** (`Co-Founder & CRO, Shaip`, `hardik@shaip.com`)
+## 17. Shaip (`shaip.com`) — Anand Borge & Hardik Parikh (Co-Founder & CRO)
+- **Responders:**
+  1. **Anand Borge** (`Sr. Project Coordinator, Shaip`, `anand.b@shaip.com` | `+91 8780958984`)
+  2. **Hardik Parikh** (`Co-Founder & CRO, Shaip`, `hardik@shaip.com`)
 - **Looped-In Team:** **VendorColab** (`vendorcolab@shaip.com`)
 - **Category:** `AI Foundries` (Batch 1)
-- **Received:** `November 25, 2026 at 07:17 UTC`
-- **Gmail Message:** https://mail.google.com/mail/u/0/#inbox/1a211914e9b209c5
+- **Status:** **MNDA Template Attached (`docs/Shaip_Healthly_Vendor_MNDA_2026.docx`, `Pending NDA`) — Requested 9 Entity Fields for DocuSign Execution + Patient Geography for Medical Imaging Datasets**
+- **Archived NDA Attachment:** [`docs/Shaip_Healthly_Vendor_MNDA_2026.docx`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/Shaip_Healthly_Vendor_MNDA_2026.docx) (`01. TEMPLATE_Healthly-VENDOR NAME(Vendor)_MNDA_2026.docx`)
+- **Gmail Messages:**
+  - Anand Borge — MNDA Template Attached + 9 DocuSign Fields & Patient Geography Request (`Dec 2, 2026 at 14:20 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23720a1c107837
+  - Widad Follow-Up to `vendorcolab@shaip.com` (`Dec 2, 2026 at 14:11 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23718a8fff6a57
+  - Hardik Parikh — VendorColab Loop-In (`Nov 25, 2026 at 07:17 UTC`): https://mail.google.com/mail/u/0/#inbox/1a211914e9b209c5
 
-### Full Response Transcript
+### Latest Reply — Anand Borge (`Dec 2, 2026 at 14:20 UTC`, `anand.b@shaip.com`, CC: `vendorcolab@shaip.com`, `hardik@shaip.com`, `ubaidullah@ring-assist.net`, Attachment: `01. TEMPLATE_Healthly-VENDOR NAME(Vendor)_MNDA_2026.docx`)
+> Hi Widad,  
+> Please find our Mutual Non-Disclosure Agreement (MNDA) template attached for your review.
+>
+> Kindly review the document and share your confirmation or any comments you may have. If you agree to the terms, we will initiate the final execution process through our legal team via DocuSign.
+>
+> Additionally, to initiate the MNDA documentation, please share the following details:  
+> Required Information:
+> - Company Name
+> - Registered Address
+> - Company Email ID
+> - Phone Number
+> - Authorized Signatory Name
+> - Authorized Signatory Email
+> - Authorized Signatory Designation
+> - Type of Entity (Private Limited, LLC, LLP, etc.)
+> - Company Registration Number
+>
+> Please share samples for our evaluation. Also let me know the geography of the patients for imaging datasets.
+>
+> Regards,  
+> **Anand Borge** | Sr. Project Coordinator | Phone: +91 8780958984 | Email: `anand.b@shaip.com`
+
+### Earlier Reply — Hardik Parikh (`Nov 25, 2026 at 07:17 UTC`, `hardik@shaip.com`)
 > I am adding +VendorColab `<vendorcolab@shaip.com>` team who can take it from here
 
 ---
@@ -703,10 +960,57 @@
 ## 18. Deepen AI (`deepen.ai`) — Mohammad Musa (Founder & CEO)
 - **Responder:** **Mohammad Musa** (`Founder & CEO, Deepen AI`, `mohammad@deepen.ai` | `(650) 560-7130` · Santa Clara, CA)
 - **Category:** `AI Foundries 2` (Batch 2)
-- **Received:** `November 24, 2026 at 17:53 UTC`
-- **Gmail Message:** https://mail.google.com/mail/u/0/#inbox/1a20eb14dfc84612
+- **Status:** **Mutual NDA Sent for `FRAG Games Private Limited` (`Pending NDA`, Dec 3 `22:14 UTC`) + Invited to Onboard on Deepen Refinery (`Two-Way Blind Marketplace`)**
+- **Gmail Messages:**
+  - Mohammad Musa — Confirmed NDA Sent + Two-Way Blind Marketplace Explanation (`Dec 3, 2026 at 22:14 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23df98bdd9e45b
+  - Widad Reply Sharing `FRAG Games Private Limited` Entity & Refinery Disclosure Question (`Dec 3, 2026 at 04:41 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23a35553319e1d
+  - Mohammad Musa — Entity Details Request & Deepen Refinery Onboarding Invite (`Dec 2, 2026 at 21:08 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23896d4487688e
+  - Widad Reply Sharing 3D & Multi-Vertical Catalog Overview (`Dec 2, 2026 at 14:11 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23718a83038201
+  - Mohammad Musa — Initial Parent Company Inquiry (`Nov 24, 2026 at 17:53 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20eb14dfc84612
 
-### Full Response Transcript
+### Latest Reply — Dec 3, 2026 at 22:14 UTC (`mohammad@deepen.ai`, CC: `shehriyar@frag-games.com`, `ubaidullah@ring-assist.net`)
+> Dear Widad,
+>
+> I sent the NDA. The listings by default are two-way blind transactions. The customer does not know the vendor and the vendor does not know the customer - thats how we maintain true marketplace dynamics.
+>
+> Best,  
+> Mohammad  
+> **Mohammad Musa** | Founder & CEO | `mohammad@deepen.ai` | Company Google Voice Number: (650) 560-7130 | HQ: 2445 Augustine Dr. Suite 150, Santa Clara, CA 95054 USA | My office: 4740 14th st, Ste 3, Plano, TX 75074
+
+### Outbound Reply — Dec 3, 2026 at 04:41 UTC (`widad@ring-assist.net`, CC: `shehriyar@frag-games.com`, `ubaidullah@ring-assist.net`)
+> Hi Mohammad,
+>
+> Here are the entity and signer details for the 3D scenes and Unity repositories:
+>
+> Company legal name: FRAG Games Private Limited  
+> Registered address: 160 C, Commercial Broadway, D.H.A. Commercial Broadway, DHA, Lahore, Pakistan  
+> Signatory: Shehriyar Kamal, Director (shehriyar@frag-games.com)
+>
+> Once the mutual NDA comes over, Shehriyar (copied here) will sign it right away. Quick question before we submit listings on Deepen Refinery: when an AI lab requests access to a dataset on Refinery, do you share the buyer's company name upfront so we can make sure we do not already have a direct thread open with them?
+>
+> Best,  
+> Widad Kamran
+
+### Reply — Dec 2, 2026 at 21:08 UTC (`mohammad@deepen.ai`, CC: `shehriyar@frag-games.com`, `ubaidullah@ring-assist.net`)
+> Hi Widad,
+>
+> Please send me your company legal name and address, and the name, title and email of the person who will be signing the NDA. We will send our standard Mutual NDA shortly after receiving this information.
+>
+> Your data would be a valuable addition to Deepen Refinery's catalog. In the meantime, I invite you to apply to join the Refinery as a Data Partner. Follow these steps to join:
+> - Choose “Get Started” button
+> - Select “Sell Data”
+> - Review and accept the ToS and Privacy Policy
+> - Log-in with Google or Email
+> - Click “Your Listings” on the menu on the left
+> - Click the button on the right to request authorization to list data on the Refinery.
+>
+> Once you are onboarded, our process will proceed much quicker.
+>
+> Best regards,  
+> Mohammad  
+> **Mohammad Musa** | Founder & CEO | `mohammad@deepen.ai` | Company Google Voice Number: (650) 560-7130 | HQ: 2445 Augustine Dr. Suite 150, Santa Clara, CA 95054 USA | My office: 4740 14th st, Ste 3, Plano, TX 75074
+
+### Initial Reply — Nov 24, 2026 at 17:53 UTC (`mohammad@deepen.ai`)
 > Hi Widad,
 >
 > Who is the parent company? Can you share more details?
@@ -741,18 +1045,72 @@
 
 ---
 
-# PART 3 — AI LABS (`2` Direct Company Responders)
+## 23. Label Your Data (`labelyourdata.com` -> `rightmark.ai`) — Ann Kuss (Deputy CEO)
+- **Responder:** **Ann Kuss** (`Deputy CEO, Label Your Data`, `ann@labelyourdata.com`)
+- **Category:** `AI Foundries 2` (Batch 2 — Replied to Step 3 Wave 1 Follow-Up)
+- **Status:** **Referred Partner Licensing Marketplace `https://rightmark.ai/` (`Scouts` / `Buyers` / `Data Appraisal`)**
+- **Action Links:**
+  - Rightmark Main Portal: https://rightmark.ai/
+  - Rightmark Scouts: https://rightmark.ai/scouts/
+  - Rightmark Data Appraisal: https://rightmark.ai/appraise/
+- **Gmail Messages:**
+  - Ann Kuss — Referral to `https://rightmark.ai/` (`Dec 3, 2026 at 16:16 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23cb1b0d5ccaf1
+  - Widad Reply Accepting Intro & Checking Partner Name (`Dec 2, 2026 at 18:16 UTC`): https://mail.google.com/mail/u/0/#inbox/1a237f8852c2426c
+  - Ann Kuss — Initial Broker / Marketplace Partner Offer (`Dec 2, 2026 at 17:03 UTC`): https://mail.google.com/mail/u/0/#inbox/1a237b6770231a65
+
+### Latest Reply — Dec 3, 2026 at 16:16 UTC (`ann@labelyourdata.com`, CC: `shehriyar@frag-games.com`)
+> Hi Widad and Shehriyar,
+>
+> We checked with our partner, and they suggest you go ahead to their website (https://rightmark.ai/) directly, and choose to be a scout (https://rightmark.ai/scouts/), a buyer (https://rightmark.ai/buyers/), or appraise your data (https://rightmark.ai/appraise/).  
+> I hope this helps.
+>
+> Have a nice rest of the day,  
+> **Ann Kuss** | Deputy CEO | Label Your Data (`https://labelyourdata.com/`)
+
+### Outbound Reply — Dec 2, 2026 at 18:16 UTC (`widad@ring-assist.net`, To: `ann@labelyourdata.com`, CC: `shehriyar@frag-games.com`)
+> Hi Ann,
+>
+> Yes, an introduction would be welcome. I have copied Shehriyar (Director at our partner studio FRAG Games) so you can keep him on the thread.
+>
+> Which marketplace partner is it, by the way? We are speaking with a few licensing brokers this week and want to make sure we do not duplicate an open thread on their side.
+>
+> Thanks again,  
+> Widad Kamran
+
+### Initial Reply — Dec 2, 2026 at 17:03 UTC (`ann@labelyourdata.com`)
+> Hi Widad,
+>
+> Thank you for reaching out.
+>
+> Label Your Data focuses on data annotation, so we won't be able to support your request. However, we have a partner in our network who acts as a data broker and licensing marketplace that connects organizations, creators, and rights holders with AI labs and enterprises looking to buy proprietary, legally cleared training data.  
+> If this is something you are interested in, we can arange an introduction.
+>
+> Let me know if this is relevant to you.
+>
+> Best,  
+> **Ann Kuss** | Deputy CEO | Label Your Data
+
+---
+
+# PART 3 — AI LABS (`3` Direct Company Responders)
 
 ---
 
 ## 20. Mirage (`mirage.app`) — Sam
 - **Responder:** **Sam** (`Mirage — 3D & Interactive Game Asset AI Lab`, `hello@mirage.app`)
 - **Category:** `AI Labs 2` (Batch 2)
+- **Status:** **Shared Additional FRAG 3D Portfolio & Dataset Details Internally with Mirage Team (Dec 2, 2026)**
 - **Gmail Messages:**
+  - Confirmation After Dec 2 3D Portfolio Follow-Up (`Dec 2, 2026 at 14:12 UTC`): https://mail.google.com/mail/u/0/#inbox/1a2371931bc67ad2
+  - Widad Follow-Up Sharing FRAG 3D Portfolio Deck (`Dec 2, 2026 at 14:11 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23718ae1b7a841
   - Confirmation After Receiving FRAG Dataset Details (`Nov 24, 2026 at 10:23 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20d14ab7faef39
   - Initial Reply (`Nov 24, 2026 at 09:03 UTC`): https://mail.google.com/mail/u/0/#inbox/1a20ccb743f82d19
 
-### Latest Reply — Nov 24, 2026 at 10:23 UTC (`hello@mirage.app`)
+### Latest Reply — Dec 2, 2026 at 14:12 UTC (`hello@mirage.app`, CC: `shehriyar@frag-games.com`, `ubaidullah@ring-assist.net`)
+> Thank you for the follow-up. I've shared the additional portfolio and dataset information with our team. They'll be in touch if they're interested in learning more.  
+> Best, Sam
+
+### Earlier Reply — Nov 24, 2026 at 10:23 UTC (`hello@mirage.app`)
 > Thank you for sending the additional dataset details. I've shared the information with our team. They'll be in touch if they're interested in learning more.  
 > Best, Sam
 
@@ -773,12 +1131,83 @@
 
 ---
 
-# PART 4 — AUTOMATED TICKET RECEIPTS & CONTACT ROUTING UPDATES
+## 22. Versos AI (`versos.ai`) — Hunter Thompson
+- **Responder:** **Hunter Thompson** (`Versos AI`, `hunter@versos.ai`)
+- **Category:** `AI Labs 2` (Batch 2 — Replied to Step 2 FRAG Games Catalog)
+- **Status:** **Hot (`Pending NDA`) — Attached `VersosMutualNDA.docx` (`docs/Versos_AI_Mutual_NDA_2026.docx`) on Dec 3 (`21:20 UTC`) for `FRAG Games Private Limited` + Direct S3 Storage Sample Review for Studio-Owned Titles**
+- **Archived NDA Attachment:** [`docs/Versos_AI_Mutual_NDA_2026.docx`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/Versos_AI_Mutual_NDA_2026.docx) (`VersosMutualNDA.docx`)
+- **Gmail Messages:**
+  - Hunter Thompson — Attached `VersosMutualNDA.docx` + Direct S3 Sample Workflow (`Dec 3, 2026 at 21:20 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23dc8ad37657d9
+  - Widad Reply Confirming 100% Studio-Owned Titles & `FRAG Games Private Limited` Entity (`Dec 2, 2026 at 14:11 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23718af212bf77
+  - Hunter Thompson — Initial PoC Fit & Rights Ownership Inquiry (`Dec 1, 2026 at 21:29 UTC`): https://mail.google.com/mail/u/0/#inbox/1a23383d189ebf74
 
-1. **Tabnine (`support@tabninedesk.zendesk.com` — `AI Labs 2`, Dec 1, 2026 at 02:45 UTC):** Created Support Ticket `#53470` reviewing our Step 2 FRAG Games catalog email (https://mail.google.com/mail/u/0/#inbox/1a22f7e7568035a1).
-2. **Harvard Dataverse / IQSS (`dataverse_support@help.hmdc.harvard.edu` — `Data Aggregators 2`, Nov 24 & Dec 1, 2026):** Opened Tickets `#433234` and `#434107` for review (https://mail.google.com/mail/u/0/#inbox/1a22f7a78afeaaa2).
-3. **Poliigon (`operator@poliigon-c89f9699dbbc.intercom-mail.com` — `Data Aggregators 2`, Nov 24, 2026 at 09:14 UTC):** Auto-confirmed receipt pending human team review (https://mail.google.com/mail/u/0/#inbox/1a20cd5d0df2acae).
-4. **KitBash3D (`info@kitbash3d.com` — `Data Aggregators 2`, Nov 24, 2026 at 09:12 UTC):** Auto-confirmed message receipt (https://mail.google.com/mail/u/0/#inbox/1a20cd3bc3f861e0).
-5. **Luma AI (`hello@lumalabs.ai` — `AI Labs 2`, Nov 24, 2026 at 09:01 UTC):** Auto-confirmed receipt pending review (https://mail.google.com/mail/u/0/#inbox/1a20cc9ac1e913fb).
-6. **Playground AI / Particle.ai — Suhail Doshi (`suhail@playground.com` — `AI Labs 2`, Nov 24, 2026 at 09:01 UTC):** *"Hi there, I started a new company: particle.ai - this email is no longer in-use."* (https://mail.google.com/mail/u/0/#inbox/1a20cca457bad0ff).
-7. **Scale AI — Alexandr Wang (`alex@scale.com` — `AI Foundries`, Nov 4, 2026 at 04:14 UTC):** Inactive inbox notice noting Alex is no longer at Scale (`alexandrwangsecure@gmail.com`); Scale AI outreach re-routed to `natalie@scale.com`.
+### Latest Reply — Dec 3, 2026 at 21:20 UTC (`hunter@versos.ai`, CC: `shehriyar@frag-games.com`, `ubaidullah@ring-assist.net`, Attachment: `VersosMutualNDA.docx`)
+> Hi Widad,
+>
+> Starting with the fully studio owned titles makes sense.
+>
+> I'll send our mutual NDA so it can be signed directly with FRAG Games. Once that is in place, the next step is for us to look at a sample from one or two of the studio-owned titles. We connect directly to a partner's S3 storage for samples, so nothing needs to be sent through a file share.
+>
+> Cheers,  
+> Hunter
+
+### Outbound Reply — Dec 2, 2026 at 14:11 UTC (`widad@ring-assist.net`, To: `hunter@versos.ai`, CC: `shehriyar@frag-games.com`, `ubaidullah@ring-assist.net`)
+> Hi Hunter,
+>
+> Glad the FRAG catalog looks like a fit for Versos AI's proof of concept.
+>
+> RingAssist represents FRAG Games directly as its licensing partner. Across the 13 projects, FRAG holds full in-house ownership and AI-training rights on standalone studio titles like Arkborne, Warring Tribes, Epic of Battles History, Realms of Light, and Tales of Feorh, while a few titles involved external publishers or co-producers (such as Life in Willowdale and Dastaan). For a proof of concept, we start strictly with 100% studio-owned titles where chain of title is clean (3D art portfolio also here: https://docs.google.com/presentation/d/12OubYx8GB0FdO5-kbXdtP14PRPatWxgV6OwAn8QkPkI/edit?usp=sharing), and NDAs and licenses are signed directly with FRAG Games Private Limited (Shehriyar Kamal, Director, shehriyar@frag-games.com).
+>
+> Send over your mutual NDA whenever ready, or grab any slot with us at https://calendly.com/widad-ring-assist/30min.
+>
+> Best,  
+> Widad Kamran
+
+### Initial Reply — Dec 1, 2026 at 21:29 UTC (`hunter@versos.ai`)
+> Hi Widad,
+>
+> Thanks for sending the FRAG catalog. We are starting to work with code and 3D game data alongside our video libraries, and this could be a good fit for an early proof of concept.
+>
+> Before we get into specifics, it would help to understand the rights picture. Is RingAssist representing FRAG directly, and does FRAG hold full ownership of the code and assets for these titles, or were some built for clients?
+>
+> Cheers,  
+> Hunter
+
+---
+
+# PART 4 — AUTOMATED TICKET RECEIPTS, OOO & CONTACT ROUTING UPDATES
+
+1. **Gradient Health — Rod Greco (`rod@gradienthealth.io` — `Data Aggregators 2`, Dec 2, 2026 at 18:07 UTC):** Automated RSNA out-of-office notice (https://mail.google.com/mail/u/0/#inbox/1a237f0c48cbb961).
+2. **Tabnine (`support@tabninedesk.zendesk.com` — `AI Labs 2`, Dec 1, 2026 at 02:45 UTC):** Created Support Ticket `#53470` reviewing our Step 2 FRAG Games catalog email (https://mail.google.com/mail/u/0/#inbox/1a22f7e7568035a1).
+3. **Harvard Dataverse / IQSS (`dataverse_support@help.hmdc.harvard.edu` — `Data Aggregators 2`, Nov 24 & Dec 1, 2026):** Opened Tickets `#433234` and `#434107` for review (https://mail.google.com/mail/u/0/#inbox/1a22f7a78afeaaa2).
+4. **Poliigon (`operator@poliigon-c89f9699dbbc.intercom-mail.com` — `Data Aggregators 2`, Nov 24, 2026 at 09:14 UTC):** Auto-confirmed receipt pending human team review (https://mail.google.com/mail/u/0/#inbox/1a20cd5d0df2acae).
+5. **KitBash3D (`info@kitbash3d.com` — `Data Aggregators 2`, Nov 24, 2026 at 09:12 UTC):** Auto-confirmed message receipt (https://mail.google.com/mail/u/0/#inbox/1a20cd3bc3f861e0).
+6. **Luma AI (`hello@lumalabs.ai` — `AI Labs 2`, Nov 24, 2026 at 09:01 UTC):** Auto-confirmed receipt pending review (https://mail.google.com/mail/u/0/#inbox/1a20cc9ac1e913fb).
+7. **Playground AI / Particle.ai — Suhail Doshi (`suhail@playground.com` — `AI Labs 2`, Nov 24, 2026 at 09:01 UTC):** *"Hi there, I started a new company: particle.ai - this email is no longer in-use."* (https://mail.google.com/mail/u/0/#inbox/1a20cca457bad0ff).
+8. **Scale AI — Alexandr Wang (`alex@scale.com` — `AI Foundries`, Nov 4, 2026 at 04:14 UTC):** Inactive inbox notice noting Alex is no longer at Scale (`alexandrwangsecure@gmail.com`); Scale AI outreach re-routed to `natalie@scale.com`.
+
+---
+
+# PART 5 — DECEMBER 4, 2026 PIPELINE FUNNEL, COMPLETED / ACTIVE CALLS & 9-NDA ROLLUP
+
+## 1. Visual Pipeline Funnel (`Batch 1` + `Batch 2` Combined + `Batch 3` Staged)
+- **Stage 1 — Verified Contacts Reached:** `247` contacts across `206` unique companies (`Batch 1`: `65` contacts / `56` companies · `Batch 2`: `182` contacts / `150` companies; `211 / 211` non-responder threads completed Step 3 on Dec 2 with `0` errors · plus `328` verified `Batch 3` contacts staged across `AI Labs 3`, `AI Foundries 3`, and `Data Aggregators 3`)
+- **Stage 2 — Active Engaged Companies:** **`24` Engaged Organizations** (`12` Data Aggregators & Marketplaces + `1` Active Partner Studio [`Jinnbyte`] + `8` AI Data Foundries + `3` AI Labs)
+- **Stage 3 — Active NDA & Commercial Offer Tracks (`9` Total NDAs [`1` Signed + `8` Pending] + `2` Additional Commercial/Partnership Tracks):**
+  1. **Turing (`Project Lazarus`):** Ironclad MNDA **Signed** (`https://ironcladapp.com/public-launch/6ae5245ae48b7cf2fe2756fc`; Shehriyar Kamal handling directly with Sheldon Quadros)
+  2. **Wirestock (`Jeferson Silva` — `1a237629cf2b089c`):** DocuSign MNDA **Pending** (sent to `shehriyar@frag-games.com` for `FRAG Games Private Limited`) + Written Offer (`$5,000` upfront evaluation fee per accepted Unity project [`50%` at Term Sheet, `50%` on technical acceptance] + `50%` net licensing revenue share, non-exclusive, `100%` IP retained, starting with `Arkborne`, `Warring Tribes`, and `Sandbox Survival`)
+  3. **Toloka AI (`Mazan Manzhikov` & `Daniel Akinola` — `1a2377c96573ccee`):** Juro Mutual NDA **Pending** (`https://app.juro.com/tqcd8sTwiy` for `FRAG Games Private Limited`) + `Arkborne` confirmed strong fit
+  4. **Pewter Data (`Troy Aitken` — `1a23def825b95454`):** `eSignatures` Mutual NDA **Pending** (sent to `shehriyar@frag-games.com` for `FRAG Games Private Limited` ahead of tonight's `6:00 PM PKT` call)
+  5. **Deepen AI (`Mohammad Musa` — `1a23df98bdd9e45b`):** Standard Mutual NDA **Pending** (sent to `shehriyar@frag-games.com` for `FRAG Games Private Limited`) + Deepen Refinery Partner invite (`two-way blind` marketplace)
+  6. **Created by Humans (`Eduard Igushev` — `1a23e4fb66231099` & `1a23e599f0d28056`):** DocuSign `MNDA - Created by Humans w_ __.docx` **Pending** (sent & voided/resent for `FRAG Games Private Limited` after confirming Git code + gameplay recordings)
+  7. **Versos AI (`Hunter Thompson` — `1a23dc8ad37657d9`):** `VersosMutualNDA.docx` **Pending** ([`docs/Versos_AI_Mutual_NDA_2026.docx`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/Versos_AI_Mutual_NDA_2026.docx)) + direct S3 sample connection workflow for studio-owned titles
+  8. **SourceX (`Noah Loul` — `1a2388316fd90cdb`):** Pre-signed `SourceX_Partnerships_NDA_signed (4).pdf` **Pending Counter-Signature** ([`docs/SourceX_Partnerships_NDA_Signed_2026.pdf`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/SourceX_Partnerships_NDA_Signed_2026.pdf)) + offered reverse lab/foundry exclusion list
+  9. **Shaip (`Anand Borge` — `1a23720a1c107837`):** `01. TEMPLATE_Healthly-VENDOR NAME(Vendor)_MNDA_2026.docx` **Pending** ([`docs/Shaip_Healthly_Vendor_MNDA_2026.docx`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/Shaip_Healthly_Vendor_MNDA_2026.docx)) + requested 9 entity fields for DocuSign & patient geography on imaging datasets
+  - *Additional Commercial & Partnership Tracks:* **Origin Data Partners (`Aleksandar Perak`)** (`$350,000` non-exclusive proposal surfaced; NDA + draft agreement requested Dec 2 `1a23715b67be8af1`) & **Dekogon Studios (`Clinton Crumpler`)** (Nov 25 call completed; finder's-fee partnership on `10,000+` 3D assets & `100+` UE5 environments + Mutual NDA requested Dec 2 `1a23715bb1eab387`)
+- **Stage 4 — Buyer Calls Schedule & Status (`Shehriyar` & `Ubaidullah` Synced):**
+  - **Completed — Wed, Dec 2, 2026 · 12:00 – 12:30 PM PKT:** **Created by Humans (`Edward Igushev`)** — Completed with Shehriyar Kamal; DocuSign MNDA issued Dec 3
+  - **Completed — Thu, Dec 3, 2026 · 2:45 – 3:01 PM PKT:** **Neudata (`Stuart Broughton`)** — Approved for `AI Training Data Catalogue` (`0%` commission); Scout Provider invite link delivered to `ubaidullah@ring-assist.net` (`1a23c571a7b68d13`) & confirmed by Madeline McGovern (`1a23c580a16c4c7e`)
+  - **Active Tonight — Fri, Dec 4, 2026 · 6:00 – 6:30 PM PKT:** **Pewter Data Gaming (`Troy Aitken`)** — `https://meet.google.com/ytc-oyqe-yed` (`1a23730c22a5f39a`)
+  - **Canceled by Lawrence — Fri, Dec 4, 2026 · 7:00 – 7:30 PM PKT:** **Pewter Data Medical/Code (`Lawrence Nwajei`)** — Canceled Dec 4 at `01:34 UTC` (`1a23eb074fe88370`), leaving the `6:00 PM PKT` session with Troy Aitken active
+  - **Upcoming Confirmed — Mon, Dec 7, 2026 · 8:00 – 8:15 PM PKT:** **Handshake AI (`Jackson Meier`)** — `Data Partnership Call` (`1a237347325ac127`)
+

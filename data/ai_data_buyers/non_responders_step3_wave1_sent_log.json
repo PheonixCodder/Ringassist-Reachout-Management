@@ -1,0 +1,20 @@
+{
+  "sent_at_utc": "2026-12-02T16:57:24Z",
+  "sender": "widad@ring-assist.net (widad-ringassist)",
+  "wave": "Wave 1 (Throttled 38/day per email-marketing-bible Gate)",
+  "sent_count": 38,
+  "remaining_non_responders": 169,
+  "master_csv": "data/ai_data_buyers/non_responders_step3_sequence_ready.csv",
+  "wave1_emails": [
+    "carrol.chang@andela.com", "jeremy@andela.com", "freddie@ayadata.ai", "alex@bespokelabs.ai",
+    "greg@bespokelabs.ai", "aditya@blacksmith.sh", "info@clarifai.com", "info@claysciences.com",
+    "hello@encord.com", "charley@datacurve.ai", "serena@datacurve.ai", "data@jetbrains.com",
+    "info@dataloop.ai", "hello@datasaur.ai", "ivan@datasaur.ai", "ivan@daytona.io",
+    "hey@deccan.ai", "sales@digitaldividedata.com", "eric@encord.com", "ulrik@encord.com",
+    "adnan@folio3.com", "hello@futurebeeai.com", "sven@gitpod.io", "arie@keymakr.com",
+    "contact@kognic.com", "daniel@kognic.com", "sales@labelyourdata.com", "outreach@lakshyadigital.com",
+    "manish@learningspiral.co.in", "igor@lightly.ai", "ori@linearb.io", "hello@md.ai",
+    "hello@mindy-support.com", "sales@pareto.ai", "viktor.jarnheimer@proxify.io", "hello@quantigo.ai",
+    "derek@redbrickai.com", "shivam@redbrickai.com"
+  ]
+}

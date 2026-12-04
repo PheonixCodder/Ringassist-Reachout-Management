@@ -11,30 +11,36 @@ This repository uses a strict **4-Tier Spec-Driven + Cross-Session Memory Archit
 
 ### Phase A: Session Boot Sequence (Run at the Start of Every Session)
 Before executing any command, writing any code, or modifying any campaign, you **MUST** inspect:
-1. **[`memory/CURRENT_STATE.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/CURRENT_STATE.md)** — Know what was completed in the last session, what services/containers are running, active sequence health, and what is queued next.
-2. **[`memory/DECISIONS.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/DECISIONS.md)** — Read the immutable Architecture Decision Records (`ADR-001+`). **Never contradict, revert, or bypass a `LOCKED` ADR unless explicitly instructed by the user.**
-3. **[`memory/OUTREACH_LEDGER.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/OUTREACH_LEDGER.md)** — Check historical scraping batches, verification pass rates, sequence bounce cleanups, enrolled Apollo contacts, and AI Data Buyer replies.
-4. **[`registries/`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/registries/)** — Check the active resource registries:
+1. **[`memory/TASKS.json`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/TASKS.json) & [`docs/TASKS.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/TASKS.md)** (via `python pipelines/ops/task_tracker.py --open`) — Check all open actionable tasks (`todo`, `in_progress`, `blocked`), `parked_signoff` items (e.g., pending NDAs — **never** sign or nudge unprompted), `done` items (**never** re-ask), and `dropped` items (`ADR-008` — **never** execute, draft, or re-propose).
+2. **[`memory/CURRENT_STATE.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/CURRENT_STATE.md)** — Know what was completed in the last session, what services/containers are running, active sequence health, and what is queued next.
+3. **[`memory/DECISIONS.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/DECISIONS.md)** — Read the immutable Architecture Decision Records (`ADR-001+`). **Never contradict, revert, or bypass a `LOCKED` ADR unless explicitly instructed by the user.**
+4. **[`memory/OUTREACH_LEDGER.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/OUTREACH_LEDGER.md)** — Check historical scraping batches, verification pass rates, sequence bounce cleanups, enrolled Apollo contacts, and AI Data Buyer replies.
+5. **[`registries/`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/registries/)** — Check the active resource registries:
    - [`registries/mailboxes.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/registries/mailboxes.md) (`widad@ring-assist.net` & `ubaidullah@ring-assist.net` Apollo + Composio IDs, caps, warmup & bounce health)
-   - [`registries/apollo-sequences.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/registries/apollo-sequences.md) (`Hotels Reachouts`, `Restaurant`, and `Dental Clinics` sequence IDs, step structures, and active counts)
+   - [`registries/apollo-sequences.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/registries/apollo-sequences.md) (`Hotels Reachouts`, `Restaurant`, `Dental Clinics`, and `Aesthetic & Dermatology Clinics` sequence IDs, step structures, and active counts)
    - [`registries/sheets-and-docs.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/registries/sheets-and-docs.md) (Master Google Sheets, Tab GIDs, AI Data Buyers Responses Google Doc, FRAG Games Deck & local deliverables)
    - [`registries/calendly-and-links.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/registries/calendly-and-links.md) (Calendly booking URLs, buyer supplier portals, MNDA links & product URLs)
-5. **[`ARCHITECTURE.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/ARCHITECTURE.md) & [`specs/`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/specs/)** — Consult [`specs/01..06-*.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/specs/) before running or modifying any pipeline.
+6. **[`ARCHITECTURE.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/ARCHITECTURE.md) & [`specs/`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/specs/)** — Consult [`specs/01..07-*.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/specs/) before running or modifying any pipeline.
 
 ### Phase B: Session Execution Rules (Anti-Sprawl, Anti-Bounce & Anti-Slop)
 - **Zero Root Directory Sprawl:** Never create ad-hoc `.py`, `.csv`, `.xlsx`, `.json`, `.html`, or `.png` files at the workspace root.
   - Root is reserved strictly for: `README.md`, `AGENTS.md`, `CLAUDE.md`, `PROFILE.md`, `ARCHITECTURE.md`, `.mcp.json`, `.gitignore`, `.gitattributes`, and the top-level directories (`services/`, `pipelines/`, `registries/`, `specs/`, `memory/`, `data/`, `docs/`, `.agents/`).
 - **No One-Off Batch Scripts (`apply_batch_1..43.py` is BANNED):** All scripts in [`pipelines/`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/pipelines/) must be parameterized CLI tools accepting `--vertical`, `--region`, `--sequence`, `--input`, or `--mode`.
 - **Mandatory 6-Layer Verification Gate (`<2%` Bounce Ceiling, Target `0%`):** Never enroll any contact into an Apollo sequence or Gmail batch unless `safe_to_send == True` from [`pipelines/verification/multi_layer_verifier.py`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/pipelines/verification/multi_layer_verifier.py). Never trust Apollo's heuristic `"verified"` badge when `email_domain_catchall == True` without M365 `IfExistsResult == 0` or BounceBan `deliverable` attestation.
-- **Mandatory Copy & Deliverability Gate (`email-marketing-bible` + `humanizer`):** Every outbound sequence template or direct buyer follow-up must pass [`pipelines/copy_engine/humanizer_and_bible_linter.py`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/pipelines/copy_engine/humanizer_and_bible_linter.py) — enforcing [`services/email-marketing-bible/SKILL.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/services/email-marketing-bible/SKILL.md) cold-email thresholds (`50–125` words, `<=7`-word lowercase/clean subjects, single low-friction CTA, `<2%` hard-bounce stop gate) and [`services/humanizer/SKILL.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/services/humanizer/SKILL.md) (`26` anti-AI writing rules across Categories A–F).
+- **STRICT MANDATORY EMAIL COPY & SEQUENCE RULE (`humanizer` + `email-marketing-bible` / `email-outreach-bible` — ZERO EXCEPTIONS):**
+  - **Applies to ALL Email Writing:** Every single email draft, 1-to-1 prospect/buyer reply, follow-up, breakup note, or multi-step email sequence (across both Engine A RingAssist and Engine B AI Data Licensing) **MUST** be written by loading and strictly following **both**:
+    1. **[`humanizer`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/.agents/skills/humanizer/SKILL.md)** ([`services/humanizer/SKILL.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/services/humanizer/SKILL.md) — all `26` anti-AI writing rules across Categories A–F: zero `not X, but Y` contrasts, zero one-line dramatic closers, zero staged run-ups, zero forced triads, **zero em dashes (`—`) or en dashes (`–`)**, zero blacklisted AI words/sales fluff, zero decorative bolding, and §26 leading directly with the answer/ask on replies without re-explaining what the reader already knows).
+    2. **[`email-marketing-bible`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/.agents/skills/email-marketing-bible/SKILL.md)** (*email-outreach-bible* — [`services/email-marketing-bible/SKILL.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/services/email-marketing-bible/SKILL.md), [`references/copy.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/services/email-marketing-bible/references/copy.md), & [`references/cold-email.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/services/email-marketing-bible/references/cold-email.md): `50–125` words for cold touches / `35–90` words for breakups, `2–6` word lowercase/clean subjects `<=45` chars with zero fake `Re:`/`Fwd:`, bursty sentence lengths with a short `3–5` word line, concrete numbers/names over adjectives, single low-friction CTA, plain-text/minimal link hygiene, opt-out compliance on cold outreach, and `<2%` hard-bounce stop gate).
+  - **Programmatic Lint Gate:** Every outbound sequence template, batch email, or manual reply must pass [`pipelines/copy_engine/humanizer_and_bible_linter.py`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/pipelines/copy_engine/humanizer_and_bible_linter.py) with **zero hard errors** before staging or sending.
 
 ### Phase C: Session Shutdown Sequence
 Before concluding any session where work was performed:
-1. Update [`memory/CURRENT_STATE.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/CURRENT_STATE.md).
-2. Append batch/cleanup/reply events to [`memory/OUTREACH_LEDGER.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/OUTREACH_LEDGER.md).
-3. Record new locked rules in [`memory/DECISIONS.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/DECISIONS.md).
-4. Sync any new/updated IDs in [`registries/*.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/registries/) (and update the live [Responses Data Buyers Google Doc](https://docs.google.com/document/d/1vDBn4Ohlo2i1htc8wOv9mZw_6lm0jAAfmpA9zMWLKrs/edit) when new AI Data Buyer replies arrive).
-5. Write a chronological log in [`memory/sessions/YYYY-MM-DD-session-NNN.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/sessions/).
+1. Update [`memory/TASKS.json`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/TASKS.json) and run `python pipelines/ops/task_tracker.py --render` so [`docs/TASKS.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/TASKS.md) reflects every newly added, completed, parked, or dropped task.
+2. Update [`memory/CURRENT_STATE.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/CURRENT_STATE.md).
+3. Append batch/cleanup/reply events to [`memory/OUTREACH_LEDGER.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/OUTREACH_LEDGER.md).
+4. Record new locked rules in [`memory/DECISIONS.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/DECISIONS.md).
+5. Sync any new/updated IDs in [`registries/*.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/registries/) (and update the live [Responses Data Buyers Google Doc](https://docs.google.com/document/d/1vDBn4Ohlo2i1htc8wOv9mZw_6lm0jAAfmpA9zMWLKrs/edit) when new AI Data Buyer replies arrive).
+6. Write a chronological log in [`memory/sessions/YYYY-MM-DD-session-NNN.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/sessions/).
 
 ---
 
@@ -74,6 +80,7 @@ C:\Users\ubaid\OneDrive\Desktop\ringassist\
 │       └── brand/, design*, slides/ # Presentation & design skills
 │
 ├── memory/                          # Tier 2A: Cross-Session Memory & Audit Ledger
+│   ├── TASKS.json                   # Canonical anti-amnesia task ledger (ADR-007 & ADR-008)
 │   ├── CURRENT_STATE.md             # Live snapshot of active sequences, deals & next actions
 │   ├── DECISIONS.md                 # Immutable Architecture Decision Records (ADR-001+)
 │   ├── OUTREACH_LEDGER.md           # Chronological ledger of batches, sequence cleanups & replies
@@ -85,7 +92,8 @@ C:\Users\ubaid\OneDrive\Desktop\ringassist\
 │   ├── 03-enrichment-and-personalization.md
 │   ├── 04-apollo-sequence-operations.md
 │   ├── 05-composio-workspace-sync.md
-│   └── 06-copy-and-deliverability-gates.md
+│   ├── 06-copy-and-deliverability-gates.md
+│   └── 07-cross-session-task-tracking.md
 │
 ├── registries/                      # Tier 3: Live Multi-Resource Registries
 │   ├── mailboxes.md                 # Widad & Ubaidullah Apollo + Composio Gmail accounts
@@ -106,6 +114,7 @@ C:\Users\ubaid\OneDrive\Desktop\ringassist\
 │
 ├── pipelines/                       # Tier 4B: Modular, Parameterized CLI Pipelines
 │   ├── config/settings.py           # Central settings, registries, endpoints & thresholds
+│   ├── ops/task_tracker.py          # Anti-amnesia task tracker CLI (renders docs/TASKS.md)
 │   ├── scraping/maps_lead_scraper.py
 │   ├── enrichment/lead_enricher.py
 │   ├── verification/multi_layer_verifier.py
@@ -114,6 +123,7 @@ C:\Users\ubaid\OneDrive\Desktop\ringassist\
 │   └── composio_sync/workspace_manager.py
 │
 ├── docs/                            # Curated Deal Deliverables, Buyer Replies & Playbooks
+│   ├── TASKS.md                     # Auto-rendered master cross-session task dashboard
 │   ├── AI_DATA_BUYERS_REPLIES.md    # Local mirror of Google Doc 1vDBn4Ohlo2i1htc8wOv9mZw_6lm0jAAfmpA9zMWLKrs
 │   ├── FRAG_Games_Unity_Codebase_Overview.md
 │   ├── FRAG_Games_Unity_Repository_Metrics.xlsx

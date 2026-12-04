@@ -36,6 +36,7 @@ UPSTREAM_SERVICE_REPOS = {
     "email-verifier": "https://github.com/umuterturk/email-verifier.git",
     "email-marketing-bible": "https://github.com/CosmoBlk/email-marketing-bible.git",
     "humanizer": "https://github.com/blader/humanizer.git",
+    "opengtm": "https://github.com/debpalash/OpenGTM.git",
 }
 
 BOUNCEBAN_CACHE_PATH = CACHE_DIR / "bounceban_cache.json"

@@ -1,0 +1,41 @@
+{
+  "sent_at_utc": "2026-12-02T14:11:45Z",
+  "sender_account": "widad-ringassist (widad@ring-assist.net)",
+  "total_sent": 24,
+  "excluded_per_instruction": [
+    "#17 Turing (explicitly excluded by user)",
+    "#24 Non-Responder Sequence Template (template only — awaiting target list & explicit send confirmation)"
+  ],
+  "calendly_availability_sync": {
+    "event_type_uri": "https://api.calendly.com/event_types/6b5baddb-758a-464e-a42b-2f505e1ded7e",
+    "scheduling_url": "https://calendly.com/widad-ring-assist/30min",
+    "timezone": "Asia/Karachi",
+    "synced_window": "2026-12-03 through 2026-12-16 matched strictly to https://calendly.com/shehriyar/30min (<= 20:30 PKT) with 4 buyer-call buffers carved out"
+  },
+  "sent_messages": [
+    {"num": "1", "company": "Created by Humans", "to": ["igushev@createdbyhumans.ai"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a20cd4d63363094", "sent_message_id": "1a23715b65a1cad4"},
+    {"num": "2", "company": "Wirestock", "to": ["jeferson@wirestock.io"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a20d1413ada4ef2", "sent_message_id": "1a23715b71cd5424"},
+    {"num": "3", "company": "Origin Data Partners", "to": ["alek@origindatapartners.com"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a2136b06a106149", "sent_message_id": "1a23715b67be8af1"},
+    {"num": "4A", "company": "Pewter Data (Troy Aitken)", "to": ["troy@pewterdata.com"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a1c064ce1ce9d31", "sent_message_id": "1a23717446eecb1b"},
+    {"num": "4B", "company": "Pewter Data (Lawrence Nwajei)", "to": ["lawrence@pewterdata.com"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a1ea09f6ead9e8f", "sent_message_id": "1a23715b762a3d3d"},
+    {"num": "5", "company": "Dekogon Studios", "to": ["clinton@dekogon.com"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a23715bb1eab387", "sent_message_id": "1a23715bb1eab387"},
+    {"num": "6", "company": "Neudata", "to": ["stuartbroughton@neudata.co"], "cc": ["rado@neudata.co", "dean@neudata.co", "sondra@neudata.co", "shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a20dddec2e4f212", "sent_message_id": "1a2371745f153ebb"},
+    {"num": "7", "company": "SourceX", "to": ["noah@sourcex.si", "jeanie@sourcex.si"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a1c06447e4799c5", "sent_message_id": "1a23715bc3a7dbc8"},
+    {"num": "8", "company": "Datarade", "to": ["richard@datarade.ai"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a1a4c446917eada", "sent_message_id": "1a23715bd441b404"},
+    {"num": "9", "company": "Polyshares", "to": ["ryan@polyshares.com", "larissa@polyshares.com", "john.alfred@polyshares.com", "clinton@polyshares.com"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a1a4c3ed14f9d45", "sent_message_id": "1a237174baedeac2"},
+    {"num": "10", "company": "Protege", "to": ["ethan.fischler@withprotege.ai"], "cc": ["ubaidullah@ring-assist.net"], "thread_id": "1a1c0644f7d012d0", "sent_message_id": "1a237174439f33fa"},
+    {"num": "11", "company": "PARA AI Labs", "to": ["prince@parailabs.in"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a1a4c40c8c02554", "sent_message_id": "1a23717505214333"},
+    {"num": "12", "company": "vLex / Clio", "to": ["lluis.faus@clio.com"], "cc": ["ubaidullah@ring-assist.net"], "thread_id": "1a23717513b3788a", "sent_message_id": "1a23717513b3788a"},
+    {"num": "13", "company": "Jinnbyte", "to": ["bilal@jinnbyte.com"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "attachments": ["FRAG_Games_Unity_Codebase_Overview.md", "FRAG_Games_Unity_Repository_Metrics.xlsx"], "thread_id": "1a23717562f81868", "sent_message_id": "1a23717562f81868"},
+    {"num": "14", "company": "Handshake AI", "to": ["jackson.meier@joinhandshake.com"], "cc": ["ehaines@joinhandshake.com", "shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "attachments": ["FRAG_Games_Unity_Codebase_Overview.md", "FRAG_Games_Unity_Repository_Metrics.xlsx"], "thread_id": "1a1a4c3de058e40b", "sent_message_id": "1a237175484b68c5"},
+    {"num": "15A", "company": "Toloka AI (Mazan Manzhikov)", "to": ["m.manzhikov@toloka.ai"], "cc": ["grandhi.pradeep@toloka.ai", "daniel@toloka.ai", "shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a1c097cd108caa8", "sent_message_id": "1a237175a3620974"},
+    {"num": "15B", "company": "Toloka AI (Daniel Akinola)", "to": ["daniel@toloka.ai"], "cc": ["grandhi.pradeep@toloka.ai", "m.manzhikov@toloka.ai", "shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a1c097cd108caa8", "sent_message_id": "1a23718a872bc581"},
+    {"num": "16", "company": "micro1", "to": ["tommy@micro1.ai"], "cc": ["aanikh@micro1.ai", "shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a1c06413469b248", "sent_message_id": "1a23718a83636952"},
+    {"num": "18", "company": "Shaip", "to": ["vendorcolab@shaip.com"], "cc": ["hardik@shaip.com", "ubaidullah@ring-assist.net"], "thread_id": "1a1a4c428d3c80fc", "sent_message_id": "1a23718a8fff6a57"},
+    {"num": "19", "company": "Deepen AI", "to": ["mohammad@deepen.ai"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a20cd832eb79854", "sent_message_id": "1a23718a83038201"},
+    {"num": "20", "company": "SuperAnnotate", "to": ["leo@superannotate.com"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a1c0643f303074d", "sent_message_id": "1a23718afbe71f7d"},
+    {"num": "21", "company": "Mirage", "to": ["hello@mirage.app"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a20cca460f30904", "sent_message_id": "1a23718ae1b7a841"},
+    {"num": "22", "company": "Physna", "to": ["ppowers@physna.com"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a20cd68311be611", "sent_message_id": "1a23718ae5ee5c51"},
+    {"num": "23", "company": "Versos AI", "to": ["hunter@versos.ai"], "cc": ["shehriyar@frag-games.com", "ubaidullah@ring-assist.net"], "thread_id": "1a20cd4e6abf0ad3", "sent_message_id": "1a23718af212bf77"}
+  ]
+}

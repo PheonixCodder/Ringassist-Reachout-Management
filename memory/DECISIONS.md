@@ -32,10 +32,10 @@
 
 ---
 
-## ADR-005: Mandatory `email-marketing-bible` + `humanizer` Pre-Send Copy & Deliverability Gate
-- **Date:** `2026-12-01`
+## ADR-005: Strict Universal `humanizer` + `email-marketing-bible` (`email-outreach-bible`) Copy & Sequence Rule
+- **Date:** `2026-12-01` (Strengthened `2026-12-02`)
 - **Status:** `LOCKED`
-- **Decision:** Both [`services/email-marketing-bible`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/services/email-marketing-bible) and [`services/humanizer`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/services/humanizer) are registered in `.agents/skills/` and enforced programmatically by [`pipelines/copy_engine/humanizer_and_bible_linter.py`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/pipelines/copy_engine/humanizer_and_bible_linter.py) across all outbound sequence templates and manual prospect follow-ups.
+- **Decision:** Every single email copy draft, 1-to-1 reply, follow-up, or multi-step sequence across RingAssist and AI Data Licensing **MUST** be written strictly according to both [`humanizer`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/.agents/skills/humanizer/SKILL.md) (`26` anti-AI rules, zero em/en dashes, zero `not X but Y` contrasts, zero forced triads, zero AI buzzwords, §26 no context re-explanation in replies) and [`email-marketing-bible`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/.agents/skills/email-marketing-bible/SKILL.md) (`email-outreach-bible`: [`copy.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/services/email-marketing-bible/references/copy.md) + [`cold-email.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/services/email-marketing-bible/references/cold-email.md)), and validated via [`pipelines/copy_engine/humanizer_and_bible_linter.py`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/pipelines/copy_engine/humanizer_and_bible_linter.py) before staging or sending.
 
 ---
 
@@ -43,3 +43,27 @@
 - **Date:** `2026-12-01`
 - **Status:** `LOCKED`
 - **Decision:** Every inbound reply from AI Labs, AI Data Foundries, and Data Aggregators on `widad@ring-assist.net` must be recorded verbatim (with UTC timestamps, responder emails, action links, and Gmail `#inbox/<messageId>` links) in both [`docs/AI_DATA_BUYERS_REPLIES.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/AI_DATA_BUYERS_REPLIES.md) and [Responses Data Buyers (Google Doc)](https://docs.google.com/document/d/1vDBn4Ohlo2i1htc8wOv9mZw_6lm0jAAfmpA9zMWLKrs/edit).
+
+---
+
+## ADR-007: Cross-Session Anti-Amnesia Task Tracking System (`memory/TASKS.json` -> `docs/TASKS.md`)
+- **Date:** `2026-12-04`
+- **Status:** `LOCKED`
+- **Decision:** [`memory/TASKS.json`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/memory/TASKS.json) is the canonical machine-readable task ledger for all Engine A (RingAssist) and Engine B (AI Data Licensing) tasks, governed by [`specs/07-cross-session-task-tracking.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/specs/07-cross-session-task-tracking.md) and managed via [`pipelines/ops/task_tracker.py`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/pipelines/ops/task_tracker.py) which deterministically renders [`docs/TASKS.md`](file:///C:/Users/ubaid/OneDrive/Desktop/ringassist/docs/TASKS.md). Every session MUST inspect `memory/TASKS.json` (`python pipelines/ops/task_tracker.py --open`) during **Phase A (Session Boot)** and re-render `docs/TASKS.md` (`python pipelines/ops/task_tracker.py --render`) during **Phase C (Session Shutdown)**. Agents must NEVER re-ask about `done` tasks, NEVER touch `parked_signoff` NDAs without explicit authorization, and NEVER execute or re-propose `dropped` tasks.
+
+---
+
+## ADR-008: Permanent Scope Exclusions & Operator-Completed Task Locks (`2026-12-04`)
+- **Date:** `2026-12-04`
+- **Status:** `LOCKED`
+- **Decision:** Per explicit operator directive on `2026-12-04`:
+  1. **Permanently Dropped (`status: "dropped"` — NEVER execute, draft, or re-suggest):**
+     - `TASK-023`: Reply/engagement with **Mineers Smile Center** (`info@mineersmilecenter.com`).
+     - `TASK-024`: **8-Slide Medical Imaging & Legal Sample Dataset Manifest Deck** (belonged to someone else on the call, not our team).
+     - `TASK-025`: **Turning OFF TrulyInbox synthetic warmup** on `widad@ring-assist.net` & `ubaidullah@ring-assist.net` (warmup deliberately kept ON with Gmail filters configured by operator).
+  2. **Locked Completed by Operator (`status: "done"` — NEVER re-ask):**
+     - `TASK-014`: Activating **Aesthetic & Dermatology Clinics** (`6b11060dd5f6ba001c69e382` — live `active: true`).
+     - `TASK-015`: **DKIM / DMARC / Deliverability, Warmup & Apollo Plan**.
+     - `TASK-016`: **Formal Meeting Minutes** (`Created by Humans` & `Neudata`).
+     - `TASK-017`: **WhatsApp Bot OTP Whitelisting with Hasnain** (operator confirmed whitelisted).
+     - `TASK-018` & `TASK-019`: **RingAssist <-> FRAG Games written back-to-back agreement** and **FRAG / Jinnbyte / Hider Studios supply & technical housekeeping**.

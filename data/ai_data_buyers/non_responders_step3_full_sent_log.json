@@ -1,0 +1,1435 @@
+{
+  "completed_at_utc": "2026-12-02T18:08:06Z",
+  "sender": "widad@ring-assist.net (widad-ringassist)",
+  "total_step3_sent": 211,
+  "wave1_count": 38,
+  "waves2_to_4_count": 173,
+  "bounces": 0,
+  "errors": 0,
+  "wave1_emails": [
+    "carrol.chang@andela.com",
+    "jeremy@andela.com",
+    "freddie@ayadata.ai",
+    "alex@bespokelabs.ai",
+    "greg@bespokelabs.ai",
+    "aditya@blacksmith.sh",
+    "info@clarifai.com",
+    "info@claysciences.com",
+    "hello@encord.com",
+    "charley@datacurve.ai",
+    "serena@datacurve.ai",
+    "data@jetbrains.com",
+    "info@dataloop.ai",
+    "hello@datasaur.ai",
+    "ivan@datasaur.ai",
+    "ivan@daytona.io",
+    "hey@deccan.ai",
+    "sales@digitaldividedata.com",
+    "eric@encord.com",
+    "ulrik@encord.com",
+    "adnan@folio3.com",
+    "hello@futurebeeai.com",
+    "sven@gitpod.io",
+    "arie@keymakr.com",
+    "contact@kognic.com",
+    "daniel@kognic.com",
+    "sales@labelyourdata.com",
+    "outreach@lakshyadigital.com",
+    "manish@learningspiral.co.in",
+    "igor@lightly.ai",
+    "ori@linearb.io",
+    "hello@md.ai",
+    "hello@mindy-support.com",
+    "sales@pareto.ai",
+    "viktor.jarnheimer@proxify.io",
+    "hello@quantigo.ai",
+    "derek@redbrickai.com",
+    "shivam@redbrickai.com"
+  ],
+  "waves2_to_4_messages": {
+    "admin@kaedim3d.com": {
+      "email": "admin@kaedim3d.com",
+      "salutation": "Konstantina",
+      "thread_id": "1a20cc99bd1a1819",
+      "sent_message_id": "1a237ed6d18f5577",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:03:57Z"
+    },
+    "aidan@cohere.com": {
+      "email": "aidan@cohere.com",
+      "salutation": "Aidan",
+      "thread_id": "1a20cc8061a2d1cd",
+      "sent_message_id": "1a237ed6c5cdb12f",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:03:57Z"
+    },
+    "ajay@genmo.ai": {
+      "email": "ajay@genmo.ai",
+      "salutation": "Ajay",
+      "thread_id": "1a20cc891457d097",
+      "sent_message_id": "1a237ed6c15ee9cb",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:03:57Z"
+    },
+    "alan@hume.ai": {
+      "email": "alan@hume.ai",
+      "salutation": "Alan",
+      "thread_id": "1a20cca017b4b4ea",
+      "sent_message_id": "1a237ed6d863aaa4",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:03:57Z"
+    },
+    "alejandro@spline.design": {
+      "email": "alejandro@spline.design",
+      "salutation": "Alejandro",
+      "thread_id": "1a20cc776580a31a",
+      "sent_message_id": "1a237ed7774777b9",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:03:59Z"
+    },
+    "alex@snorkel.ai": {
+      "email": "alex@snorkel.ai",
+      "salutation": "Alex",
+      "thread_id": "1a1a4c43e9dde9b8",
+      "sent_message_id": "1a237ed7292fcb70",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:03:59Z"
+    },
+    "alexius.wronka@invisible.co": {
+      "email": "alexius.wronka@invisible.co",
+      "salutation": "Alexius",
+      "thread_id": "1a1c064642cdf3f0",
+      "sent_message_id": "1a237ed750755b5e",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:03:59Z"
+    },
+    "alistair.pullen@cosine.sh": {
+      "email": "alistair.pullen@cosine.sh",
+      "salutation": "Alistair",
+      "thread_id": "1a20cc7c1a1911ff",
+      "sent_message_id": "1a237ed776defeb2",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:03:59Z"
+    },
+    "allan@robinai.com": {
+      "email": "allan@robinai.com",
+      "salutation": "Allan",
+      "thread_id": "1a1c09818734c19a",
+      "sent_message_id": "1a237ed79216744d",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:00Z"
+    },
+    "anand@patronus.ai": {
+      "email": "anand@patronus.ai",
+      "salutation": "Anand",
+      "thread_id": "1a1a4c44f9570f93",
+      "sent_message_id": "1a237ed7b9295297",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:00Z"
+    },
+    "anastasis@runwayml.com": {
+      "email": "anastasis@runwayml.com",
+      "salutation": "Anastasis",
+      "thread_id": "1a20cc73bf124632",
+      "sent_message_id": "1a237ed7fbea9e98",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:01Z"
+    },
+    "andreas@sloyd.ai": {
+      "email": "andreas@sloyd.ai",
+      "salutation": "Andreas",
+      "thread_id": "1a20cc8bbb82bef5",
+      "sent_message_id": "1a237ed7cec1fa99",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:01Z"
+    },
+    "andrew@prometheanai.com": {
+      "email": "andrew@prometheanai.com",
+      "salutation": "Andrew",
+      "thread_id": "1a20cc8e2dbcfaf8",
+      "sent_message_id": "1a237ed8145f1e1d",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:03Z"
+    },
+    "anna@vana.org": {
+      "email": "anna@vana.org",
+      "salutation": "Anna",
+      "thread_id": "1a20cd3ae6b8ce4f",
+      "sent_message_id": "1a237ed810b3b7d0",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:03Z"
+    },
+    "ashish@essential.ai": {
+      "email": "ashish@essential.ai",
+      "salutation": "Ashish",
+      "thread_id": "1a20cc81369f062e",
+      "sent_message_id": "1a237ed859bc02e1",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:04Z"
+    },
+    "brendan@mercor.com": {
+      "email": "brendan@mercor.com",
+      "salutation": "Brendan",
+      "thread_id": "1a1a4c3d62f94727",
+      "sent_message_id": "1a237ed8462eca9d",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:04Z"
+    },
+    "brian@voxel51.com": {
+      "email": "brian@voxel51.com",
+      "salutation": "Brian",
+      "thread_id": "1a20cd7c55b1de30",
+      "sent_message_id": "1a237ed8d434e322",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:05Z"
+    },
+    "bruce@oceanprotocol.com": {
+      "email": "bruce@oceanprotocol.com",
+      "salutation": "Bruce",
+      "thread_id": "1a20cd3bcf6b8e56",
+      "sent_message_id": "1a237ed8cceebc7d",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:05Z"
+    },
+    "carlos@afterquery.com": {
+      "email": "carlos@afterquery.com",
+      "salutation": "Carlos",
+      "thread_id": "1a1a4c41d1208f39",
+      "sent_message_id": "1a237ed93fe489e0",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:07Z"
+    },
+    "chad@thoughtbot.com": {
+      "email": "chad@thoughtbot.com",
+      "salutation": "Chad",
+      "thread_id": "1a20cda79cba8e31",
+      "sent_message_id": "1a237ed8f4b55366",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:07Z"
+    },
+    "charles@reallusion.com": {
+      "email": "charles@reallusion.com",
+      "salutation": "Charles",
+      "thread_id": "1a20cd69236d925b",
+      "sent_message_id": "1a237ed94a89fb2a",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:07Z"
+    },
+    "christina.ciccariello@datavant.com": {
+      "email": "christina.ciccariello@datavant.com",
+      "salutation": "Christina",
+      "thread_id": "1a1c097a922da8f9",
+      "sent_message_id": "1a237ed95228087a",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:08Z"
+    },
+    "contact@dataoceanai.com": {
+      "email": "contact@dataoceanai.com",
+      "salutation": "DataOcean team",
+      "thread_id": "1a1c0982849db626",
+      "sent_message_id": "1a237ed961a1e42e",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:08Z"
+    },
+    "contact@modl.ai": {
+      "email": "contact@modl.ai",
+      "salutation": "Christoffer",
+      "thread_id": "1a20cc93a1ea70bf",
+      "sent_message_id": "1a237ed9a45fb663",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:09Z"
+    },
+    "contact@soulhq.ai": {
+      "email": "contact@soulhq.ai",
+      "salutation": "Dilip",
+      "thread_id": "1a20cd862974a177",
+      "sent_message_id": "1a237ed9d19a1f2a",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:09Z"
+    },
+    "cristobal@runwayml.com": {
+      "email": "cristobal@runwayml.com",
+      "salutation": "Cristobal",
+      "thread_id": "1a20cc72fb28fbef",
+      "sent_message_id": "1a237ed9ee04d7b2",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:10Z"
+    },
+    "dan@mode.inc": {
+      "email": "dan@mode.inc",
+      "salutation": "Dan",
+      "thread_id": "1a1a4c3e86d6f88c",
+      "sent_message_id": "1a237ed9e60d192e",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:10Z"
+    },
+    "daniela@defined.ai": {
+      "email": "daniela@defined.ai",
+      "salutation": "Daniela",
+      "thread_id": "1a1a4c42daa24d79",
+      "sent_message_id": "1a237eda2f999948",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:11Z"
+    },
+    "data@daz3d.com": {
+      "email": "data@daz3d.com",
+      "salutation": "Jessica",
+      "thread_id": "1a20cd6a2eb4f08a",
+      "sent_message_id": "1a237eda593cc998",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:11Z"
+    },
+    "data@unicourt.com": {
+      "email": "data@unicourt.com",
+      "salutation": "UniCourt team",
+      "thread_id": "1a20cd591dd7c0db",
+      "sent_message_id": "1a237eda7fcce378",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:12Z"
+    },
+    "david@sakana.ai": {
+      "email": "david@sakana.ai",
+      "salutation": "David",
+      "thread_id": "1a20cc81e9a35cdc",
+      "sent_message_id": "1a237eda9708f64c",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:12Z"
+    },
+    "david@segmed.ai": {
+      "email": "david@segmed.ai",
+      "salutation": "David",
+      "thread_id": "1a1c0977225c1766",
+      "sent_message_id": "1a237edabe81f95b",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:13Z"
+    },
+    "dean@decart.ai": {
+      "email": "dean@decart.ai",
+      "salutation": "Dean",
+      "thread_id": "1a20cc715062eaea",
+      "sent_message_id": "1a237edac07cd771",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:14Z"
+    },
+    "demi@pika.art": {
+      "email": "demi@pika.art",
+      "salutation": "Demi",
+      "thread_id": "1a20cc7824708c08",
+      "sent_message_id": "1a237edae2526f60",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:14Z"
+    },
+    "devinmarsh@surgehq.ai": {
+      "email": "devinmarsh@surgehq.ai",
+      "salutation": "Devin",
+      "thread_id": "1a1c0647e7686a38",
+      "sent_message_id": "1a237edb1ac2b419",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:15Z"
+    },
+    "dmandell@shutterstock.com": {
+      "email": "dmandell@shutterstock.com",
+      "salutation": "Daniel",
+      "thread_id": "1a1c06494c599a45",
+      "sent_message_id": "1a237edb566d62ed",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:16Z"
+    },
+    "dmitriy@thehive.ai": {
+      "email": "dmitriy@thehive.ai",
+      "salutation": "Dmitriy",
+      "thread_id": "1a20cd7948a39b07",
+      "sent_message_id": "1a237edb811645f8",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:17Z"
+    },
+    "dori@simpleclosure.com": {
+      "email": "dori@simpleclosure.com",
+      "salutation": "Dori",
+      "thread_id": "1a1a4c409de9c279",
+      "sent_message_id": "1a237edb98073ba6",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:17Z"
+    },
+    "eborgnia@relace.ai": {
+      "email": "eborgnia@relace.ai",
+      "salutation": "Eitan",
+      "thread_id": "1a20cc96d7b93038",
+      "sent_message_id": "1a237edbb0962e67",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:18Z"
+    },
+    "edwin@surgehq.ai": {
+      "email": "edwin@surgehq.ai",
+      "salutation": "Edwin",
+      "thread_id": "1a1a4c43a40dc31e",
+      "sent_message_id": "1a237edbeda46334",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:19Z"
+    },
+    "eiso@poolside.ai": {
+      "email": "eiso@poolside.ai",
+      "salutation": "Eiso",
+      "thread_id": "1a1c097feacd7100",
+      "sent_message_id": "1a237edc5f167432",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:20Z"
+    },
+    "elliott@dandelionhealth.ai": {
+      "email": "elliott@dandelionhealth.ai",
+      "salutation": "Elliott",
+      "thread_id": "1a1c0979fd3783f4",
+      "sent_message_id": "1a237edc5004f7d9",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:20Z"
+    },
+    "eno@factory.ai": {
+      "email": "eno@factory.ai",
+      "salutation": "Eno",
+      "thread_id": "1a20cc7b533c91da",
+      "sent_message_id": "1a237edc4ea1ce1e",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:20Z"
+    },
+    "erez@tasq.ai": {
+      "email": "erez@tasq.ai",
+      "salutation": "Erez",
+      "thread_id": "1a20cd7a56d6a734",
+      "sent_message_id": "1a237edc99267688",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:21Z"
+    },
+    "eric@tempus.com": {
+      "email": "eric@tempus.com",
+      "salutation": "Eric",
+      "thread_id": "1a20cd5bdd36fe08",
+      "sent_message_id": "1a237edcd8931f11",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:22Z"
+    },
+    "erik@centaurlabs.com": {
+      "email": "erik@centaurlabs.com",
+      "salutation": "Erik",
+      "thread_id": "1a1c0978703fa407",
+      "sent_message_id": "1a237edcfc818991",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:22Z"
+    },
+    "ethan@meshy.ai": {
+      "email": "ethan@meshy.ai",
+      "salutation": "Ethan",
+      "thread_id": "1a20cd5da2cf0157",
+      "sent_message_id": "1a237edd0ad6893a",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:23Z"
+    },
+    "fabrice.tocco@dawex.com": {
+      "email": "fabrice.tocco@dawex.com",
+      "salutation": "Fabrice",
+      "thread_id": "1a20cd36ee7bf334",
+      "sent_message_id": "1a237edd4d24a5bf",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:24Z"
+    },
+    "gabe@harvey.ai": {
+      "email": "gabe@harvey.ai",
+      "salutation": "Gabe",
+      "thread_id": "1a1c09808314a611",
+      "sent_message_id": "1a237edd7b899b64",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:25Z"
+    },
+    "gavin@pacerpro.com": {
+      "email": "gavin@pacerpro.com",
+      "salutation": "Gavin",
+      "thread_id": "1a20cd6392dacd37",
+      "sent_message_id": "1a237edda9f9d91b",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:25Z"
+    },
+    "guy@tessl.io": {
+      "email": "guy@tessl.io",
+      "salutation": "Guy",
+      "thread_id": "1a20cc7e5c94b7f3",
+      "sent_message_id": "1a237eddb2aed9c2",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:25Z"
+    },
+    "hanne.gregg@welocalize.com": {
+      "email": "hanne.gregg@welocalize.com",
+      "salutation": "Hanne",
+      "thread_id": "1a1a4c46260f4b3c",
+      "sent_message_id": "1a237eddffe0cf5a",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:26Z"
+    },
+    "hello@chocofur.com": {
+      "email": "hello@chocofur.com",
+      "salutation": "Lech",
+      "thread_id": "1a20cd47af44c70b",
+      "sent_message_id": "1a237ede16abb6ef",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:27Z"
+    },
+    "hello@dimensiva.com": {
+      "email": "hello@dimensiva.com",
+      "salutation": "Nicola",
+      "thread_id": "1a20cd4b2dda6d52",
+      "sent_message_id": "1a237ede31547af5",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:28Z"
+    },
+    "hello@g2i.co": {
+      "email": "hello@g2i.co",
+      "salutation": "Gabriel",
+      "thread_id": "1a1c098302ee2314",
+      "sent_message_id": "1a237ede340dd2e8",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:29Z"
+    },
+    "hello@harrison.ai": {
+      "email": "hello@harrison.ai",
+      "salutation": "Aengus",
+      "thread_id": "1a20cc82de625e99",
+      "sent_message_id": "1a237ede7a89ac53",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:29Z"
+    },
+    "hello@narrative.io": {
+      "email": "hello@narrative.io",
+      "salutation": "Narrative team",
+      "thread_id": "1a20cd5aeafcf497",
+      "sent_message_id": "1a237edea54eec41",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:30Z"
+    },
+    "hello@nomad-data.com": {
+      "email": "hello@nomad-data.com",
+      "salutation": "Brad",
+      "thread_id": "1a20cd508d7f155e",
+      "sent_message_id": "1a237edec0710ac3",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:04:30Z"
+    },
+    "hello@segments.ai": {
+      "email": "hello@segments.ai",
+      "salutation": "Bert",
+      "thread_id": "1a20cd9b16504a3e",
+      "sent_message_id": "1a237eed1b249cbe",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:27Z"
+    },
+    "hello@sequence.work": {
+      "email": "hello@sequence.work",
+      "salutation": "Sequence team",
+      "thread_id": "1a20cda5710723e0",
+      "sent_message_id": "1a237eed0df929ff",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:27Z"
+    },
+    "hello@sloyd.ai": {
+      "email": "hello@sloyd.ai",
+      "salutation": "Aviad",
+      "thread_id": "1a20cc8ae4f64a1e",
+      "sent_message_id": "1a237eece70bd43a",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:27Z"
+    },
+    "hello@spline.design": {
+      "email": "hello@spline.design",
+      "salutation": "Spline team",
+      "thread_id": "1a20cd5fba80529d",
+      "sent_message_id": "1a237eed17018875",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:28Z"
+    },
+    "hello@storyblocks.com": {
+      "email": "hello@storyblocks.com",
+      "salutation": "TJ",
+      "thread_id": "1a20cd5737a3601a",
+      "sent_message_id": "1a237eedbd9b9b1d",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:30Z"
+    },
+    "hello@supervisely.com": {
+      "email": "hello@supervisely.com",
+      "salutation": "Deep",
+      "thread_id": "1a20cd9435eb2d70",
+      "sent_message_id": "1a237eed6eca481e",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:30Z"
+    },
+    "hello@syapse.com": {
+      "email": "hello@syapse.com",
+      "salutation": "Ken",
+      "thread_id": "1a20cd61c1cb1e46",
+      "sent_message_id": "1a237eed67ca7e5f",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:30Z"
+    },
+    "hello@terminal.io": {
+      "email": "hello@terminal.io",
+      "salutation": "Clay",
+      "thread_id": "1a20cda69c2c4cff",
+      "sent_message_id": "1a237eed6cfaa7cc",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:30Z"
+    },
+    "hello@v7labs.com": {
+      "email": "hello@v7labs.com",
+      "salutation": "Alberto",
+      "thread_id": "1a20cd9158e7ed8a",
+      "sent_message_id": "1a237eeddd226275",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:31Z"
+    },
+    "hello@worldlabs.ai": {
+      "email": "hello@worldlabs.ai",
+      "salutation": "Christoph",
+      "thread_id": "1a20cc708bf38609",
+      "sent_message_id": "1a237eedd3a127eb",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:31Z"
+    },
+    "henning@flippednormals.com": {
+      "email": "henning@flippednormals.com",
+      "salutation": "Henning",
+      "thread_id": "1a20cd40a9c2a65e",
+      "sent_message_id": "1a237eede6f0a71d",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:32Z"
+    },
+    "hi@sourcegraph.com": {
+      "email": "hi@sourcegraph.com",
+      "salutation": "Quinn",
+      "thread_id": "1a20cc95ff787010",
+      "sent_message_id": "1a237eee1ef36d95",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:32Z"
+    },
+    "himanshu.jain@wns.com": {
+      "email": "himanshu.jain@wns.com",
+      "salutation": "Himanshu",
+      "thread_id": "1a20cd9a3c9f2ee3",
+      "sent_message_id": "1a237eee2a56e6c5",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:32Z"
+    },
+    "hugo@cults3d.com": {
+      "email": "hugo@cults3d.com",
+      "salutation": "Hugo",
+      "thread_id": "1a20cd6719939e7d",
+      "sent_message_id": "1a237eee46c14bda",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:33Z"
+    },
+    "ilya@inworld.ai": {
+      "email": "ilya@inworld.ai",
+      "salutation": "Ilya",
+      "thread_id": "1a20cc75ca8b6e88",
+      "sent_message_id": "1a237eee7d342426",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:34Z"
+    },
+    "imogen@abaka.ai": {
+      "email": "imogen@abaka.ai",
+      "salutation": "Imogen",
+      "thread_id": "1a1c09821b45a783",
+      "sent_message_id": "1a237eee85c91995",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:35Z"
+    },
+    "info@3dexport.com": {
+      "email": "info@3dexport.com",
+      "salutation": "Aliaksandr",
+      "thread_id": "1a20cd428ae994be",
+      "sent_message_id": "1a237eee99eb279e",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:35Z"
+    },
+    "info@ambiencehealthcare.com": {
+      "email": "info@ambiencehealthcare.com",
+      "salutation": "Mike",
+      "thread_id": "1a20cc91fd3b20aa",
+      "sent_message_id": "1a237eeeb260579b",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:35Z"
+    },
+    "info@battlefin.com": {
+      "email": "info@battlefin.com",
+      "salutation": "Tim",
+      "thread_id": "1a20cd516b304249",
+      "sent_message_id": "1a237eef1f45819e",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:36Z"
+    },
+    "info@datacite.org": {
+      "email": "info@datacite.org",
+      "salutation": "DataCite team",
+      "thread_id": "1a20cd6e27089b4a",
+      "sent_message_id": "1a237eef30035f29",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:37Z"
+    },
+    "info@evermotion.org": {
+      "email": "info@evermotion.org",
+      "salutation": "Penelope",
+      "thread_id": "1a20cd46a764b39b",
+      "sent_message_id": "1a237eef44d3311d",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:37Z"
+    },
+    "info@lexmachina.com": {
+      "email": "info@lexmachina.com",
+      "salutation": "Karl",
+      "thread_id": "1a20cd62bd83cb69",
+      "sent_message_id": "1a237eef446182dd",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:37Z"
+    },
+    "info@luminance.com": {
+      "email": "info@luminance.com",
+      "salutation": "Eleanor",
+      "thread_id": "1a20cc92cab7ecc8",
+      "sent_message_id": "1a237eefd789be9b",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:40Z"
+    },
+    "info@prorata.ai": {
+      "email": "info@prorata.ai",
+      "salutation": "Bill",
+      "thread_id": "1a20cd526ef7f447",
+      "sent_message_id": "1a237eefbf786f7b",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:40Z"
+    },
+    "info@smartone.ai": {
+      "email": "info@smartone.ai",
+      "salutation": "Shahram",
+      "thread_id": "1a20cd9724608aa9",
+      "sent_message_id": "1a237eefac25313d",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:40Z"
+    },
+    "info@understand.ai": {
+      "email": "info@understand.ai",
+      "salutation": "Marc",
+      "thread_id": "1a20cd952f7e2aa0",
+      "sent_message_id": "1a237eefeeaa6b53",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:41Z"
+    },
+    "info@xcures.com": {
+      "email": "info@xcures.com",
+      "salutation": "Mika",
+      "thread_id": "1a20cd5552c6edcc",
+      "sent_message_id": "1a237ef00332c3e7",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:41Z"
+    },
+    "jack@humannative.ai": {
+      "email": "jack@humannative.ai",
+      "salutation": "Jack",
+      "thread_id": "1a20cd33e0707d04",
+      "sent_message_id": "1a237ef04af06783",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:42Z"
+    },
+    "jai@imerit.net": {
+      "email": "jai@imerit.net",
+      "salutation": "Jai",
+      "thread_id": "1a1c0648b167e6fe",
+      "sent_message_id": "1a237ef07013e7d9",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:43Z"
+    },
+    "jake@casetext.com": {
+      "email": "jake@casetext.com",
+      "salutation": "Jake",
+      "thread_id": "1a20cd65c879d200",
+      "sent_message_id": "1a237ef08636b1d8",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:43Z"
+    },
+    "jason@voxel51.com": {
+      "email": "jason@voxel51.com",
+      "salutation": "Jason",
+      "thread_id": "1a20cd9cfb498dd4",
+      "sent_message_id": "1a237ef0a05d2208",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:43Z"
+    },
+    "jeff@huggingface.co": {
+      "email": "jeff@huggingface.co",
+      "salutation": "Jeff",
+      "thread_id": "1a20cd6d355e66ce",
+      "sent_message_id": "1a237ef0eedb64dc",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:44Z"
+    },
+    "jj@leonardo.ai": {
+      "email": "jj@leonardo.ai",
+      "salutation": "JJ",
+      "thread_id": "1a20cca3dbd0573f",
+      "sent_message_id": "1a237ef124d9921a",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:45Z"
+    },
+    "johannes@primeintellect.ai": {
+      "email": "johannes@primeintellect.ai",
+      "salutation": "Johannes",
+      "thread_id": "1a1c097efae7d570",
+      "sent_message_id": "1a237ef109d331a6",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:45Z"
+    },
+    "josh@gradienthealth.io": {
+      "email": "josh@gradienthealth.io",
+      "salutation": "Josh",
+      "thread_id": "1a1c0976b7ceb5ea",
+      "sent_message_id": "1a237ef11b4601ef",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:45Z"
+    },
+    "josh@unicourt.com": {
+      "email": "josh@unicourt.com",
+      "salutation": "Josh",
+      "thread_id": "1a20cd457891e6bf",
+      "sent_message_id": "1a237ef25629da47",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:51Z"
+    },
+    "jschuette@shutterstock.com": {
+      "email": "jschuette@shutterstock.com",
+      "salutation": "Johannes",
+      "thread_id": "1a1a4c453d22f504",
+      "sent_message_id": "1a237ef22a930153",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:51Z"
+    },
+    "justin@worldlabs.ai": {
+      "email": "justin@worldlabs.ai",
+      "salutation": "Justin",
+      "thread_id": "1a20cc6faeb861c1",
+      "sent_message_id": "1a237ef2406e27c3",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:52Z"
+    },
+    "karan@cartesia.ai": {
+      "email": "karan@cartesia.ai",
+      "salutation": "Karan",
+      "thread_id": "1a20cc9cec1d9a87",
+      "sent_message_id": "1a237ef2242509eb",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:52Z"
+    },
+    "karol@physicalintelligence.company": {
+      "email": "karol@physicalintelligence.company",
+      "salutation": "Karol",
+      "thread_id": "1a20cc78fbe0969d",
+      "sent_message_id": "1a237ef300797a48",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:57Z"
+    },
+    "katie.neville@telus.com": {
+      "email": "katie.neville@telus.com",
+      "salutation": "Katie",
+      "thread_id": "1a1a4c43131efbc6",
+      "sent_message_id": "1a237ef357e24383",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:58Z"
+    },
+    "kevin@thehive.ai": {
+      "email": "kevin@thehive.ai",
+      "salutation": "Kevin",
+      "thread_id": "1a20cd784cf911be",
+      "sent_message_id": "1a237ef34c095593",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:58Z"
+    },
+    "ksaramout@labelbox.com": {
+      "email": "ksaramout@labelbox.com",
+      "salutation": "Kahveh",
+      "thread_id": "1a1c0642d80c03d1",
+      "sent_message_id": "1a237ef36d4742eb",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:05:59Z"
+    },
+    "kylan@inworld.ai": {
+      "email": "kylan@inworld.ai",
+      "salutation": "Kylan",
+      "thread_id": "1a20cc7518ec230f",
+      "sent_message_id": "1a237ef4bec05ab4",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:03Z"
+    },
+    "kyled@truveta.com": {
+      "email": "kyled@truveta.com",
+      "salutation": "Kyle",
+      "thread_id": "1a1c097ba28dc990",
+      "sent_message_id": "1a237ef4d870e559",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:04Z"
+    },
+    "laurent.lafaye@dawex.com": {
+      "email": "laurent.lafaye@dawex.com",
+      "salutation": "Laurent",
+      "thread_id": "1a20cd37fe32d45a",
+      "sent_message_id": "1a237ef4eebc67a4",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:04Z"
+    },
+    "louis@bloop.ai": {
+      "email": "louis@bloop.ai",
+      "salutation": "Louis",
+      "thread_id": "1a20cc8ffcbe2f46",
+      "sent_message_id": "1a237ef5195c6f69",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:05Z"
+    },
+    "manu@labelbox.com": {
+      "email": "manu@labelbox.com",
+      "salutation": "Manu",
+      "thread_id": "1a1a4c3f127255db",
+      "sent_message_id": "1a237ef629bd3e62",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:10Z"
+    },
+    "marc@nyne.ai": {
+      "email": "marc@nyne.ai",
+      "salutation": "Marc",
+      "thread_id": "1a1a4c3f50ab626b",
+      "sent_message_id": "1a237ef6526a0aa6",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:10Z"
+    },
+    "mark@figshare.com": {
+      "email": "mark@figshare.com",
+      "salutation": "Mark",
+      "thread_id": "1a20cd6f5c521bfb",
+      "sent_message_id": "1a237ef66807968f",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:11Z"
+    },
+    "martin@segmed.ai": {
+      "email": "martin@segmed.ai",
+      "salutation": "Martin",
+      "thread_id": "1a1c0977fcbb9c46",
+      "sent_message_id": "1a237ef6ae82cfdc",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:12Z"
+    },
+    "marty@troveo.ai": {
+      "email": "marty@troveo.ai",
+      "salutation": "Marty",
+      "thread_id": "1a1a4c4011cc6be4",
+      "sent_message_id": "1a237ef7da7c04c0",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:18Z"
+    },
+    "matan@factory.ai": {
+      "email": "matan@factory.ai",
+      "salutation": "Matan",
+      "thread_id": "1a20cc7a6ee1731d",
+      "sent_message_id": "1a237ef7f07e256a",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:19Z"
+    },
+    "matthew.fitzpatrick@invisible.co": {
+      "email": "matthew.fitzpatrick@invisible.co",
+      "salutation": "Matthew",
+      "thread_id": "1a1a4c42451e8c8d",
+      "sent_message_id": "1a237ef80c6fcf8e",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:20Z"
+    },
+    "max@legora.com": {
+      "email": "max@legora.com",
+      "salutation": "Max",
+      "thread_id": "1a1c098110bddaa0",
+      "sent_message_id": "1a237ef85c8f8119",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:21Z"
+    },
+    "michael@hedra.com": {
+      "email": "michael@hedra.com",
+      "salutation": "Michael",
+      "thread_id": "1a20cc89f74aed2b",
+      "sent_message_id": "1a237ef9d573d749",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:24Z"
+    },
+    "michael@nyne.ai": {
+      "email": "michael@nyne.ai",
+      "salutation": "Michael",
+      "thread_id": "1a1c06435c31ee25",
+      "sent_message_id": "1a237efa358491f6",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:26Z"
+    },
+    "michaels@truveta.com": {
+      "email": "michaels@truveta.com",
+      "salutation": "Michael",
+      "thread_id": "1a1c097c5df4a8c4",
+      "sent_message_id": "1a237efa48a36e27",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:27Z"
+    },
+    "michel.lopez@e2f.com": {
+      "email": "michel.lopez@e2f.com",
+      "salutation": "Michel",
+      "thread_id": "1a20cd825c659861",
+      "sent_message_id": "1a237f02affb7e16",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:56Z"
+    },
+    "mikey@suno.com": {
+      "email": "mikey@suno.com",
+      "salutation": "Mikey",
+      "thread_id": "1a20cca0b9ef1f75",
+      "sent_message_id": "1a237f02b73be00a",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:59Z"
+    },
+    "misha@reflection.ai": {
+      "email": "misha@reflection.ai",
+      "salutation": "Misha",
+      "thread_id": "1a20cc7d697bd30f",
+      "sent_message_id": "1a237f02bbb942f0",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:06:59Z"
+    },
+    "mitesh@omnyhealth.com": {
+      "email": "mitesh@omnyhealth.com",
+      "salutation": "Mitesh",
+      "thread_id": "1a1c097b3146017b",
+      "sent_message_id": "1a237f036d3cc352",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:00Z"
+    },
+    "mohammad@ideogram.ai": {
+      "email": "mohammad@ideogram.ai",
+      "salutation": "Mohammad",
+      "thread_id": "1a20cca25f9e1e28",
+      "sent_message_id": "1a237f039573fbdd",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:01Z"
+    },
+    "morten@flippednormals.com": {
+      "email": "morten@flippednormals.com",
+      "salutation": "Morten",
+      "thread_id": "1a20cd41b7e2a459",
+      "sent_message_id": "1a237f03c9dfbcd2",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:02Z"
+    },
+    "moshe@decart.ai": {
+      "email": "moshe@decart.ai",
+      "salutation": "Moshe",
+      "thread_id": "1a20cc721d0db79d",
+      "sent_message_id": "1a237f03d53626b3",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:03Z"
+    },
+    "munjal@hippocraticai.com": {
+      "email": "munjal@hippocraticai.com",
+      "salutation": "Munjal",
+      "thread_id": "1a20cc854eee0f2d",
+      "sent_message_id": "1a237f043214c6a4",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:05Z"
+    },
+    "nic@fleet.so": {
+      "email": "nic@fleet.so",
+      "salutation": "Nic",
+      "thread_id": "1a1a4c44b5f16aac",
+      "sent_message_id": "1a237f045d47ea93",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:06Z"
+    },
+    "nick@narrative.io": {
+      "email": "nick@narrative.io",
+      "salutation": "Nick",
+      "thread_id": "1a20cd391b994a87",
+      "sent_message_id": "1a237f049d54e0c4",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:08Z"
+    },
+    "oscar@epidemicsound.com": {
+      "email": "oscar@epidemicsound.com",
+      "salutation": "Oscar",
+      "thread_id": "1a20cd60b51baa13",
+      "sent_message_id": "1a237f04e6361c23",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:09Z"
+    },
+    "paras@genmo.ai": {
+      "email": "paras@genmo.ai",
+      "salutation": "Paras",
+      "thread_id": "1a20cc8801541f46",
+      "sent_message_id": "1a237f054af01e2e",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:11Z"
+    },
+    "partnerships@cotahealthcare.com": {
+      "email": "partnerships@cotahealthcare.com",
+      "salutation": "Miruna",
+      "thread_id": "1a20cd648a359216",
+      "sent_message_id": "1a237f05979734e0",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:12Z"
+    },
+    "partnerships@humannative.ai": {
+      "email": "partnerships@humannative.ai",
+      "salutation": "James",
+      "thread_id": "1a20cd32edbe8d56",
+      "sent_message_id": "1a237f05fa586d4a",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:14Z"
+    },
+    "partnerships@picnichealth.com": {
+      "email": "partnerships@picnichealth.com",
+      "salutation": "Noga",
+      "thread_id": "1a20cd54632de4ab",
+      "sent_message_id": "1a237f065f52dbc5",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:16Z"
+    },
+    "partnerships@skild.ai": {
+      "email": "partnerships@skild.ai",
+      "salutation": "Deepak",
+      "thread_id": "1a20cc79aa644544",
+      "sent_message_id": "1a237f06db6204bc",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:18Z"
+    },
+    "partnerships@unity3d.com": {
+      "email": "partnerships@unity3d.com",
+      "salutation": "Tim",
+      "thread_id": "1a20cd3fa4e7a825",
+      "sent_message_id": "1a237f06dc5a698c",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:18Z"
+    },
+    "peter@mapbox.com": {
+      "email": "peter@mapbox.com",
+      "salutation": "Peter",
+      "thread_id": "1a20cd6b01b73b26",
+      "sent_message_id": "1a237f078b13dfcf",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:22Z"
+    },
+    "prashant@qure.ai": {
+      "email": "prashant@qure.ai",
+      "salutation": "Prashant",
+      "thread_id": "1a20cc83899afb6a",
+      "sent_message_id": "1a237f07e6fba948",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:23Z"
+    },
+    "purnendu@convai.com": {
+      "email": "purnendu@convai.com",
+      "salutation": "Purnendu",
+      "thread_id": "1a20cc8f174ab6d9",
+      "sent_message_id": "1a237f0a9e74ffe6",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:28Z"
+    },
+    "rami@evenup.ai": {
+      "email": "rami@evenup.ai",
+      "salutation": "Rami",
+      "thread_id": "1a20cc872479b73e",
+      "sent_message_id": "1a237f0a82da6d37",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:29Z"
+    },
+    "razik.yousfi@paige.ai": {
+      "email": "razik.yousfi@paige.ai",
+      "salutation": "Razik",
+      "thread_id": "1a20cc8455f1f797",
+      "sent_message_id": "1a237f0aaa7bbcb8",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:29Z"
+    },
+    "rkolln@appen.com": {
+      "email": "rkolln@appen.com",
+      "salutation": "Ryan",
+      "thread_id": "1a1a4c4383aef866",
+      "sent_message_id": "1a237f0a541c3c99",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:29Z"
+    },
+    "robert@altera.al": {
+      "email": "robert@altera.al",
+      "salutation": "Robert",
+      "thread_id": "1a20cc745d6ee800",
+      "sent_message_id": "1a237f0ac258d677",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:30Z"
+    },
+    "robin@blackforestlabs.ai": {
+      "email": "robin@blackforestlabs.ai",
+      "salutation": "Robin",
+      "thread_id": "1a20cca19b66eae2",
+      "sent_message_id": "1a237f0acbc7dc8e",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:30Z"
+    },
+    "rod@gradienthealth.io": {
+      "email": "rod@gradienthealth.io",
+      "salutation": "Rod",
+      "thread_id": "1a1c0975d1be1b18",
+      "sent_message_id": "1a237f0b08365763",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:30Z"
+    },
+    "rowan@sapien.io": {
+      "email": "rowan@sapien.io",
+      "salutation": "Rowan",
+      "thread_id": "1a20cd7436479e2a",
+      "sent_message_id": "1a237f0b0b9ab3bb",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:31Z"
+    },
+    "rrbasu@imerit.net": {
+      "email": "rrbasu@imerit.net",
+      "salutation": "Radha",
+      "thread_id": "1a1a4c4427856235",
+      "sent_message_id": "1a237f0b3a4ecb80",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:31Z"
+    },
+    "ryan@avandraimaging.com": {
+      "email": "ryan@avandraimaging.com",
+      "salutation": "Ryan",
+      "thread_id": "1a1c097972d000bb",
+      "sent_message_id": "1a237f0b5868a08e",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:32Z"
+    },
+    "ryan@tempus.com": {
+      "email": "ryan@tempus.com",
+      "salutation": "Ryan",
+      "thread_id": "1a20cd3cc9c44e33",
+      "sent_message_id": "1a237f0b4f7d7fa6",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:32Z"
+    },
+    "sales@opendatabay.com": {
+      "email": "sales@opendatabay.com",
+      "salutation": "Vitali",
+      "thread_id": "1a20cd5397be79bc",
+      "sent_message_id": "1a237f0b6f7f4e1f",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:33Z"
+    },
+    "sales@vecteezy.com": {
+      "email": "sales@vecteezy.com",
+      "salutation": "Shawn",
+      "thread_id": "1a20cd581fc48398",
+      "sent_message_id": "1a237f0ba8d75105",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:34Z"
+    },
+    "shawn@vecteezy.com": {
+      "email": "shawn@vecteezy.com",
+      "salutation": "Shawn",
+      "thread_id": "1a20cd447dc6a12f",
+      "sent_message_id": "1a237f0bd4adb6ac",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:35Z"
+    },
+    "shiv@abridge.com": {
+      "email": "shiv@abridge.com",
+      "salutation": "Shiv",
+      "thread_id": "1a20cc864b76308a",
+      "sent_message_id": "1a237f0be57aa4f3",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:36Z"
+    },
+    "sujay@veranahealth.com": {
+      "email": "sujay@veranahealth.com",
+      "salutation": "Sujay",
+      "thread_id": "1a20cd3ddd82ad7b",
+      "sent_message_id": "1a237f0c259ba222",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:36Z"
+    },
+    "support@dataannotation.tech": {
+      "email": "support@dataannotation.tech",
+      "salutation": "DataAnnotation team",
+      "thread_id": "1a20cda18cd7ff16",
+      "sent_message_id": "1a237f0c5e632854",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:36Z"
+    },
+    "support@krea.ai": {
+      "email": "support@krea.ai",
+      "salutation": "Victor",
+      "thread_id": "1a20cc9b1346494c",
+      "sent_message_id": "1a237f0c6b42c267",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:37Z"
+    },
+    "support@renderhub.com": {
+      "email": "support@renderhub.com",
+      "salutation": "RenderHub team",
+      "thread_id": "1a20cd4a103aa639",
+      "sent_message_id": "1a237f0ca299cdfc",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:38Z"
+    },
+    "support@scenario.com": {
+      "email": "support@scenario.com",
+      "salutation": "Emmanuel",
+      "thread_id": "1a20cc98d0d862b9",
+      "sent_message_id": "1a237f0cde3dc7de",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:38Z"
+    },
+    "support@super.ai": {
+      "email": "support@super.ai",
+      "salutation": "Brad",
+      "thread_id": "1a20cd935746376b",
+      "sent_message_id": "1a237f0cee193651",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:39Z"
+    },
+    "tejas@csm.ai": {
+      "email": "tejas@csm.ai",
+      "salutation": "Tejas",
+      "thread_id": "1a20cc76b8152b61",
+      "sent_message_id": "1a237f0d1cb39113",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:39Z"
+    },
+    "tejas@morphllm.com": {
+      "email": "tejas@morphllm.com",
+      "salutation": "Tejas",
+      "thread_id": "1a20cc9116d5bd02",
+      "sent_message_id": "1a237f0d3c3267c4",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:41Z"
+    },
+    "thomas@humxn.io": {
+      "email": "thomas@humxn.io",
+      "salutation": "Thomas",
+      "thread_id": "1a1c0645b4cfe204",
+      "sent_message_id": "1a237f0d7a7505b8",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:41Z"
+    },
+    "tj@storyblocks.com": {
+      "email": "tj@storyblocks.com",
+      "salutation": "TJ",
+      "thread_id": "1a20cd436aab3b35",
+      "sent_message_id": "1a237f0d6d37674e",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:42Z"
+    },
+    "tomer@withdavid.ai": {
+      "email": "tomer@withdavid.ai",
+      "salutation": "Tomer",
+      "thread_id": "1a1a4c42112e66ee",
+      "sent_message_id": "1a237f0d8edf66be",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:43Z"
+    },
+    "trevor@sapien.io": {
+      "email": "trevor@sapien.io",
+      "salutation": "Trevor",
+      "thread_id": "1a20cd7528cf0901",
+      "sent_message_id": "1a237f0deddad364",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:44Z"
+    },
+    "varun@codeium.com": {
+      "email": "varun@codeium.com",
+      "salutation": "Varun",
+      "thread_id": "1a20cc7ef7655791",
+      "sent_message_id": "1a237f0e1e746897",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:45Z"
+    },
+    "vasagi.kothandapani@rws.com": {
+      "email": "vasagi.kothandapani@rws.com",
+      "salutation": "Vasagi",
+      "thread_id": "1a1a4c4579e79ceb",
+      "sent_message_id": "1a237f0e86887039",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:46Z"
+    },
+    "venkat.rangapuram@centific.com": {
+      "email": "venkat.rangapuram@centific.com",
+      "salutation": "Venkat",
+      "thread_id": "1a1a4c4348614000",
+      "sent_message_id": "1a237f0e62654b5a",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:46Z"
+    },
+    "vincent@primeintellect.ai": {
+      "email": "vincent@primeintellect.ai",
+      "salutation": "Vincent",
+      "thread_id": "1a1c097e62cdd1e6",
+      "sent_message_id": "1a237f0edaab6975",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:47Z"
+    },
+    "vipul@together.ai": {
+      "email": "vipul@together.ai",
+      "salutation": "Vipul",
+      "thread_id": "1a20cc7fb4b9603a",
+      "sent_message_id": "1a237f0eeec030e8",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:48Z"
+    },
+    "vvilarubia@appen.com": {
+      "email": "vvilarubia@appen.com",
+      "salutation": "Victor",
+      "thread_id": "1a1c064775a576d7",
+      "sent_message_id": "1a237f0f2cde197d",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:48Z"
+    },
+    "walden@cognition.ai": {
+      "email": "walden@cognition.ai",
+      "salutation": "Walden",
+      "thread_id": "1a1c097f79c7c1de",
+      "sent_message_id": "1a237f0f5594ba46",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:49Z"
+    },
+    "wudi@deemos.com": {
+      "email": "wudi@deemos.com",
+      "salutation": "Wu",
+      "thread_id": "1a20cd5ea0367a02",
+      "sent_message_id": "1a237f0f643c457b",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:49Z"
+    },
+    "wyatt@halluminate.ai": {
+      "email": "wyatt@halluminate.ai",
+      "salutation": "Wyatt",
+      "thread_id": "1a1c097dda549b55",
+      "sent_message_id": "1a237f0f80f0f0f8",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:51Z"
+    },
+    "yang@cosine.sh": {
+      "email": "yang@cosine.sh",
+      "salutation": "Yang",
+      "thread_id": "1a20cc7cbe152e56",
+      "sent_message_id": "1a237f0fb4f74eed",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:51Z"
+    },
+    "ziv@mdclone.com": {
+      "email": "ziv@mdclone.com",
+      "salutation": "Ziv",
+      "thread_id": "1a20cd6c006291f8",
+      "sent_message_id": "1a237f0ffaf1454e",
+      "status": "sent",
+      "sent_at_utc": "2026-12-02T18:07:51Z"
+    }
+  }
+}
